@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Curso Inversiones con IA Generativa"
+  title: "Curso IA Generativa y LLMs para la Transformación Organizacional"
   navbar:
     left:
       - text: "Inicio"

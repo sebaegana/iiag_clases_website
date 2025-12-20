@@ -36,18 +36,18 @@ El prompt engineering es la práctica de diseñar, ajustar y estructurar instruc
 
 ## Elementos clave
 
-- Contexto: proveer información relevante para que el modelo entienda la situación, el rol y los objetivos.
-- Instrucción clara: decir exactamente qué se espera (explicar, resumir, generar código, comparar, etc.).
-- Restricciones: especificar el tono, el formato, el idioma, la longitud o estándares requeridos.
-- Ejemplos (few-shot prompting): mostrar ejemplos aumenta la coherencia y la precisión del resultado.
-- Iteración: los prompts se mejoran de forma incremental, evaluando la salida y ajustando instrucciones.
+-   Contexto: proveer información relevante para que el modelo entienda la situación, el rol y los objetivos.
+-   Instrucción clara: decir exactamente qué se espera (explicar, resumir, generar código, comparar, etc.).
+-   Restricciones: especificar el tono, el formato, el idioma, la longitud o estándares requeridos.
+-   Ejemplos (few-shot prompting): mostrar ejemplos aumenta la coherencia y la precisión del resultado.
+-   Iteración: los prompts se mejoran de forma incremental, evaluando la salida y ajustando instrucciones.
 
 ## Buenas prácticas
 
-- Ser específico: evitar frases vagas como “explica esto” sin contexto.
-- Ser estructurado: usar listas, bullets, pasos y roles (“actúa como…”).
-- Ser observable: pedir formatos verificables (tablas, JSON, ecuaciones, pasos numerados).
-- Ser replicable: mantener prompts reutilizables y adaptables a nuevos casos.
+-   Ser específico: evitar frases vagas como “explica esto” sin contexto.
+-   Ser estructurado: usar listas, bullets, pasos y roles (“actúa como…”).
+-   Ser observable: pedir formatos verificables (tablas, JSON, ecuaciones, pasos numerados).
+-   Ser replicable: mantener prompts reutilizables y adaptables a nuevos casos.
 
 Se deja este enlace para utilizar: [GPT para crear prompts](https://chatgpt.com/g/g-67bda20c21508191a38c2941ed3c4ab1-ai-agent-system-prompts)
 
@@ -56,12 +56,12 @@ Se deja este enlace para utilizar: [GPT para crear prompts](https://chatgpt.com/
 ## Forecast de precios de acciones
 
 ![Diagrama](imagenes/flujo_forecast.png)
- 
- ### Flujo para modelo retorno promedio en base a media móvil:
-  
-  1. Obtener precios: ```=GOOGLEFINANCE("LTM"; "price"; "1/1/2023"; TODAY(); "DAILY")```
-  2. Generar proyección simple utilizando promedio de retorno por media móvil:
-  
+
+\### Flujo para modelo retorno promedio en base a media móvil:
+
+1.  Obtener precios: `=GOOGLEFINANCE("LTM"; "price"; "1/1/2023"; TODAY(); "DAILY")`
+2.  Generar proyección simple utilizando promedio de retorno por media móvil:
+
 ```{java}
 // items vienen del Google Sheets node
 const rows = items;
@@ -155,12 +155,12 @@ return futurePrices.map(fp => ({
 }));
 ```
 
-  3. Llevar a un excel (Append)
-  4. Limpiar la hoja antes de escribir datos nuevos (Opcional)
+3.  Llevar a un excel (Append)
+4.  Limpiar la hoja antes de escribir datos nuevos (Opcional)
 
 ### Flujo para modelo arima utilizando LLM:
 
-  2. Extracción de columnas
+2.  Extracción de columnas
 
 ```{java}
 // items viene de Get rows in sheet
@@ -179,9 +179,9 @@ return [{
 }];
 ```
 
-  3. Basic LLM Chain con modelo de Open AI: debemos introducir un prompt dentro del nodo de LLM chain.
+3.  Basic LLM Chain con modelo de Open AI: debemos introducir un prompt dentro del nodo de LLM chain.
 
-  4. Json para la construcción del forecast
+4.  Json para la construcción del forecast
 
 ```{java}
 // Parsear el JSON que llega del nodo LLM
@@ -214,8 +214,8 @@ for (let i = 0; i < res.h; i++) {
 return out.map(o => ({ json: o }));
 ```
 
-  3. Llevar a un excel (Append)
-  4. Limpiar la hoja antes de escribir datos nuevos (Opcional)  
+3.  Llevar a un excel (Append)
+4.  Limpiar la hoja antes de escribir datos nuevos (Opcional)
 
 ## RAG
 
@@ -223,89 +223,91 @@ return out.map(o => ({ json: o }));
 
 ![Diagrama](imagenes/flujo_rag_database.png)
 
-  1. Trigger desde Google Drive
-  2. Descargar desde Google Drive
-  3. Pinecone Vector Store: acá se deben crear una cuenta en Pinecone [(https://www.pinecone.io](https://www.pinecone.io). 
-  
-  
-    - Sobre batch size:
-  
+1.  Trigger desde Google Drive
+2.  Descargar desde Google Drive
+3.  Pinecone Vector Store: acá se deben crear una cuenta en Pinecone [(https://www.pinecone.io](https://www.pinecone.io).
+
+```         
+- Sobre batch size:
+```
+
 Es la cantidad de elementos (textos, frases, documentos, etc.) que envías al modelo de embeddings en una sola pasada o petición.
 
 En otras palabras: Batch size = cuántos textos metes al modelo al mismo tiempo para que los convierta en vectores.
 
-    - ¿Por qué importa el batch size?
+```         
+- ¿Por qué importa el batch size?
 
-      - Velocidad
+  - Velocidad
 
-        - Un batch grande → más rápido porque aprovechas mejor la GPU/CPU.
-        - Un batch pequeño → más lento.
+    - Un batch grande → más rápido porque aprovechas mejor la GPU/CPU.
+    - Un batch pequeño → más lento.
 
-      - Costo / consumo de memoria
+  - Costo / consumo de memoria
 
-        - Un batch grande consume más RAM o VRAM. Si usas un batch muy grande, puedes obtener: errores de memoria, throttling, latencia elevada.
+    - Un batch grande consume más RAM o VRAM. Si usas un batch muy grande, puedes obtener: errores de memoria, throttling, latencia elevada.
 
-      - Eficiencia al usar APIs
+  - Eficiencia al usar APIs
 
-        - Si usas OpenAI, Cohere, Mistral, etc.:
+    - Si usas OpenAI, Cohere, Mistral, etc.:
 
-          - muchos items en un batch → menos llamadas → más barato.
-  
-          - batch muy grande → puede romper límites del proveedor.
-  
-  4. Default data loader: opciones relevantes son elegir binary, PDF y text splitting custom. Podemos también añadir la metadata de los documentos. 
-  5. Recurso Character Text Splitter con chunk size de 800 y un chunk overlap de 50.
-  
-Donde Chunk size es el tamaño máxomo de cada fragmento de caracteres. 
+      - muchos items en un batch → menos llamadas → más barato.
 
-Ejemplo rápido:
-Si tienes un texto de 3.000 caracteres y chunk_size = 800 → se divide así:
+      - batch muy grande → puede romper límites del proveedor.
+```
 
-    - Chunk 1 → 0–800
-    - Chunk 2 → 750–1550
-    - Chunk 3 → 1500–2300
-    - Chunk 4 → 2250–3050
-    
+4.  Default data loader: opciones relevantes son elegir binary, PDF y text splitting custom. Podemos también añadir la metadata de los documentos.
+5.  Recurso Character Text Splitter con chunk size de 800 y un chunk overlap de 50.
+
+Donde Chunk size es el tamaño máxomo de cada fragmento de caracteres.
+
+Ejemplo rápido: Si tienes un texto de 3.000 caracteres y chunk_size = 800 → se divide así:
+
+```         
+- Chunk 1 → 0–800
+- Chunk 2 → 750–1550
+- Chunk 3 → 1500–2300
+- Chunk 4 → 2250–3050
+```
+
 (Dependiendo del overlap)
 
-    - Mientras más grande el chunk:
-    
-      - Más contexto tiene cada trozo
-      - Más caro procesarlo (más tokens)
-      - Más fácil que contenga ideas completas
+```         
+- Mientras más grande el chunk:
+
+  - Más contexto tiene cada trozo
+  - Más caro procesarlo (más tokens)
+  - Más fácil que contenga ideas completas
+```
 
 ### RAG Agent
 
-  1. Trigger por chat
-  2. AI Agent
-  3. Chat model: OpenAI
-  4. Memory: Simple memory 
-  5. Tool: Answer questions with a vector store
-  
-  
+1.  Trigger por chat
+2.  AI Agent
+3.  Chat model: OpenAI
+4.  Memory: Simple memory
+5.  Tool: Answer questions with a vector store
+
 ```{java}
 Returns documents relate to LATAM earning reports, outlook, margin and everything important from the earnings reports
 ```
-  
-  
-  6. Vector store: Pinecone Vector Store
-  7. Embedding: OpenAI
-  8. Model: OpenAI
-  9. Tool: Calculadora
-  
+
+6.  Vector store: Pinecone Vector Store
+7.  Embedding: OpenAI
+8.  Model: OpenAI
+9.  Tool: Calculadora
+
 ## Modelo de sentimientos
 
 Una mala noticia: [Enlace](https://www.reddit.com/r/redditdev/comments/1oug31u/introducing_the_responsible_builder_policy_new/?share_id=1IPg9aHGm-OtK0LUq7JCa&utm_content=2&utm_medium=android_app&utm_name=androidcss&utm_source=share&utm_term=1)
 
 Veamos que debería haber sido:
 
-![Diagrama](imagenes/flujo_reddit.png)
-\newpage
+![Diagrama](imagenes/flujo_reddit.png) \newpage
 
 Un ejemplo en Mastodon
 
 ![Diagrama](imagenes/flujo_mastodon.png)
-
 
 Un ejemplo con noticias de Google:
 

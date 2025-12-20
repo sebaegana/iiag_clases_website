@@ -7,24 +7,20 @@ format: html
 
 ## Papers
 
+- **Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I.** (2017). *Attention Is All You Need.* Advances in Neural Information Processing Systems (NeurIPS).  
+  Disponible en: <https://arxiv.org/abs/1706.03762>
+
+- **OpenAI et al.** (2019). *Dota 2 with Large-Scale Deep Reinforcement Learning.* arXiv preprint arXiv:1912.06680.  
+  Disponible en: <https://arxiv.org/pdf/1912.06680>
+
 ## Libros
 
 ## Otros documentos
 
-Boonstra, L. (2024). Prompt Engineering. TechAI / Google. Recuperado de [Enlace](https://www.gptaiflow.com/assets/files/2025-01-18-pdf-1-TechAI-Goolge-whitepaper_Prompt%20Engineering_v4-af36dcc7a49bb7269a58b1c9b89a8ae1.pdf)
-.
 
 ## Enlaces
 
-Youtube: [Enlace](www.youtube.com/playlist?list=PLlET0GsrLUL59YbxstZE71WszP3pVnZfI&si=7LQLZvKzzRVUzLqU)
 
-Github: [Enlace](https://github.com/n8n-io/n8n-docs)
-
-Learning path n8n: [Enlace](https://docs.n8n.io/learning-path/#set-up-your-n8n)
-
-Oaktree Capital Management. (n.d.). Insights. Oaktree Capital. [Enlace](https://www.oaktreecapital.com/insights)
-
-Robledo, P., & Suárez, F. (2025, November 3). OpenAI saldrá a la bolsa: todo lo que tienes que saber. Fintualist. [Enlace](https://fintualist.com/chile/educacion-financiera/openai-se-abrira-a-la-bolsa-todo-lo-que-tienes-que-saber/?utm_source=intercom&utm_medium=email&utm_campaign=fintualist151&utm_content=chile_educacion_financiera)
 
 
 

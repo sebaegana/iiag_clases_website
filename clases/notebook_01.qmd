@@ -59,7 +59,7 @@ En resumen:
 \small
 
 | Concepto | ¿Tiene LLM? | ¿Usa herramientas? | Ejemplo rápido |
-|----------------|----------------|----------------|-------------------------|
+|-----------------|-----------------|-----------------|-----------------------|
 | Automation | No | No | Form → Airtable |
 | AI Automation | Sí | No (solo LLM) | Form → LLM (sentimiento) → Sheets |
 | AI Agent | Sí | Sí (APIs/tools) | Telegram → Agente → Gmail/Calendar |
@@ -100,7 +100,7 @@ La API de OpenAI permite conectar tus aplicaciones o automatizaciones con modelo
 -   Costos aproximados
 
 | Modelo | Entrada | Salida | Comentario |
-|---------------|---------------|---------------|---------------------------|
+|----------------|----------------|----------------|-------------------------|
 | **GPT-4 mini** | \$0.15 USD | \$0.60 USD | Recomendado: barato y rápido |
 | **GPT-4 Omni** | \$2.50 USD | \$10 USD | Más preciso y versátil |
 | **o3-mini** | \$1.10 USD | \$4.40 USD | Buen equilibrio para código o análisis |
@@ -271,7 +271,7 @@ Durante el entrenamiento, el modelo analiza millones o miles de millones de fras
 \small
 
 | Texto de entrenamiento | Tarea implícita | Lo que aprende |
-|------------------|------------------------|------------------------------|
+|-------------------|------------------------|------------------------------|
 | “El **perro** ladra en el jardín.” | Predecir “perro” a partir de su contexto (“El … ladra…”) | Que “perro” aparece en contextos parecidos a “gato”, “animal”, “mascota”. |
 | “El **avión** aterriza en la pista.” | Predecir “avión” | Que “avión” se asocia a “vuelo”, “piloto”, “aeropuerto”. |
 
