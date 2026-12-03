@@ -1,0 +1,15 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[caja, text width=3.4cm, minimum height=2.3cm] (pre) at (0,0) {\textbf{Pre-entrenamiento}\\[2pt]\small billones de tokens:\\predecir el siguiente};
+  \node[caja, text width=3.4cm, minimum height=2.3cm] (post) at (4.6,0) {\textbf{Post-entrenamiento}\\[2pt]\small instrucciones,\\RLHF, seguridad};
+  \node[fuerte, text width=2.2cm, minimum height=2.3cm] (mod) at (8.6,0) {\textbf{Modelo}\\[2pt]\small pesos fijos};
+  \node[verde, text width=3.4cm, minimum height=2.3cm] (inf) at (12.6,0) {\textbf{Inferencia}\\[2pt]\small prompt + contexto\\$\rightarrow$ respuesta};
+  \draw[flecha] (pre) -- (post);
+  \draw[flecha] (post) -- (mod);
+  \draw[flecha] (mod) -- (inf);
+  \draw[decorate, decoration={brace, amplitude=6pt, mirror}, thick, color=gris] (-1.9,-1.4) -- (6.5,-1.4) node[midway, below=8pt, font=\small, color=gris, align=center] {\textbf{Entrenamiento:} una vez, meses, muy costoso.\\Termina en una \textbf{fecha de corte} del conocimiento.};
+  \draw[decorate, decoration={brace, amplitude=6pt, mirror}, thick, color=gris] (10.7,-1.4) -- (14.5,-1.4) node[midway, below=8pt, font=\small, color=gris, align=center] {\textbf{Uso:} en cada consulta,\\se paga por token.};
+\end{tikzpicture}
+\end{document}

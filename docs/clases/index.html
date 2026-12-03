@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Clases – Curso IA Generativa y LLMs para la Transformación Organizacional</title>
+<title>Clases – Programa de Formación Profesional en Inversiones con IA Generativa</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -38,10 +41,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-dfb324f25d9b1687192fa8be62ac8f9c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,20 +75,48 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-clases-actuales .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-listing_title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-author","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-clases-actuales'] = new List('listing-clases-actuales', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-actividades .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-author","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-actividades'] = new List('listing-actividades', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -100,7 +131,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -113,7 +144,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -139,7 +170,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Curso IA Generativa y LLMs para la Transformación Organizacional</span>
+    <span class="navbar-title">Programa de Formación Profesional en Inversiones con IA Generativa</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -180,11 +211,10 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#clases-del-curso" id="toc-clases-del-curso" class="nav-link active" data-scroll-target="#clases-del-curso">Clases del curso</a>
-  <ul class="collapse">
-  <li><a href="#clases-inversiones" id="toc-clases-inversiones" class="nav-link" data-scroll-target="#clases-inversiones">Clases Inversiones</a></li>
-  <li><a href="#clases-ia-generativa" id="toc-clases-ia-generativa" class="nav-link" data-scroll-target="#clases-ia-generativa">Clases IA generativa</a></li>
-  </ul></li>
+  <li><a href="#clases-del-programa" id="toc-clases-del-programa" class="nav-link active" data-scroll-target="#clases-del-programa">Clases del programa</a></li>
+  <li><a href="#actividades" id="toc-actividades" class="nav-link" data-scroll-target="#actividades">Actividades</a></li>
+  <li><a href="#calendario" id="toc-calendario" class="nav-link" data-scroll-target="#calendario">Calendario</a></li>
+  <li><a href="#material-2025" id="toc-material-2025" class="nav-link" data-scroll-target="#material-2025">Material 2025</a></li>
   </ul>
 </nav>
     </div>
@@ -210,80 +240,154 @@ window.Quarto = {
 </header>
 
 
-<section id="clases-del-curso" class="level1">
-<h1>Clases del curso</h1>
-<p>Primero verás el <strong>material PDF</strong> adicional.<br>
-Más abajo, las <strong>clases en formato Quarto (.qmd)</strong> se listan automáticamente.</p>
-<hr>
-<section id="clases-inversiones" class="level2">
-<h2 class="anchored" data-anchor-id="clases-inversiones">Clases Inversiones</h2>
+<section id="clases-del-programa" class="level1">
+<h1>Clases del programa</h1>
+<div id="listing-clases-actuales" class="quarto-listing quarto-listing-container-custom">
+<table class="table caption-top">
+<tbody>
+<tr class="odd" data-index="0" data-listing-date-sort="1796266800000" data-listing-file-modified-sort="1796275523923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2685">
+<td class="listing-title"><a href="../clases/202612_diapo01_fundamentos-ia-generativa.html">Clase 01 (03-12-2026): Fundamentos de IA generativa</a></td>
+<td class="listing-pdf"><a href="202612_diapo01_fundamentos-ia-generativa.pdf" download="">Descargar PDF</a></td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p>Láminas para imprimir (una por página): <a href="202612_diapo01_fundamentos-ia-generativa_laminas.pdf">Clase 01</a></p>
+</section>
+<section id="actividades" class="level1">
+<h1>Actividades</h1>
+<div id="listing-actividades" class="quarto-listing quarto-listing-container-custom">
+<table class="table caption-top">
+<tbody>
+<tr class="odd" data-index="0" data-listing-date-sort="1796266800000" data-listing-file-modified-sort="1796270944030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="447">
+<td class="listing-title"><a href="../clases/202612_actividad01_llm-reporte-resultados.html">Actividad 01: un LLM frente a un reporte de resultados</a></td>
+<td class="listing-pdf"><a href="202612_actividad01_llm-reporte-resultados.pdf" download="">Descargar PDF</a></td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="calendario" class="level1">
+<h1>Calendario</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>N°</th>
+<th>Fecha</th>
+<th>Bloque</th>
+<th>Enfoque</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>03-12-2026</td>
+<td>IA</td>
+<td>Fundamentos de IA generativa</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>10-12-2026</td>
+<td>IA</td>
+<td>Agentes y flujos de trabajo</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>15-12-2026</td>
+<td>Finanzas</td>
+<td>Marcos de análisis financiero</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>17-12-2026</td>
+<td>IA aplicada</td>
+<td>IA para research financiero</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>22-12-2026</td>
+<td>Finanzas</td>
+<td>Análisis fundamental y valoración</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>29-12-2026</td>
+<td>IA aplicada</td>
+<td>LLMs para análisis fundamental</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>05-01-2027</td>
+<td>Finanzas</td>
+<td>Análisis técnico</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>07-01-2027</td>
+<td>IA aplicada</td>
+<td>IA para análisis técnico</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>12-01-2027</td>
+<td>Finanzas</td>
+<td>Evaluación de estrategias</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>14-01-2027</td>
+<td>IA aplicada</td>
+<td>IA para evaluación y automatización</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>19-01-2027</td>
+<td>Finanzas</td>
+<td>Integración de enfoques</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>21-01-2027</td>
+<td>IA aplicada</td>
+<td>Diseño del flujo completo de research asistido por IA</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>26-01-2027</td>
+<td>Caso aplicado</td>
+<td>Desarrollo del caso integrado</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>28-01-2027</td>
+<td>Caso aplicado</td>
+<td>Presentación y evaluación del informe final</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="material-2025" class="level1">
+<h1>Material 2025</h1>
+<p>Presentaciones de la versión anterior del programa, mantenidas como referencia.</p>
 <ul>
 <li><a href="clases_inversiones/Curso Análisis de Inversiones con IA Generativa - Clase 2.pdf">Curso Análisis de Inversiones con IA Generativa - Clase 2.pdf</a></li>
 <li><a href="clases_inversiones/Curso Análisis de Inversiones con IA Generativa - Clase 3.pdf">Curso Análisis de Inversiones con IA Generativa - Clase 3.pdf</a></li>
 <li><a href="clases_inversiones/Curso Análisis de Inversiones con IA Generativa - Clase 4.pdf">Curso Análisis de Inversiones con IA Generativa - Clase 4.pdf</a></li>
 </ul>
-</section>
-<section id="clases-ia-generativa" class="level2">
-<h2 class="anchored" data-anchor-id="clases-ia-generativa">Clases IA generativa</h2>
 
 
 
 </section>
-</section>
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1763959661300" data-listing-reading-time-sort="12" data-listing-word-count-sort="2228">
-<div class="body">
-
-</div>
-<div class="metadata">
-<a href="../clases/notebook_01.pdf" class="no-external">
-<div class="metadata-value listing-listing_title">
-Clase 01
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-file-modified-sort="1764187195192" data-listing-reading-time-sort="8" data-listing-word-count-sort="1421">
-<div class="body">
-
-</div>
-<div class="metadata">
-<a href="../clases/notebook_02.pdf" class="no-external">
-<div class="metadata-value listing-listing_title">
-Clase 02
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-file-modified-sort="1763495498319" data-listing-reading-time-sort="3" data-listing-word-count-sort="486">
-<div class="body">
-
-</div>
-<div class="metadata">
-<a href="../clases/requirements_01.pdf" class="no-external">
-<div class="metadata-value listing-listing_title">
-Requerimientos 01
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-file-modified-sort="1763606368570" data-listing-reading-time-sort="2" data-listing-word-count-sort="320">
-<div class="body">
-
-</div>
-<div class="metadata">
-<a href="../clases/trabajo_01.pdf" class="no-external">
-<div class="metadata-value listing-listing_title">
-Trabajo - Flujo de automatización
-</div>
-</a>
-</div>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -335,13 +439,14 @@ Trabajo - Flujo de automatización
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

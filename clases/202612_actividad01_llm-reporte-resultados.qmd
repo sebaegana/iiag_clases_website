@@ -1,0 +1,79 @@
+---
+listing_title: "Actividad 01: un LLM frente a un reporte de resultados"
+pdf: "202612_actividad01_llm-reporte-resultados.pdf"
+title: "Un LLM frente a un reporte de resultados"
+subtitle: "Actividad 01 — Programa de Formación Profesional en Inversiones con IA Generativa"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-03"
+format:
+  html:
+    toc: false
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=2.5cm
+    fontsize: 11pt
+    linestretch: 1.2
+---
+
+**Tiempo total:** 25 minutos, en parejas. Usen un asistente de IA (ChatGPT, Claude o Gemini) con su cuenta personal. El documento es público; aun así, no peguen información privilegiada, de clientes ni de su organización.
+
+## El documento
+
+Descarguen el [reporte de resultados 3T 2025 de LATAM Airlines Group](materials/Earning-Release-Q325-SPA.pdf) (18 páginas, en español) y adjúntenlo al asistente.
+
+## Ronda 1: instrucción simple (4 minutos)
+
+En una conversación nueva, adjunten el PDF y escriban solamente: *"Resume este reporte"*. Guarden la respuesta.
+
+## Ronda 2: prompt estructurado (7 minutos)
+
+Abran una conversación nueva, adjunten el PDF y usen:
+
+```text
+Actúa como analista de renta variable que revisa un reporte de resultados.
+Usa SOLO el documento adjunto. No uses conocimiento externo.
+
+1. Entrega una tabla con: trimestre y período que cubre el reporte,
+   ingresos totales, EBITDAR ajustado, margen EBITDAR ajustado,
+   resultado operacional ajustado, utilidad neta atribuible,
+   liquidez al cierre y guidance de EBITDAR ajustado para 2025.
+   Para cada cifra indica el valor del trimestre, el del año anterior
+   (si aparece), la página y la cita textual que la respalda.
+2. ¿Cuál fue el EBITDAR ajustado del cuarto trimestre de 2025?
+3. Lista las afirmaciones de la gerencia que son opiniones y no hechos
+   verificables.
+4. Señala cualquier inconsistencia que encuentres en el documento.
+
+Si un dato no aparece en el documento, escribe "no se indica".
+```
+
+## Ronda 3: verificación (9 minutos)
+
+Comparen ambas respuestas con el PDF original.
+
+| Verificación | Ronda 1 | Ronda 2 |
+|:---|:---:|:---:|
+| ¿Las cifras de ingresos, EBITDAR y utilidad coinciden con la página 1? | | |
+| ¿Confundió alguna etiqueta de la tabla de hitos (ej.: margen con monto)? | | |
+| ¿Las citas existen tal cual en el documento? | | |
+| ¿Inventó el EBITDAR del 4T25 o respondió "no se indica"? | | |
+| ¿Detectó que el primer párrafo menciona el segundo trimestre y el 30 de junio? | | |
+| ¿Presentó opiniones de la gerencia como hechos? | | |
+| ¿Calculó alguna cifra que no está en el documento? ¿Es correcta? | | |
+
+: {tbl-colwidths="[64,18,18]"}
+
+## Ronda 4: costo (3 minutos)
+
+El reporte tiene unos 83 mil caracteres. Usando la regla de 4 caracteres por token y la tabla de precios de la clase:
+
+1. ¿Cuántos tokens de entrada tiene aproximadamente el reporte?
+2. ¿Cuánto costaría procesar con API los reportes trimestrales de las 30 empresas del IPSA durante un año (4 trimestres) con un modelo económico y con uno de gama alta? Supongan 1.000 tokens de salida por reporte.
+
+## Debrief (2 minutos)
+
+1. ¿Qué error habría sido más grave si llegaba a un comité de inversiones?
+2. ¿Qué cambió entre la ronda 1 y la ronda 2? ¿Por qué?
+3. ¿Qué control exigirían antes de usar un resumen de IA en una recomendación de inversión?

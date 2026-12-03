@@ -1,0 +1,503 @@
+---
+listing_title: "Clase 01 (03-12-2026): Fundamentos de IA generativa"
+pdf: "202612_diapo01_fundamentos-ia-generativa.pdf"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "Clase 01 – Fundamentos de IA generativa"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-03"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_fen.jpg"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## El programa: 14 clases, IA desde el inicio
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_programa.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases entre el 03-12-2026 y el 28-01-2027: dos clases de base en IA, luego clases de finanzas alternadas con clases de IA aplicada, y dos clases finales de caso integrado" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_programa.pdf){fig-alt="Línea de tiempo de las 14 clases entre el 03-12-2026 y el 28-01-2027: dos clases de base en IA, luego clases de finanzas alternadas con clases de IA aplicada, y dos clases finales de caso integrado" width=100%}
+:::
+
+::: smaller
+**Evaluación:** talleres y casos en clase 50% · proyecto aplicado 50%
+:::
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+1. Ubicar la **IA generativa** y los **LLMs** dentro del mapa de la IA.
+2. Explicar qué son los **tokens**, el **contexto**, el **entrenamiento** y la **inferencia**.
+3. Estimar el **costo** de analizar un reporte financiero con distintos modelos.
+4. Reconocer **capacidades y limitaciones** de un LLM en research financiero.
+
+---
+
+## Estructura de la sesión
+
+::: tiny
+| Bloque | Duración | Contenido |
+|---|---|---|
+| **1** | 20 min | De la IA a los LLMs |
+| **2** | 35 min | Cómo funciona un LLM: tokens y predicción |
+| **3** | 25 min | Entrenamiento e inferencia |
+| **Pausa** | 15 min | |
+| **4** | 25 min | Contexto y costos |
+| **5** | 30 min | Capacidades y limitaciones en research financiero |
+| **Cierre** | 30 min | Actividad 01 (25) e ideas clave (5) |
+
+: {tbl-colwidths="[20,20,60]"}
+:::
+
+# Bloque 1: De la IA a los LLMs
+
+---
+
+## Dónde está la IA generativa
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_ecosistema-ia.svg){.nostretch fig-alt="Círculos anidados: inteligencia artificial contiene machine learning, que contiene deep learning e IA generativa, que contiene los LLMs" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_ecosistema-ia.pdf){fig-alt="Círculos anidados: inteligencia artificial contiene machine learning, que contiene deep learning e IA generativa, que contiene los LLMs" width=90%}
+:::
+
+---
+
+## Tres formas de usar IA en inversiones
+
+::: smaller
+| Tipo | Qué hace | Ejemplo en research |
+|---|---|---|
+| **Predictiva** | Estima un número o una probabilidad | Default de un emisor, retorno esperado, volatilidad |
+| **Generativa** | Produce y resume texto, tablas o código | Resumir un reporte de resultados, redactar una nota |
+| **Agentes** | Encadenan pasos y usan herramientas | Buscar reportes, extraer cifras, comparar pares y preparar un informe |
+
+: {tbl-colwidths="[23,35,42]"}
+
+Lo nuevo: la IA generativa trabaja con **texto no estructurado** (reportes, transcripciones, noticias).
+:::
+
+---
+
+## El mercado de modelos hoy
+
+::: smaller
+| Proveedor | Familias principales (dic. 2026) | Cómo se usan |
+|---|---|---|
+| **OpenAI** | GPT-6.x (Astra, Sol, Luna) | ChatGPT y API |
+| **Anthropic** | Claude (Fable, Opus, Sonnet, Haiku) | Claude.ai y API |
+| **Google** | Gemini 4 (Carbon, Neon, Hydrogen) y Flash | Gemini y API |
+| **Modelos abiertos** | Llama, Mistral, DeepSeek, Qwen | Descarga y ejecución propia |
+
+: {tbl-colwidths="[20,45,35]"}
+
+Cada proveedor ofrece **gamas**: un modelo grande (más capaz y caro), uno intermedio y uno pequeño (rápido y barato).
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Pregunta
+
+**¿Qué tarea de su trabajo de análisis consume más horas y es, sobre todo, leer y resumir texto?**
+
+# Bloque 2: Cómo funciona un LLM
+
+---
+
+## Un LLM predice el siguiente token
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_siguiente-token.svg){.nostretch fig-alt="El texto se divide en tokens, el modelo transformer calcula probabilidades para el siguiente token, se elige uno, se agrega y el proceso se repite" width="980px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_siguiente-token.pdf){fig-alt="El texto se divide en tokens, el modelo transformer calcula probabilidades para el siguiente token, se elige uno, se agrega y el proceso se repite" width=100%}
+:::
+
+::: smaller
+Todo lo que hace un LLM, desde resumir hasta "razonar", sale de repetir este paso.
+:::
+
+---
+
+## Qué es un token
+
+::: smaller
+- Es la **unidad de texto** del modelo: una palabra, parte de una palabra, un número o un signo.
+- Regla práctica en inglés: **1 token ≈ 4 caracteres ≈ 0,75 palabras**. En español y en tablas con cifras suelen ser **más tokens**.
+- Cada proveedor usa su **propio tokenizador**: el mismo texto no da los mismos tokens en todos.
+
+**Por qué importa:** se **paga por token**; el **límite de contexto** se mide en tokens; y los números se parten en fragmentos ("3.856" puede ser varios tokens), por eso los LLMs **calculan mal** sin una herramienta.
+:::
+
+---
+
+## Veamos los tokens
+
+::: {.content-visible when-format="revealjs"}
+![](imagenes/tokenizer_xenova.png){.nostretch fig-align="center" fig-alt="The Tokenizer Playground con la frase de LATAM: 34 tokens y 85 caracteres, cada token resaltado con un color distinto" width="600px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](imagenes/tokenizer_xenova.png){fig-alt="The Tokenizer Playground con la frase de LATAM: 34 tokens y 85 caracteres, cada token resaltado con un color distinto" width=70%}
+:::
+
+::: smaller
+**85 caracteres, 34 tokens** (≈ 2,5 por token). Miren "US\$1.150" y "+38,9%". Pruébenlo en [The Tokenizer Playground](https://huggingface.co/spaces/Xenova/the-tokenizer-playground) y cambien el tokenizador.
+:::
+
+::: tiny
+Sus tokenizadores son de generaciones anteriores (GPT-4, Claude, Llama, Gemma): sirven para ver la idea, no para calcular costos.
+:::
+
+---
+
+## Del token al significado
+
+::: smaller
+- El modelo convierte cada token, palabra o frase en un **vector** de cientos o miles de números: su *embedding*.
+- Textos que aparecen en contextos parecidos quedan **cerca** en ese espacio; textos sin relación quedan **lejos**.
+- No podemos ver mil dimensiones, pero sí **proyectarlas a 2D** para hacernos una idea.
+
+**La próxima clase** usaremos embeddings para buscar en documentos propios (RAG).
+:::
+
+---
+
+## La idea: términos financieros en un mapa
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_embeddings-terminos.svg){.nostretch fig-alt="Mapa 2D ilustrativo: términos de ingresos, rentabilidad, deuda y accionistas forman grupos separados; fútbol, receta, lluvia y guitarra quedan lejos" width="640px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_embeddings-terminos.pdf){fig-alt="Mapa 2D ilustrativo: términos de ingresos, rentabilidad, deuda y accionistas forman grupos separados; fútbol, receta, lluvia y guitarra quedan lejos" width=85%}
+:::
+
+::: tiny
+**Ilustrativo:** posiciones dibujadas a mano. Con embeddings reales, palabras sueltas como "acción" son ambiguas y se agrupan peor.
+:::
+
+---
+
+## Frases reales en 2D (UMAP)
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_embeddings-frases.svg){.nostretch fig-alt="Proyección UMAP de embeddings reales de 28 frases financieras coloreadas por tema: rentabilidad, deuda, accionistas, operación, macro y otros temas" width="700px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_embeddings-frases.pdf){fig-alt="Proyección UMAP de embeddings reales de 28 frases financieras coloreadas por tema: rentabilidad, deuda, accionistas, operación, macro y otros temas" width=100%}
+:::
+
+::: tiny
+Embeddings de 768 dimensiones reducidos a 2 con UMAP. **Para comentar:** ¿qué frases quedaron mal ubicadas?
+:::
+
+---
+
+## Atención: el contexto define el significado
+
+::: smaller
+El **transformer** (Vaswani et al., 2017) usa un mecanismo de **atención**: para cada token, decide qué otras partes del texto son relevantes.
+
+- "Compré una **acción** de LATAM" → instrumento financiero.
+- "La **acción** del banco central sorprendió al mercado" → decisión, medida.
+
+El embedding de "acción" se ajusta según las palabras que la rodean. Por eso las frases se agrupan mejor que las palabras sueltas.
+
+En "la **compañía** aumentó su capacidad 9,3% y **su** factor de ocupación llegó a 85,4%", la atención conecta "su" con "compañía".
+:::
+
+---
+
+## Un modelo no "sabe": genera lo plausible
+
+::: smaller
+- Elige tokens **probables** dado el texto anterior, no tokens **verdaderos**.
+- Si la respuesta correcta está en el texto que le entregamos, la probabilidad apunta a ella.
+- Si no está, el modelo igual produce algo **plausible**: una cifra con formato correcto, una cita que suena bien, un nombre de analista que no existe.
+
+**Esa es la raíz de las alucinaciones.** No es un error ocasional que se corrige con una versión nueva: es una consecuencia del mecanismo.
+:::
+
+# Bloque 3: Entrenamiento e inferencia
+
+---
+
+## Dos momentos distintos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_entrenamiento-inferencia.svg){.nostretch fig-alt="El pre-entrenamiento y el post-entrenamiento producen un modelo con pesos fijos, que luego se usa en inferencia con prompt y contexto para generar respuestas" width="980px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_entrenamiento-inferencia.pdf){fig-alt="El pre-entrenamiento y el post-entrenamiento producen un modelo con pesos fijos, que luego se usa en inferencia con prompt y contexto para generar respuestas" width=100%}
+:::
+
+---
+
+## Entrenamiento
+
+::: tiny
+| Etapa | Qué aprende | Consecuencia para el analista |
+|---|---|---|
+| **Pre-entrenamiento** | Lenguaje, hechos y patrones de enormes volúmenes de texto público | Conoce conceptos financieros generales, pero no datos posteriores a su **fecha de corte** |
+| **Post-entrenamiento** | Seguir instrucciones, conversar, negarse a ciertas tareas (incluye RLHF: retroalimentación humana) | Responde en tono servicial y seguro, **incluso cuando se equivoca** |
+| **Ajuste fino** (opcional) | Una tarea o estilo específico con datos propios | Rara vez necesario para research: suele bastar con buen contexto |
+
+: {tbl-colwidths="[20,40,40]"}
+:::
+
+---
+
+## Inferencia: cada vez que preguntamos
+
+::: smaller
+- El modelo **no aprende** de nuestra conversación: sus pesos están fijos. Lo que "recuerda" es lo que va en el **contexto**.
+- **Aleatoriedad:** el mismo prompt puede dar respuestas distintas (siguiente lámina).
+- **Razonamiento:** los modelos actuales pueden "pensar" antes de responder, generando pasos intermedios. Mejora tareas complejas, pero **esos tokens se pagan** y la respuesta tarda más.
+- **Herramientas:** búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer (**clase 02**).
+:::
+
+---
+
+## Aleatoriedad: la temperatura
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_temperatura.svg){.nostretch fig-alt="Gráfico de barras: con temperatura 0,3 el token ajustado tiene 97% de probabilidad; con temperatura 1, 62%; con temperatura 2, 40%, y los demás candidatos ganan probabilidad" width="740px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_temperatura.pdf){fig-alt="Gráfico de barras: con temperatura 0,3 el token ajustado tiene 97% de probabilidad; con temperatura 1, 62%; con temperatura 2, 40%, y los demás candidatos ganan probabilidad" width=95%}
+:::
+
+::: smaller
+Baja: respuestas repetibles. Alta: más variedad y más errores. En muchos modelos recientes ya no se ajusta.
+:::
+
+::: tiny
+Probabilidades ilustrativas (las del ejemplo del siguiente token), recalculadas con softmax a cada temperatura.
+:::
+
+---
+
+## `r fa("comments", fill = "steelblue")` Pregunta
+
+**Si un modelo tiene fecha de corte a mediados de 2026, ¿qué pasa si le preguntan por los resultados de una empresa publicados ayer, sin activar la búsqueda web?**
+
+# Pausa (15 min)
+
+# Bloque 4: Contexto y costos
+
+---
+
+## La ventana de contexto
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_ventana-contexto.svg){.nostretch fig-alt="La ventana de contexto se reparte entre instrucciones del sistema, historial, documentos adjuntos, la pregunta y el espacio para la respuesta, con un límite máximo de tokens" width="980px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_ventana-contexto.pdf){fig-alt="La ventana de contexto se reparte entre instrucciones del sistema, historial, documentos adjuntos, la pregunta y el espacio para la respuesta, con un límite máximo de tokens" width=100%}
+:::
+
+::: tiny
+Sobre el uso peor de la información en medio de contextos largos: Liu et al. (2023), *Lost in the Middle*.
+:::
+
+---
+
+## Lo que el modelo "ve" de un PDF
+
+Texto extraído de la tabla de hitos del reporte 3T25 de LATAM:
+
+```text
+HITOS                                            3T25   3T24    Var.
+                                                 3.856  3.287  +17,3%
+ Resultados e indicadores financieros clave      1.150   828   +38,9%
+ Ingresos totales (US$ millones)                 29,8%  25,2%  +4,6pp
+ EBITDAR ajustado (US$ millones)                  698    460   +51,6%
+ Margen EBITDAR ajustado                         18,1%  14,0%  +4,1pp
+```
+
+::: smaller
+Las etiquetas quedaron **desplazadas una fila**: leído así, el "margen EBITDAR" sería 698. Según cómo se extraiga el texto (o si el modelo ve la imagen de la página), la tabla llega bien o llega rota.
+
+**Moraleja:** verificar siempre las cifras contra el documento original.
+:::
+
+---
+
+## Precios por millón de tokens (USD)
+
+::: tiny
+| Proveedor | Modelo | Gama | Entrada | Salida |
+|---|---|---|---:|---:|
+| OpenAI | GPT-6.2 Astra | Alta | 8,00 | 40,00 |
+| OpenAI | GPT-6.2 Sol | Media | 2,00 | 10,00 |
+| OpenAI | GPT-6 Luna | Económica | 0,10 | 0,50 |
+| Anthropic | Claude Fable 5.2 | Alta | 8,00 | 40,00 |
+| Anthropic | Claude Opus 5.5 | Alta | 4,00 | 20,00 |
+| Anthropic | Claude Sonnet 5.5 | Media | 2,00 | 10,00 |
+| Anthropic | Claude Haiku 5.5 | Económica | 0,10 | 0,50 |
+| Google | Gemini 4 Carbon | Alta | 4,00 | 20,00 |
+| Google | Gemini 4 Hydrogen | Media | 1,50 | 7,50 |
+| Google | Gemini 3.8 Flash | Económica | 0,75 | 3,75 |
+| Google | Gemini 2.5 Flash-Lite | Económica | 0,10 | 0,40 |
+
+: {tbl-colwidths="[18,30,18,17,17]"}
+
+API, tarifa estándar, al 03-12-2026. Gemini 3.8 Flash sube a 1,50 / 7,50 el 01-01-2027.
+:::
+
+---
+
+## Ejercicio: ¿cuánto cuesta leer un reporte?
+
+::: smaller
+Reporte 3T25 de LATAM: 18 páginas, **83 mil caracteres ≈ 20 mil tokens** (estimación), más un resumen de 1.000 tokens. Un reporte cuesta entre **US\$0,0025 y US\$0,20**. ¿Y 500 empresas × 4 trimestres?
+:::
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_costos.svg){.nostretch fig-alt="Barras en escala logarítmica del costo de leer 2.000 reportes: 5 dólares con Haiku 5.5 o GPT-6 Luna, 37,5 con Gemini 3.8 Flash, 100 con Sonnet 5.5 o GPT-6.2 Sol, 200 con Opus 5.5 o Gemini 4 Carbon y 400 con Fable 5.2 o GPT-6.2 Astra" width="800px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_costos.pdf){fig-alt="Barras en escala logarítmica del costo de leer 2.000 reportes: 5 dólares con Haiku 5.5 o GPT-6 Luna, 37,5 con Gemini 3.8 Flash, 100 con Sonnet 5.5 o GPT-6.2 Sol, 200 con Opus 5.5 o Gemini 4 Carbon y 400 con Fable 5.2 o GPT-6.2 Astra" width=95%}
+:::
+
+::: smaller
+**80 veces** de diferencia entre modelos; aun así, lo caro es **revisar** el resultado.
+:::
+
+# Bloque 5: Capacidades y limitaciones
+
+---
+
+## Dónde ayuda en research financiero
+
+::: smaller
+| Tarea | Ejemplo |
+|---|---|
+| **Resumir** | Hitos de un reporte de resultados en 10 líneas |
+| **Extraer** | Ingresos, EBITDA, márgenes y guidance a una tabla |
+| **Comparar** | Dos trimestres, o tres empresas del mismo sector |
+| **Clasificar** | Tono de la gerencia: optimista, neutral, cauteloso |
+| **Traducir y redactar** | Borrador de una nota para el comité de inversiones |
+| **Programar** | Fórmulas de Excel o código Python para un modelo |
+
+: {tbl-colwidths="[25,75]"}
+
+Todas son tareas donde el analista **puede verificar** el resultado.
+:::
+
+---
+
+## Limitaciones que importan
+
+::: tiny
+| Limitación | Cómo se ve en research | Qué hacer |
+|---|---|---|
+| **Alucinación** | Cifras, citas o páginas inventadas | Pedir cita textual y página; contrastar |
+| **Cálculo** | Variaciones y márgenes mal calculados | Que use código o una planilla |
+| **Fecha de corte** | Datos de mercado desactualizados | Entregar la fuente o activar búsqueda |
+| **Variabilidad** | Respuestas distintas al mismo prompt | Prompts estructurados; repetir y comparar |
+| **Sesgo de la fuente** | Repite el tono promocional de la gerencia como si fuera un hecho | Separar hechos de opiniones |
+| **Confidencialidad** | Información privilegiada o de clientes en una herramienta externa | Usar solo información pública o herramientas aprobadas |
+
+: {tbl-colwidths="[18,42,40]"}
+:::
+
+---
+
+## Un ejemplo del propio reporte
+
+::: smaller
+El reporte de **resultados 3T25** de LATAM dice en su primer párrafo:
+
+> "…anunció hoy sus resultados financieros consolidados para el **segundo trimestre** que finalizó el **30 de junio** de 2025."
+
+Y en la sección de la gerencia:
+
+> "…los resultados de la compañía son estructuralmente sólidos y **no dependen de ciclos económicos**."
+
+**Preguntas:**
+
+1. ¿Un LLM detectará la inconsistencia de trimestre, o la repetirá?
+2. ¿Presentará la segunda frase como un hecho o como la opinión de la gerencia?
+:::
+
+# Cierre
+
+---
+
+## Actividad 01: un LLM frente a un reporte de resultados
+
+::: smaller
+**25 minutos, en parejas.** Usarán el reporte 3T25 de LATAM y un asistente de IA (ChatGPT, Claude o Gemini).
+
+1. **Ronda 1:** "Resume este reporte".
+2. **Ronda 2:** prompt estructurado con extracción de cifras y citas.
+3. **Ronda 3:** verificación contra el PDF.
+4. **Ronda 4:** costo estimado en tokens.
+
+Guía: **Actividad 01** en la sección Clases del sitio.
+:::
+
+---
+
+## Ideas clave
+
+::: smaller
+1. Un LLM **predice el siguiente token**: genera lo plausible, no necesariamente lo verdadero.
+2. **Tokens** determinan costo y límite de contexto; el modelo solo "sabe" lo que entrena y lo que le damos en el **contexto**.
+3. Leer documentos con IA es **barato**; el valor está en **verificar** y en hacer buenas preguntas.
+4. Úsenlo donde puedan **comprobar** el resultado.
+
+**Próxima clase (10-12):** agentes y flujos de trabajo: prompting, herramientas, memoria, RAG y automatización.
+:::
+
+---
+
+## Referencias
+
+::: tiny
+- Vaswani, A. et al. (2017). *Attention Is All You Need*. NeurIPS. <https://arxiv.org/abs/1706.03762>
+- Liu, N. F. et al. (2023). *Lost in the Middle: How Language Models Use Long Contexts*. <https://arxiv.org/abs/2307.03172>
+- Boonstra, L. (2025). *Prompt Engineering*. Google.
+- LATAM Airlines Group (2025). *Resultados 3T 2025*.
+- Embeddings: modelo abierto *paraphrase-multilingual-mpnet-base-v2* (sentence-transformers), proyección UMAP (McInnes et al., 2018). Script en `figuras/embeddings_2d.py`.
+- Precios: [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing), [Google](https://aistudio.google.com/docs/pricing), consultados el 03-12-2026.
+:::

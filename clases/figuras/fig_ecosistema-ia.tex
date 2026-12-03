@@ -1,0 +1,16 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[gris, minimum width=15cm, minimum height=7.6cm, anchor=north west] at (0,0) {};
+  \node[anchor=north west, font=\bfseries, color=gris] at (0.25,-0.2) {Inteligencia artificial};
+  \node[anchor=north west, font=\small, color=gris] at (0.25,-0.65) {Sistemas que realizan tareas que asociamos a la inteligencia};
+  \node[caja, minimum width=13.2cm, minimum height=5.9cm, anchor=north west] at (0.9,-1.2) {};
+  \node[anchor=north west, font=\bfseries, color=azul] at (1.15,-1.4) {Machine learning};
+  \node[anchor=north west, font=\small, color=azul] at (1.15,-1.85) {Aprende patrones desde datos (ej.: probabilidad de default)};
+  \node[caja, draw=azul!80!black, fill=azul!18, minimum width=11.4cm, minimum height=4.1cm, anchor=north west] at (1.8,-2.4) {};
+  \node[anchor=north west, font=\bfseries, color=azul!80!black] at (2.05,-2.6) {Deep learning e IA generativa};
+  \node[anchor=north west, font=\small, color=azul!80!black] at (2.05,-3.05) {Redes neuronales que generan texto, imágenes, audio o código};
+  \node[fuerte, text width=9.4cm, align=left, anchor=north west] at (2.7,-3.65) {\textbf{LLMs (modelos de lenguaje)}\\[2pt]\small Predicen el siguiente token: resumen reportes, extraen cifras, redactan informes y usan herramientas (agentes)};
+\end{tikzpicture}
+\end{document}

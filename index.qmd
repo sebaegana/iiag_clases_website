@@ -1,6 +1,6 @@
 ---
-title: "Curso Inversiones IA Generativa"
-subtitle: "Móodulo de IA generativa"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "42 horas · Facultad de Economía y Negocios, Universidad de Chile"
 date: last-modified
 lang: es
 format:
@@ -10,4 +10,32 @@ format:
     number-sections: false
 ---
 
-Este será el repositorio de los distintos materiales utilizados en el curso. 
+Este es el repositorio de los materiales utilizados en el programa.
+
+**Profesores:** Sebastián Egaña Santibáñez y Felipe Torres Fernández
+
+## Descripción
+
+El Programa de Formación Profesional en Inversiones con IA Generativa explora la aplicación de modelos de lenguaje (LLMs) como herramientas complementarias en el proceso de research financiero. Se estructura en torno a las perspectivas de análisis de inversiones top-down y bottom-up, integrando variables tanto micro como macroeconómicas en el análisis de oportunidades de inversión, combinando tesis temáticas, métricas cuantitativas y fuentes de datos no estructurados, con el objetivo de entender los principales drivers de valoración de empresas e inversiones.
+
+A lo largo del programa, los estudiantes aprenderán a automatizar tareas de análisis financiero mediante el uso de inteligencia artificial generativa, potenciando sus capacidades de interpretación, síntesis y generación de insights estratégicos. Esto incluye la lectura de reportes financieros, análisis de transcripciones y evaluación de señales de mercado para fundamentar decisiones de inversión.
+
+## Objetivo
+
+Aplicar modelos de lenguaje e inteligencia artificial generativa para automatizar y enriquecer el proceso de research financiero, integrando las perspectivas de análisis de inversiones top-down y bottom-up en la toma de decisiones de inversión.
+
+## Esquema de sesiones
+
+| Sesión | Contenido |
+|---|---|
+| 1 | Contexto actual de los mercados financieros e impacto de la IA en el research financiero |
+| 2 | Enfoques fundamental y técnico; hipótesis de mercados eficientes |
+| 3 y 4 | Valoración de renta variable: DCF, drivers, múltiplos y comparables |
+| 5 | Análisis técnico como complemento al análisis fundamental |
+| 6 a 12 | Herramientas de flujos de IA (Node.js, n8n, GCP, APIs de LLMs); modelos de lenguaje aplicados al análisis fundamental y técnico; evaluación de estrategias (Sharpe, Sortino, backtesting) |
+| 13 y 14 | Desarrollo y presentación del proyecto final |
+
+## Evaluación
+
+- Talleres y casos en clases: 50%
+- Proyecto aplicado: 50%

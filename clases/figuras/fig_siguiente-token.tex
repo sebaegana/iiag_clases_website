@@ -1,0 +1,16 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}
+  \node[gris, text width=3.0cm, minimum height=2.3cm] (txt) at (0,0) {\textbf{Texto}\\[2pt]\small ``LATAM reportó un EBITDAR''};
+  \node[caja, text width=3.2cm, minimum height=2.3cm] (tok) at (4.4,0) {\textbf{Tokens}\\[2pt]\small [LAT][AM][ report]\\{}[ó][ un][ EBIT][DAR]};
+  \node[fuerte, text width=2.6cm, minimum height=2.3cm] (mod) at (8.6,0) {\textbf{Modelo}\\[2pt]\small transformer\\(atención)};
+  \node[verde, text width=3.8cm, minimum height=2.3cm, align=left] (prob) at (13.2,0) {\textbf{Siguiente token}\\[2pt]\small ``ajustado'' \hfill 62\%\\``de'' \hfill 21\%\\``récord'' \hfill 5\%};
+  \draw[flecha] (txt) -- (tok);
+  \draw[flecha] (tok) -- (mod);
+  \draw[flecha] (mod) -- (prob);
+  \draw[flecha, dashed] (prob.south) -- ++(0,-0.9) -| (tok.south);
+  \node[font=\small, color=gris, fill=white] at (8.8,-2.05) {se agrega el token elegido y se repite, token a token};
+  \node[font=\footnotesize, color=gris] at (6.6,-2.9) {División en tokens y probabilidades ilustrativas: cada modelo tiene su propio tokenizador.};
+\end{tikzpicture}
+\end{document}

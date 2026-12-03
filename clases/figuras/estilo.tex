@@ -1,0 +1,19 @@
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,decorations.pathreplacing}
+\definecolor{azul}{HTML}{2F6DA3}
+\definecolor{verde}{HTML}{2E8B57}
+\definecolor{rojo}{HTML}{C0392B}
+\definecolor{gris}{HTML}{5F6B76}
+\tikzset{
+  caja/.style={draw=azul, fill=azul!8, rounded corners=3pt, thick, align=center, inner sep=6pt, minimum height=1cm},
+  verde/.style={caja, draw=verde, fill=verde!12},
+  rojo/.style={caja, draw=rojo, fill=rojo!10},
+  gris/.style={caja, draw=gris, fill=gris!12},
+  fuerte/.style={caja, draw=azul!80!black, fill=azul, text=white},
+  flecha/.style={-{Stealth[length=3mm]}, thick, color=gris},
+  flecharoja/.style={-{Stealth[length=3mm]}, thick, color=rojo}
+}

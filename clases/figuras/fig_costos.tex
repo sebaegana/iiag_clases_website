@@ -1,0 +1,32 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\begin{document}
+% Costo de leer 2.000 reportes (20 mil tokens de entrada y 1.000 de salida cada uno),
+% con los precios de API revisados el 03-12-2026.
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=7.2cm,
+  xbar, bar width=0.6cm,
+  xmode=log, log basis x=10,
+  xmin=1, xmax=2000,
+  xtick={1,10,100,1000},
+  xticklabels={US\$1, US\$10, US\$100, US\$1.000},
+  xlabel={Costo de leer 2.000 reportes (escala logarítmica)},
+  label style={font=\small, color=gris},
+  ytick=data,
+  yticklabels={Haiku 5.5 / GPT-6 Luna, Gemini 3.8 Flash, Sonnet 5.5 / GPT-6.2 Sol, Opus 5.5 / Gemini 4 Carbon, Fable 5.2 / GPT-6.2 Astra},
+  yticklabel style={font=\small, align=right},
+  y dir=reverse,
+  enlarge y limits=0.15,
+  xmajorgrids, grid style={gris!25},
+  axis lines*=left,
+  nodes near coords, point meta=explicit symbolic,
+  nodes near coords align={horizontal},
+  every node near coord/.append style={font=\small, color=black!85, anchor=west, xshift=2pt},
+]
+\addplot[draw=azul!80!black, fill=azul] coordinates {(5,0) [US\$5] (37.5,1) [US\$37,5] (100,2) [US\$100] (200,3) [US\$200] (400,4) [US\$400]};
+\end{axis}
+\end{tikzpicture}
+\end{document}

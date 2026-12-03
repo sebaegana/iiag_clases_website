@@ -5,15 +5,15 @@ format: html
 
 # Contacto
 
-**Sebastián Egaña Santibáñez**  
-Docente del curso  
+**Sebastián Egaña Santibáñez**
+Profesor del programa
 
-- 📧 segana@fen.uchile.cl  
+- 📧 segana@fen.uchile.cl
 - 💼 [LinkedIn](https://linkedin.com/in/sebaegana)
-- 💻[Página Web](https://segana.netlify.app) 
-- 🐈[Github](https://github.com/sebaegana)
+- 💻 [Página Web](https://segana.netlify.app)
+- 🐈 [Github](https://github.com/sebaegana)
 
+**Felipe Torres Fernández**
+Profesor del programa
 
-
-
-
+- 📧 ftorres@fen.uchile.cl
