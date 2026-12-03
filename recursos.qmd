@@ -3,24 +3,33 @@ title: "Recursos"
 format: html
 ---
 
+# Bibliografía del programa
+
+## Obligatoria
+
+- **Andreessen, M.** (2023). *Why AI Will Save the World.*
+- **Damodaran, A.** (2006). *Valuation Approaches and Metrics: A Survey of the Theory and Evidence.* Stern School of Business.
+- **Boonstra, L.** (2025). *Prompt Engineering.* Google.
+- Reportes y datasets provistos por el docente en cada sesión.
+
+## Complementaria
+
+- **McKinsey & Co.** (2005). *Valuation: Measuring and Managing the Value of Companies* (4th ed.). Wiley.
+- **Damodaran, A.** (2017). *Narrative and Numbers: The Value of Stories in Business.* Columbia.
+- **Chishti, S. et al.** (2020). *The AI Book* (1st ed.). Wiley.
+- **McKinsey & Co.** (2023). Reportes sobre IA y servicios financieros.
+- Recursos gratuitos de Damodaran sobre valorización: <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcastvalonline.htm>
+- Papers seleccionados sobre uso de LLMs en finanzas.
+- **n8n Community.** (s. f.). *Docs and Tutorials - Getting started with n8n.* <https://community.n8n.io/c/getting-started-with-n8n/docs-and-tutorials/6>
+- **n8n-io.** (s. f.). *n8n Documentation Repository* (GitHub). <https://github.com/n8n-io/n8n-docs>
+- **n8n.** (s. f.). *n8n Documentation.* <https://docs.n8n.io>
+
 # Recursos adicionales
 
 ## Papers
 
-- **Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I.** (2017). *Attention Is All You Need.* Advances in Neural Information Processing Systems (NeurIPS).  
+- **Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I.** (2017). *Attention Is All You Need.* Advances in Neural Information Processing Systems (NeurIPS).
   Disponible en: <https://arxiv.org/abs/1706.03762>
 
-- **OpenAI et al.** (2019). *Dota 2 with Large-Scale Deep Reinforcement Learning.* arXiv preprint arXiv:1912.06680.  
+- **OpenAI et al.** (2019). *Dota 2 with Large-Scale Deep Reinforcement Learning.* arXiv preprint arXiv:1912.06680.
   Disponible en: <https://arxiv.org/pdf/1912.06680>
-
-## Libros
-
-## Otros documentos
-
-
-## Enlaces
-
-
-
-
-

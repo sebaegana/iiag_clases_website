@@ -1,0 +1,17 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}[bloque/.style={text width=#1, minimum height=1.7cm, anchor=west, inner sep=4pt}]
+  \node[font=\bfseries, color=gris, anchor=west] at (0,1.2) {Ventana de contexto: todo lo que el modelo ``ve'' en una consulta};
+  \node[gris, bloque=2.1cm] at (0,0) {\small Instrucciones del sistema};
+  \node[gris, bloque=2.1cm] at (2.5,0) {\small Historial de la conversación};
+  \node[caja, bloque=4.4cm] at (5.0,0) {\small Documentos adjuntos (ej.: reporte 3T25, $\approx$20 mil tokens)};
+  \node[caja, bloque=1.7cm] at (9.8,0) {\small Pregunta};
+  \node[verde, bloque=2.6cm] at (11.9,0) {\small Espacio para la respuesta};
+  \draw[thick, color=azul!80!black] (0,-1.25) -- (14.9,-1.25);
+  \draw[thick, color=azul!80!black] (0,-1.1) -- (0,-1.4);
+  \draw[thick, color=azul!80!black] (14.9,-1.1) -- (14.9,-1.4);
+  \node[font=\small, color=azul!80!black, fill=white] at (7.45,-1.25) {límite del modelo (hoy, de cientos de miles a 1 millón de tokens)};
+  \node[rojo, text width=14.3cm, anchor=west] at (0,-2.4) {\small Si se supera el límite, el contenido se rechaza o se pierde. Aun dentro del límite, la información en medio de textos muy largos tiende a usarse peor.};
+\end{tikzpicture}
+\end{document}

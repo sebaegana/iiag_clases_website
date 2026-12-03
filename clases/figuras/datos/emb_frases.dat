@@ -1,0 +1,29 @@
+x;y;categoria;etiqueta
+3.608;5.487;rentabilidad;Margen EBITDA +4 pp
+7.198;5.163;rentabilidad;Rentabilidad operacional mejora
+5.503;6.056;rentabilidad;Utilidad neta +25\%
+1.505;6.277;rentabilidad;Márgenes se comprimen
+6.588;1.212;rentabilidad;Pérdida en el trimestre
+7.484;7.091;deuda;Apalancamiento baja a 1,5x
+4.458;2.459;deuda;Refinanciamiento de bonos
+2.213;4.058;deuda;Deuda neta aumenta
+6.772;3.672;deuda;Mejora del rating
+4.006;3.482;deuda;Prepago de crédito
+0.758;0.850;accionista;Dividendo extraordinario
+4.130;0.680;accionista;Recompra de acciones
+6.548;0.366;accionista;Cancelación de acciones
+2.015;1.561;accionista;Reparto del 30\%
+2.683;0.000;accionista;Aumento de capital
+1.482;4.971;operacion;Capacidad +9\%
+1.899;9.960;operacion;Ocupación 85\%
+0.757;8.932;operacion;Seis rutas nuevas
+0.000;9.600;operacion;Compra de 24 aviones
+4.214;9.611;operacion;Más pasajeros en Brasil
+4.950;7.811;macro;Sube la TPM
+7.941;8.236;macro;Inflación se modera
+6.834;9.253;macro;Dólar se aprecia
+3.079;7.085;macro;Sube el petróleo
+9.392;9.334;macro;PIB bajo lo esperado
+10.000;7.403;otro;Partido empatado
+1.073;8.001;otro;Receta de pan
+7.608;10.000;otro;Lluvia en Santiago

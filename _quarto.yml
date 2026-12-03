@@ -1,9 +1,12 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "clases/*_laminas.pdf"
+    - "clases/materials/Earning-Release-Q325-SPA.pdf"
 
 website:
-  title: "Curso IA Generativa y LLMs para la Transformación Organizacional"
+  title: "Programa de Formación Profesional en Inversiones con IA Generativa"
   navbar:
     left:
       - text: "Inicio"

@@ -1,0 +1,33 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=15cm, height=7.5cm,
+  ybar, bar width=0.55cm,
+  enlarge x limits=0.13,
+  ymin=0, ymax=110,
+  ylabel={Probabilidad (\%)},
+  symbolic x coords={ajustado,de,consolidado,récord,positivo},
+  xtick=data,
+  xticklabel style={font=\small},
+  x tick label as interval=false,
+  xlabel={Candidatos para el token que sigue a ``LATAM reportó un EBITDAR \ldots''},
+  label style={font=\small, color=gris},
+  ytick={0,25,50,75,100},
+  ymajorgrids, grid style={gris!25},
+  axis lines*=left,
+  nodes near coords, point meta=explicit symbolic,
+  every node near coord/.append style={font=\scriptsize, color=black!80},
+  legend style={at={(0.98,0.97)}, anchor=north east, draw=none, font=\small, fill=white},
+  legend cell align=left,
+]
+\addplot[draw=azul!80!black, fill=azul] table[x=token, y=T03, meta=L03, col sep=semicolon] {datos/temperatura.dat};
+\addplot[draw=gris, fill=gris!45] table[x=token, y=T10, meta=L10, col sep=semicolon] {datos/temperatura.dat};
+\addplot[draw=rojo, fill=rojo!45] table[x=token, y=T20, meta=L20, col sep=semicolon] {datos/temperatura.dat};
+\legend{Temperatura baja (0{,}3): casi determinista, Temperatura 1: distribución original, Temperatura alta (2): más variedad y más riesgo}
+\end{axis}
+\end{tikzpicture}
+\end{document}

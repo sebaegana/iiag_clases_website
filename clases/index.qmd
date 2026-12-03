@@ -1,40 +1,61 @@
 ---
 title: "Clases"
 listing:
-  contents: "*.qmd"        # lista todas las clases .qmd del directorio
-  sort: "listing_title"
-  type: default
-  fields: [listing_title]
+  - id: clases-actuales
+    contents:
+      - "202612_diapo01_fundamentos-ia-generativa.qmd"
+    template: "_listado-clases.ejs.md"
+    sort: "listing_title"
+    fields: [listing_title, pdf]
+  - id: actividades
+    contents:
+      - "202612_actividad01_llm-reporte-resultados.qmd"
+    template: "_listado-clases.ejs.md"
+    sort: "listing_title"
+    fields: [listing_title, pdf]
 ---
 
-# Clases del curso
+# Clases del programa
 
-Primero verás el **material PDF** adicional.  
-Más abajo, las **clases en formato Quarto (.qmd)** se listan automáticamente.
+::: {#clases-actuales}
+:::
 
----
+Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf)
 
-## Clases Inversiones
+# Actividades
+
+::: {#actividades}
+:::
+
+# Calendario
+
+| N° | Fecha | Bloque | Enfoque |
+|---|---|---|---|
+| 1 | 03-12-2026 | IA | Fundamentos de IA generativa |
+| 2 | 10-12-2026 | IA | Agentes y flujos de trabajo |
+| 3 | 15-12-2026 | Finanzas | Marcos de análisis financiero |
+| 4 | 17-12-2026 | IA aplicada | IA para research financiero |
+| 5 | 22-12-2026 | Finanzas | Análisis fundamental y valoración |
+| 6 | 29-12-2026 | IA aplicada | LLMs para análisis fundamental |
+| 7 | 05-01-2027 | Finanzas | Análisis técnico |
+| 8 | 07-01-2027 | IA aplicada | IA para análisis técnico |
+| 9 | 12-01-2027 | Finanzas | Evaluación de estrategias |
+| 10 | 14-01-2027 | IA aplicada | IA para evaluación y automatización |
+| 11 | 19-01-2027 | Finanzas | Integración de enfoques |
+| 12 | 21-01-2027 | IA aplicada | Diseño del flujo completo de research asistido por IA |
+| 13 | 26-01-2027 | Caso aplicado | Desarrollo del caso integrado |
+| 14 | 28-01-2027 | Caso aplicado | Presentación y evaluación del informe final |
+
+# Material 2025
+
+Presentaciones de la versión anterior del programa, mantenidas como referencia.
 
 ```{r, results='asis', echo=FALSE}
-# Carpeta donde están los PDF
 pdf_dir <- "clases_inversiones"
-
-# Verificar si existe
-if (!dir.exists(pdf_dir)) {
-  cat("- *(No existe la carpeta `clases_inversiones/`)*")
+pdf_files <- list.files(pdf_dir, pattern = "\\.pdf$")
+if (length(pdf_files) == 0) {
+  cat("- *(Sin material)*")
 } else {
-  # Buscar PDFs dentro de esa carpeta
-  pdf_files <- list.files(pdf_dir, pattern = "\\.pdf$", full.names = TRUE)
-  
-  if (length(pdf_files) == 0) {
-    cat("- *(No hay archivos PDF en la carpeta `clases_inversiones/`)*")
-  } else {
-    rel <- file.path(pdf_dir, basename(pdf_files))
-    bullets <- paste0("- [", basename(rel), "](", rel, ")")
-    cat(paste(bullets, collapse = "\n"))
-  }
+  cat(paste0("- [", pdf_files, "](", file.path(pdf_dir, pdf_files), ")", collapse = "\n"))
 }
 ```
-
-## Clases IA generativa

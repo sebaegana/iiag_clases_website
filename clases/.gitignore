@@ -1,1 +1,10 @@
 /.quarto/
+
+**/*.quarto_ipynb
+
+figuras/build/
+
+# Copias locales de los renders (la versión publicada está en docs/)
+/*.html
+/*.pdf
+/*_files/

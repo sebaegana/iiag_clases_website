@@ -2,10 +2,8 @@
   {
     "listing": "/clases/index.html",
     "items": [
-      "/clases/notebook_01.pdf",
-      "/clases/notebook_02.pdf",
-      "/clases/requirements_01.pdf",
-      "/clases/trabajo_01.pdf"
+      "/clases/202612_diapo01_fundamentos-ia-generativa.html",
+      "/clases/202612_actividad01_llm-reporte-resultados.html"
     ]
   }
 ]
