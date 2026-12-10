@@ -190,7 +190,7 @@ Sus tokenizadores son de generaciones anteriores (GPT-4, Claude, Llama, Gemma): 
 - Textos que aparecen en contextos parecidos quedan **cerca** en ese espacio; textos sin relación quedan **lejos**.
 - No podemos ver mil dimensiones, pero sí **proyectarlas a 2D** para hacernos una idea.
 
-**La próxima clase** usaremos embeddings para buscar en documentos propios (RAG).
+Con embeddings se construyen buscadores por significado sobre documentos propios (RAG).
 :::
 
 ---
@@ -288,7 +288,7 @@ En "la **compañía** aumentó su capacidad 9,3% y **su** factor de ocupación l
 - El modelo **no aprende** de nuestra conversación: sus pesos están fijos. Lo que "recuerda" es lo que va en el **contexto**.
 - **Aleatoriedad:** el mismo prompt puede dar respuestas distintas (siguiente lámina).
 - **Razonamiento:** los modelos actuales pueden "pensar" antes de responder, generando pasos intermedios. Mejora tareas complejas, pero **esos tokens se pagan** y la respuesta tarda más.
-- **Herramientas:** búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer (**clase 02**).
+- **Herramientas:** búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer.
 :::
 
 ---
@@ -444,7 +444,7 @@ Todas son tareas donde el analista **puede verificar** el resultado.
 
 ## Un ejemplo del propio reporte
 
-::: smaller
+::: tiny
 El reporte de **resultados 3T25** de LATAM dice en su primer párrafo:
 
 > "…anunció hoy sus resultados financieros consolidados para el **segundo trimestre** que finalizó el **30 de junio** de 2025."
@@ -485,8 +485,6 @@ Guía: **Actividad 01** en la sección Clases del sitio.
 2. **Tokens** determinan costo y límite de contexto; el modelo solo "sabe" lo que entrena y lo que le damos en el **contexto**.
 3. Leer documentos con IA es **barato**; el valor está en **verificar** y en hacer buenas preguntas.
 4. Úsenlo donde puedan **comprobar** el resultado.
-
-**Próxima clase (10-12):** agentes y flujos de trabajo: prompting, herramientas, memoria, RAG y automatización.
 :::
 
 ---

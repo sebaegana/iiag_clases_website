@@ -1,0 +1,21 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{c/.style={text width=3.1cm, minimum height=1.6cm, font=\small}}
+  \node[gris, c] (tr) at (-5.2,0) {\textbf{Disparador}\\un chat, un correo,\\un horario, un\\reporte nuevo};
+  \node[fuerte, text width=3.6cm, minimum height=2.6cm] (ag) at (0,0)
+    {\textbf{Agente}\\[3pt]\small modelo (LLM)\\+ instrucciones\\(prompt de sistema)};
+  \node[verde, c] (sa) at (5.2,0) {\textbf{Resultado}\\respuesta, informe,\\fila en una planilla,\\alerta};
+  \node[caja, c] (he) at (-3.9,-3.3) {\textbf{Herramientas}\\buscar, calcular,\\leer planillas, APIs};
+  \node[caja, c] (me) at (0,-3.3)  {\textbf{Memoria}\\conversación y\\notas guardadas};
+  \node[caja, c] (co) at (3.9,-3.3)  {\textbf{Conocimiento}\\documentos (RAG)};
+  \draw[flecha] (tr) -- (ag);
+  \draw[flecha] (ag) -- (sa);
+  \foreach \n in {he, me, co} \draw[{Stealth[length=2.6mm]}-{Stealth[length=2.6mm]}, thick, color=gris] (ag) -- (\n);
+  % ciclo
+  \draw[-{Stealth[length=2.6mm]}, thick, color=rojo] (ag.north west) ++(0.3,0) arc[start angle=200, end angle=-20, x radius=1.6cm, y radius=0.9cm];
+  \node[font=\small\bfseries, color=rojo] at (0,2.75) {pensar $\rightarrow$ actuar $\rightarrow$ observar $\rightarrow$ repetir};
+\end{tikzpicture}
+\end{document}

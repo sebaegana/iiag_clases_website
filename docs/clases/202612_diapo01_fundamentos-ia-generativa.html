@@ -1051,9 +1051,10 @@ margin-right: 0; }
   <style>
 .smaller { font-size: 85%; }
 .tiny { font-size: 70%; }
+.micro { font-size: 58%; }
 .reveal table { width: 100%; table-layout: fixed; }
-.reveal table th, .reveal table td { word-wrap: break-word; overflow-wrap: break-word; }
-.reveal .tiny table th, .reveal .tiny table td { padding: 0.12em 0.4em; }
+.reveal table th, .reveal table td { word-wrap: break-word; overflow-wrap: break-word; padding: 0.15em 0.4em; line-height: 1.2; }
+.reveal .tiny table th, .reveal .tiny table td, .reveal .micro table th, .reveal .micro table td { padding: 0.1em 0.35em; }
 .reveal pre code { font-size: 0.75em; line-height: 1.25; }
 </style>
 
@@ -1296,7 +1297,7 @@ Sebastián Egaña Santibáñez
 <li>Textos que aparecen en contextos parecidos quedan <strong>cerca</strong> en ese espacio; textos sin relación quedan <strong>lejos</strong>.</li>
 <li>No podemos ver mil dimensiones, pero sí <strong>proyectarlas a 2D</strong> para hacernos una idea.</li>
 </ul>
-<p><strong>La próxima clase</strong> usaremos embeddings para buscar en documentos propios (RAG).</p>
+<p>Con embeddings se construyen buscadores por significado sobre documentos propios (RAG).</p>
 </div>
 </section>
 <section id="la-idea-términos-financieros-en-un-mapa" class="slide level2">
@@ -1388,7 +1389,7 @@ Sebastián Egaña Santibáñez
 <li>El modelo <strong>no aprende</strong> de nuestra conversación: sus pesos están fijos. Lo que “recuerda” es lo que va en el <strong>contexto</strong>.</li>
 <li><strong>Aleatoriedad:</strong> el mismo prompt puede dar respuestas distintas (siguiente lámina).</li>
 <li><strong>Razonamiento:</strong> los modelos actuales pueden “pensar” antes de responder, generando pasos intermedios. Mejora tareas complejas, pero <strong>esos tokens se pagan</strong> y la respuesta tarda más.</li>
-<li><strong>Herramientas:</strong> búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer (<strong>clase 02</strong>).</li>
+<li><strong>Herramientas:</strong> búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer.</li>
 </ul>
 </div>
 </section>
@@ -1652,7 +1653,7 @@ Sebastián Egaña Santibáñez
 </section>
 <section id="un-ejemplo-del-propio-reporte" class="slide level2">
 <h2>Un ejemplo del propio reporte</h2>
-<div class="smaller">
+<div class="tiny">
 <p>El reporte de <strong>resultados 3T25</strong> de LATAM dice en su primer párrafo:</p>
 <blockquote>
 <p>“…anunció hoy sus resultados financieros consolidados para el <strong>segundo trimestre</strong> que finalizó el <strong>30 de junio</strong> de 2025.”</p>
@@ -1695,7 +1696,6 @@ Sebastián Egaña Santibáñez
 <li>Leer documentos con IA es <strong>barato</strong>; el valor está en <strong>verificar</strong> y en hacer buenas preguntas.</li>
 <li>Úsenlo donde puedan <strong>comprobar</strong> el resultado.</li>
 </ol>
-<p><strong>Próxima clase (10-12):</strong> agentes y flujos de trabajo: prompting, herramientas, memoria, RAG y automatización.</p>
 </div>
 </section>
 <section id="referencias" class="slide level2">

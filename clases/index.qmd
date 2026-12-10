@@ -4,12 +4,14 @@ listing:
   - id: clases-actuales
     contents:
       - "202612_diapo01_fundamentos-ia-generativa.qmd"
+      - "202612_diapo02_agentes-flujos-trabajo.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
   - id: actividades
     contents:
       - "202612_actividad01_llm-reporte-resultados.qmd"
+      - "202612_actividad02_asistente-documentos.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
@@ -20,7 +22,7 @@ listing:
 ::: {#clases-actuales}
 :::
 
-Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf)
+Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf) · [Clase 02](202612_diapo02_agentes-flujos-trabajo_laminas.pdf)
 
 # Actividades
 

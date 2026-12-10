@@ -1,0 +1,33 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{sansmath}
+\begin{document}
+\sansmath
+% Agente de 8 pasos: cada llamada al modelo reenvía todo lo anterior.
+% Base 3.500 tokens (instrucciones, herramientas y pregunta); cada paso suma 2.300.
+\begin{tikzpicture}
+\begin{axis}[
+  width=14cm, height=7.2cm,
+  ybar, bar width=0.65cm,
+  xmin=0.4, xmax=8.6, ymin=0, ymax=112,
+  xtick={1,...,8},
+  xlabel={Paso del agente (una llamada al modelo por paso)},
+  ylabel={Miles de tokens de entrada},
+  label style={font=\small, color=gris},
+  ticklabel style={font=\small},
+  ymajorgrids, grid style={gris!25},
+  axis lines*=left,
+  legend style={at={(0.5,-0.22)}, anchor=north, legend columns=2, draw=none, font=\small},
+  legend style={/tikz/every even column/.append style={column sep=0.5cm}},
+  legend cell align=left,
+]
+\addplot[draw=azul!80!black, fill=azul] table[x=paso, y=entrada, col sep=semicolon] {datos/costo_agente.dat};
+\addlegendentry{Tokens que lee el modelo en ese paso}
+\addplot[sharp plot, thick, color=rojo, mark=*, mark size=2.2pt] table[x=paso, y=acumulado, col sep=semicolon] {datos/costo_agente.dat};
+\addlegendentry{Acumulado}
+\node[font=\small, color=rojo, anchor=east, align=right] at (axis cs:7.75,95) {92 mil tokens: 26 veces\\una consulta simple (3.500)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

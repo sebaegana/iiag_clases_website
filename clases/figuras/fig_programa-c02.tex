@@ -1,0 +1,47 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\begin{tikzpicture}[
+  ses/.style={text width=1.8cm, minimum height=2.6cm, align=center, inner sep=3pt, font=\footnotesize},
+  ia/.style={fuerte, ses},
+  fin/.style={gris, ses},
+  apl/.style={verde, ses},
+  caso/.style={rojo, ses},
+  num/.style={font=\bfseries\small},
+  hoy/.style={line width=2.2pt, draw=black}
+]
+  % Fila 1: sesiones 1 a 7
+  \node[ia] (s1) at (0,0)    {{\bfseries\small 1}\\03-12\\Fundamentos de IA generativa};
+  \node[ia, hoy] (s2) at (2.5,0)  {{\bfseries\small 2}\\10-12\\Agentes y flujos};
+  \node[fin] (s3) at (5.0,0)  {{\bfseries\small 3}\\15-12\\Marcos de análisis};
+  \node[apl] (s4) at (7.5,0)  {{\bfseries\small 4}\\17-12\\IA para research};
+  \node[fin] (s5) at (10.0,0)  {{\bfseries\small 5}\\22-12\\Fundamental y valoración};
+  \node[apl] (s6) at (12.5,0) {{\bfseries\small 6}\\29-12\\LLMs y análisis fundamental};
+  \node[fin] (s7) at (15.0,0) {{\bfseries\small 7}\\05-01\\Análisis técnico};
+  % Fila 2: sesiones 8 a 14
+  \node[apl] (s8)  at (0,-3.3)    {{\bfseries\small 8}\\07-01\\IA para análisis técnico};
+  \node[fin] (s9)  at (2.5,-3.3)  {{\bfseries\small 9}\\12-01\\Evaluación de estrategias};
+  \node[apl] (s10) at (5.0,-3.3)  {{\bfseries\small 10}\\14-01\\IA para evaluación};
+  \node[fin] (s11) at (7.5,-3.3)  {{\bfseries\small 11}\\19-01\\Integración de enfoques};
+  \node[apl] (s12) at (10.0,-3.3)  {{\bfseries\small 12}\\21-01\\Flujo completo con IA};
+  \node[caso] (s13) at (12.5,-3.3) {{\bfseries\small 13}\\26-01\\Desarrollo del caso};
+  \node[caso] (s14) at (15.0,-3.3) {{\bfseries\small 14}\\28-01\\Informe final};
+  % Conexiones
+  \foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5,s5/s6,s6/s7,s8/s9,s9/s10,s10/s11,s11/s12,s12/s13,s13/s14}
+    \draw[flecha] (\a) -- (\b);
+  \draw[flecha, rounded corners=6pt] (s7.south) -- ++(0,-0.25) -| (s8.north);
+  % Etiqueta "hoy"
+  \node[font=\bfseries\small, above=2pt of s2] {Hoy};
+  % Leyenda
+  \node[ia,   text width=0.35cm, minimum height=0.35cm] (l1) at (0.6,-5.2) {};
+  \node[anchor=west, font=\small] at (l1.east) {IA (base)};
+  \node[fin,  text width=0.35cm, minimum height=0.35cm] (l2) at (4.0,-5.2) {};
+  \node[anchor=west, font=\small] at (l2.east) {Finanzas};
+  \node[apl,  text width=0.35cm, minimum height=0.35cm] (l3) at (7.2,-5.2) {};
+  \node[anchor=west, font=\small] at (l3.east) {IA aplicada};
+  \node[caso, text width=0.35cm, minimum height=0.35cm] (l4) at (10.7,-5.2) {};
+  \node[anchor=west, font=\small] at (l4.east) {Caso integrado};
+\end{tikzpicture}
+\end{document}

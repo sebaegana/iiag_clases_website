@@ -4,6 +4,7 @@ project:
   resources:
     - "clases/*_laminas.pdf"
     - "clases/materials/Earning-Release-Q325-SPA.pdf"
+    - "clases/materials/Results_-_SPA_2Q2025.pdf"
 
 website:
   title: "Programa de Formación Profesional en Inversiones con IA Generativa"

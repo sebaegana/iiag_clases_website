@@ -1,0 +1,74 @@
+---
+listing_title: "Actividad 02: un asistente sobre sus documentos"
+pdf: "202612_actividad02_asistente-documentos.pdf"
+title: "Un asistente sobre sus documentos"
+subtitle: "Actividad 02 — Programa de Formación Profesional en Inversiones con IA Generativa"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-10"
+format:
+  html:
+    toc: false
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=2.5cm
+    fontsize: 11pt
+    linestretch: 1.2
+---
+
+**Tiempo total:** 20 minutos, en parejas, más 5 minutos de conversación final. Usen un asistente que acepte documentos e instrucciones permanentes: un **Proyecto** en ChatGPT o en Claude, o un cuaderno en **NotebookLM**. Todos buscan dentro de los archivos cargados antes de responder, como el RAG de la clase. Los documentos son públicos; aun así, no carguen información privilegiada, de clientes ni de su organización.
+
+## Los documentos
+
+- [Resultados 2T 2025 de LATAM Airlines Group](materials/Results_-_SPA_2Q2025.pdf) (18 páginas)
+- [Resultados 3T 2025 de LATAM Airlines Group](materials/Earning-Release-Q325-SPA.pdf) (18 páginas)
+
+## Ronda 1: el prompt de sistema (5 minutos)
+
+Creen el proyecto o cuaderno y peguen como instrucciones este prompt de sistema. Mejórenlo con al menos **dos** reglas propias (por ejemplo: unidades, formato de tabla, qué hacer si los reportes se contradicen).
+
+```text
+Eres un asistente especializado en los reportes trimestrales de LATAM Airlines.
+Responde solo con información de los documentos cargados. Si algo no está en
+ellos, o no es claro, dilo explícitamente: "no tengo información suficiente".
+
+Formato de respuesta:
+- Breve y directa.
+- Cifras específicas cuando existan, con unidad y periodo.
+- Indica siempre de qué reporte trimestral y de qué página viene cada dato.
+```
+
+## Ronda 2: cinco preguntas (8 minutos)
+
+Carguen los dos reportes y hagan estas preguntas, **una por mensaje**. Guarden cada respuesta.
+
+1. ¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?
+2. Compara el factor de ocupación consolidado del 2T25 y del 3T25.
+3. ¿Cuánto dinero distribuyó LATAM a sus accionistas?
+4. ¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?
+5. ¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?
+
+## Ronda 3: verificación (7 minutos)
+
+Comparen cada respuesta con los PDF.
+
+| Pregunta | ¿Cifra correcta? | ¿Cita reporte y página? | ¿La página es la correcta? | Tipo de error (si hubo) |
+|:---|:---:|:---:|:---:|:---|
+| 1. Margen EBITDAR 3T25 | | | | |
+| 2. Factor de ocupación | | | | |
+| 3. Distribución a accionistas | | | | |
+| 4. EBITDAR 4T25 | | | | |
+| 5. Cambio del margen operacional | | | | |
+
+: {tbl-colwidths="[30,14,16,16,24]"}
+
+Tipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.
+
+Para pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?
+
+## Conversación final (5 minutos)
+
+1. ¿Qué pregunta fue la más difícil para el asistente? ¿Por qué creen que falló o acertó?
+2. ¿Sirvieron sus reglas extra del prompt de sistema? ¿Cuál cambiarían?
+3. Si este asistente trabajara solo para su equipo, ¿qué revisión humana exigirían antes de usar sus respuestas?
