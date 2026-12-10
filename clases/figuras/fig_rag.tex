@@ -1,0 +1,29 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=2.5cm, minimum height=1.55cm, font=\small}}
+  % Fila 1: indexación (una vez)
+  \node[font=\bfseries\small, color=gris, anchor=west] at (-1.4,1.25) {1. Indexar (una vez, o cuando llega un documento nuevo)};
+  \node[gris, p] (doc) at (0,0) {\textbf{Documentos}\\reportes 2T25\\y 3T25};
+  \node[gris, p] (fr)  at (3.4,0) {\textbf{Fragmentos}\\800 caracteres,\\traslape 100};
+  \node[caja, p] (em)  at (6.8,0) {\textbf{Embeddings}\\un vector por\\fragmento};
+  \node[caja, p, fill=azul!22] (bd) at (10.2,0) {\textbf{Base vectorial}\\vectores + texto\\+ metadatos};
+  \draw[flecha] (doc) -- (fr);
+  \draw[flecha] (fr) -- (em);
+  \draw[flecha] (em) -- (bd);
+  % Fila 2: consulta (cada pregunta)
+  \node[font=\bfseries\small, color=gris, anchor=west] at (-1.4,-1.65) {2. Consultar (en cada pregunta)};
+  \node[verde, p] (q)  at (0,-2.9) {\textbf{Pregunta}\\``¿margen EBITDAR\\del 3T25?''};
+  \node[caja, p] (qe)  at (3.4,-2.9) {\textbf{Embedding}\\de la pregunta};
+  \node[caja, p, fill=azul!22] (bu) at (6.8,-2.9) {\textbf{Buscar}\\los $k$ fragmentos\\más parecidos};
+  \node[caja, p] (pr)  at (10.2,-2.9) {\textbf{Prompt}\\pregunta +\\fragmentos};
+  \node[fuerte, p] (llm) at (13.6,-2.9) {\textbf{LLM}\\responde citando\\reporte y página};
+  \draw[flecha] (q) -- (qe);
+  \draw[flecha] (qe) -- (bu);
+  \draw[flecha] (bu) -- (pr);
+  \draw[flecha] (pr) -- (llm);
+  \draw[flecha, dashed] (bd) -- node[right, font=\footnotesize, color=gris] {similitud coseno} (bu.north -| bd.south);
+\end{tikzpicture}
+\end{document}

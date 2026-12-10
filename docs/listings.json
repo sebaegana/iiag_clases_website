@@ -3,7 +3,9 @@
     "listing": "/clases/index.html",
     "items": [
       "/clases/202612_diapo01_fundamentos-ia-generativa.html",
-      "/clases/202612_actividad01_llm-reporte-resultados.html"
+      "/clases/202612_diapo02_agentes-flujos-trabajo.html",
+      "/clases/202612_actividad01_llm-reporte-resultados.html",
+      "/clases/202612_actividad02_asistente-documentos.html"
     ]
   }
 ]

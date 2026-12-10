@@ -1,0 +1,22 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{nivel/.style={text width=3.5cm, minimum height=3.1cm, align=center, inner sep=5pt}}
+  \node[gris, nivel] (a) at (0,0)
+    {\textbf{Automatización}\\[3pt]\small reglas fijas:\\si pasa X, haz Y\\[4pt]\footnotesize\itshape llega un reporte $\rightarrow$\\se guarda en Drive};
+  \node[caja, nivel] (b) at (4.5,0)
+    {\textbf{Automatización con IA}\\[3pt]\small un paso lo hace un LLM\\[4pt]\footnotesize\itshape llega un reporte $\rightarrow$\\LLM extrae cifras $\rightarrow$\\planilla};
+  \node[caja, nivel, fill=azul!22] (c) at (9.0,0)
+    {\textbf{Asistente}\\[3pt]\small LLM + documentos\\y memoria; responde\\[4pt]\footnotesize\itshape ``¿qué margen tuvo\\LATAM en el 3T25?''};
+  \node[fuerte, nivel] (d) at (13.5,0)
+    {\textbf{Agente}\\[3pt]\small LLM que decide pasos\\y usa herramientas\\[4pt]\footnotesize\itshape busca reportes, calcula,\\compara pares y\\redacta un informe};
+  \draw[flecha] (a) -- (b);
+  \draw[flecha] (b) -- (c);
+  \draw[flecha] (c) -- (d);
+  \draw[-{Stealth[length=3mm]}, line width=1.6pt, color=gris] (-1.8,-2.15) -- (15.4,-2.15)
+    node[pos=0.0, below=3pt, anchor=north west, font=\small, color=gris] {Quién decide los pasos: \textbf{el programador}}
+    node[pos=1.0, below=3pt, anchor=north east, font=\small, color=gris] {\textbf{el modelo}: más autonomía, más riesgo y más costo};
+\end{tikzpicture}
+\end{document}
