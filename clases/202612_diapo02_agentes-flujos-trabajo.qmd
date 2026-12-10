@@ -136,7 +136,7 @@ nada que el reporte no muestre.
 ::: smaller
 - Una **API** (*application programming interface*) es la puerta por la que un programa le pide algo a otro: envía una **solicitud** y recibe una **respuesta**, normalmente en **JSON** (texto con datos estructurados).
 - Los chats (ChatGPT, Claude, Gemini) son la interfaz para personas; la **API**, la interfaz para programas como n8n, Python o Excel.
-- Por API **se paga por token** (clase 01) y se necesita una **clave** (*API key*): trátela como una contraseña.
+- Por API **se paga por token** (clase 01) y se necesita una **clave** (*API key*): trátenla como una contraseña.
 - Ejemplos en finanzas: precios de mercado, datos de la Comisión para el Mercado Financiero (CMF) o del Banco Central, noticias, una planilla de Google.
 :::
 
@@ -383,7 +383,7 @@ Al terminar, podrán:
 2. Escribir **prompts** estructurados y verificables para research.
 3. Explicar cómo un modelo usa **herramientas** a través de una **API**.
 4. Describir cómo funciona **RAG** y dónde falla.
-5. Diseñar un **agente** simple y reconocer sus **riesgos y costos**.
+5. Reconocer las partes de un **agente**, sus **riesgos** y sus **costos**.
 :::
 
 ---

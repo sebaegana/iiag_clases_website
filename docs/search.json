@@ -67,7 +67,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Qué es una API",
-    "text": "Qué es una API\n\n\nUna API (application programming interface) es la puerta por la que un programa le pide algo a otro: envía una solicitud y recibe una respuesta, normalmente en JSON (texto con datos estructurados).\nLos chats (ChatGPT, Claude, Gemini) son la interfaz para personas; la API, la interfaz para programas como n8n, Python o Excel.\nPor API se paga por token (clase 01) y se necesita una clave (API key): trátela como una contraseña.\nEjemplos en finanzas: precios de mercado, datos de la Comisión para el Mercado Financiero (CMF) o del Banco Central, noticias, una planilla de Google."
+    "text": "Qué es una API\n\n\nUna API (application programming interface) es la puerta por la que un programa le pide algo a otro: envía una solicitud y recibe una respuesta, normalmente en JSON (texto con datos estructurados).\nLos chats (ChatGPT, Claude, Gemini) son la interfaz para personas; la API, la interfaz para programas como n8n, Python o Excel.\nPor API se paga por token (clase 01) y se necesita una clave (API key): trátenla como una contraseña.\nEjemplos en finanzas: precios de mercado, datos de la Comisión para el Mercado Financiero (CMF) o del Banco Central, noticias, una planilla de Google."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-un-modelo-usa-herramientas",
@@ -158,7 +158,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#siglas-y-términos",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Siglas y términos",
-    "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
+    "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nGuidance\nProyección que la gerencia publica para el año (por ejemplo, EBITDAR esperado)\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
@@ -172,7 +172,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nDiseñar un agente simple y reconocer sus riesgos y costos."
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nReconocer las partes de un agente, sus riesgos y sus costos."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
