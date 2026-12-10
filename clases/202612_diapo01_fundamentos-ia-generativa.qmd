@@ -444,7 +444,7 @@ Todas son tareas donde el analista **puede verificar** el resultado.
 
 ## Un ejemplo del propio reporte
 
-::: smaller
+::: tiny
 El reporte de **resultados 3T25** de LATAM dice en su primer párrafo:
 
 > "…anunció hoy sus resultados financieros consolidados para el **segundo trimestre** que finalizó el **30 de junio** de 2025."

@@ -41,89 +41,17 @@ library(fontawesome)
 | Bloque | Duración | Contenido |
 |---|---|---|
 | **Inicio** | 5 min | Estructura de la sesión |
-| **Clase 01** | 25 min | Lo pendiente: entrenamiento, contexto, costos y limitaciones |
-| **1** | 10 min | De chatbot a agente |
-| **2** | 20 min | Prompting para research |
-| **3** | 15 min | APIs y herramientas |
+| **1** | 15 min | De chatbot a agente |
+| **2** | 30 min | Prompting para research |
+| **3** | 20 min | APIs y herramientas |
 | **Pausa** | 15 min | |
-| **4** | 35 min | Conocimiento y RAG |
-| **5** | 20 min | Agentes: anatomía, costos y riesgos |
+| **4** | 40 min | Conocimiento y RAG |
+| **5** | 25 min | Agentes: anatomía, costos y riesgos |
 | **Cierre** | 30 min | Actividad 02 (20), conversación (5) e ideas clave (5) |
 
 : {tbl-colwidths="[20,20,60]"}
 
-La Actividad 01 y las láminas completas de la clase 01 están en la sección Clases del sitio. Al final hay un **anexo** con material complementario.
-:::
-
-# Resumen de la clase 01
-
----
-
-## Entrenamiento e inferencia
-
-::: {.content-visible when-format="revealjs"}
-![](figuras/fig_entrenamiento-inferencia.svg){.nostretch fig-align="center" fig-alt="Pre-entrenamiento con billones de tokens, post-entrenamiento con instrucciones, un modelo con pesos fijos y la inferencia, donde cada consulta con prompt y contexto produce una respuesta. El entrenamiento ocurre una vez y termina en una fecha de corte; el uso se paga por token" width="960px"}
-:::
-
-::: {.content-visible when-format="pdf"}
-![](figuras/fig_entrenamiento-inferencia.pdf){fig-alt="Pre-entrenamiento con billones de tokens, post-entrenamiento con instrucciones, un modelo con pesos fijos y la inferencia, donde cada consulta con prompt y contexto produce una respuesta. El entrenamiento ocurre una vez y termina en una fecha de corte; el uso se paga por token" width=100%}
-:::
-
-::: smaller
-- El modelo **no aprende** de la conversación: sus pesos están fijos y solo conoce hasta su **fecha de corte**.
-- El mismo prompt puede dar **respuestas distintas** (temperatura). Razonar antes de responder mejora, pero **esos tokens se pagan**.
-:::
-
----
-
-## La ventana de contexto
-
-::: {.content-visible when-format="revealjs"}
-![](figuras/fig_ventana-contexto.svg){.nostretch fig-align="center" fig-alt="La ventana de contexto contiene instrucciones del sistema, historial, documentos adjuntos, la pregunta y el espacio para la respuesta, con un límite en tokens; si se supera, el contenido se rechaza o se pierde, y la información en medio de textos muy largos tiende a usarse peor" width="960px"}
-:::
-
-::: {.content-visible when-format="pdf"}
-![](figuras/fig_ventana-contexto.pdf){fig-alt="La ventana de contexto contiene instrucciones del sistema, historial, documentos adjuntos, la pregunta y el espacio para la respuesta, con un límite en tokens; si se supera, el contenido se rechaza o se pierde, y la información en medio de textos muy largos tiende a usarse peor" width=100%}
-:::
-
-::: smaller
-- Todo lo que el modelo "ve" en una consulta tiene un **límite en tokens**; en textos muy largos, lo del medio se usa peor.
-- Las **tablas de un PDF** pueden llegar desalineadas al extraer el texto: verificar siempre las cifras contra el original.
-:::
-
----
-
-## Cuánto cuesta leer un reporte
-
-::: {.content-visible when-format="revealjs"}
-![](figuras/fig_costos.svg){.nostretch fig-align="center" fig-alt="Barras en escala logarítmica del costo de leer 2.000 reportes: 5 dólares con Haiku 5.5 o GPT-6 Luna, 37,5 con Gemini 3.8 Flash, 100 con Sonnet 5.5 o GPT-6.2 Sol, 200 con Opus 5.5 o Gemini 4 Carbon y 400 con Fable 5.2 o GPT-6.2 Astra" width="760px"}
-:::
-
-::: {.content-visible when-format="pdf"}
-![](figuras/fig_costos.pdf){fig-alt="Barras en escala logarítmica del costo de leer 2.000 reportes: 5 dólares con Haiku 5.5 o GPT-6 Luna, 37,5 con Gemini 3.8 Flash, 100 con Sonnet 5.5 o GPT-6.2 Sol, 200 con Opus 5.5 o Gemini 4 Carbon y 400 con Fable 5.2 o GPT-6.2 Astra" width=85%}
-:::
-
-::: smaller
-Un reporte de 18 páginas ≈ **20 mil tokens**. Leer 2.000 reportes cuesta entre **US\$5 y US\$400** según el modelo (precios de API al 03-12-2026). Lo caro es **verificar**.
-:::
-
----
-
-## Capacidades y limitaciones
-
-::: tiny
-| Ayuda en… | Falla en… | Qué hacer |
-|---|---|---|
-| Resumir y extraer cifras de reportes | **Alucinación:** cifras o citas inventadas | Pedir página y cita textual; contrastar |
-| Comparar trimestres o empresas | **Cálculo:** márgenes y variaciones | Usar código o una planilla |
-| Clasificar el tono de la gerencia | **Fecha de corte:** datos desactualizados | Entregar la fuente o activar búsqueda |
-| Redactar borradores y fórmulas | **Sesgo de la fuente:** repite el tono promocional | Separar hechos de opiniones |
-
-: {tbl-colwidths="[30,38,32]"}
-:::
-
-::: smaller
-El propio reporte 3T25 de LATAM dice en su primer párrafo "**segundo trimestre** que finalizó el **30 de junio**". ¿Un LLM lo detecta o lo repite?
+Al final hay un **anexo** con material complementario, temas para profundizar y las siglas usadas.
 :::
 
 # Bloque 1: De chatbot a agente
@@ -141,7 +69,7 @@ El propio reporte 3T25 de LATAM dice en su primer párrafo "**segundo trimestre*
 :::
 
 ::: smaller
-La pregunta clave no es "¿usa IA?", sino **¿quién decide el siguiente paso?**
+La pregunta clave no es "¿usa IA?", sino **¿quién decide el siguiente paso?** (LLM: modelo de lenguaje, como ChatGPT, Claude o Gemini.)
 :::
 
 # Bloque 2: Prompting para research
@@ -206,10 +134,10 @@ nada que el reporte no muestre.
 ## Qué es una API
 
 ::: smaller
-- Una **API** es la puerta por la que un programa le pide algo a otro: se envía una **solicitud** (*request*) y se recibe una **respuesta** (*response*), normalmente en **JSON**.
-- Los chats (ChatGPT, Claude, Gemini) son una interfaz para personas; la **API** es la interfaz para programas. Es lo que usan n8n, Python o Excel para hablar con un modelo.
+- Una **API** (*application programming interface*) es la puerta por la que un programa le pide algo a otro: envía una **solicitud** y recibe una **respuesta**, normalmente en **JSON** (texto con datos estructurados).
+- Los chats (ChatGPT, Claude, Gemini) son la interfaz para personas; la **API**, la interfaz para programas como n8n, Python o Excel.
 - Por API **se paga por token** (clase 01) y se necesita una **clave** (*API key*): trátela como una contraseña.
-- Ejemplos en finanzas: precios de mercado, datos de la CMF o del Banco Central, noticias, una planilla de Google.
+- Ejemplos en finanzas: precios de mercado, datos de la Comisión para el Mercado Financiero (CMF) o del Banco Central, noticias, una planilla de Google.
 :::
 
 ---
@@ -236,7 +164,7 @@ nada que el reporte no muestre.
 | | Cómo funciona | Bueno para | Límite |
 |---|---|---|---|
 | **Pegar en el contexto** | Se adjunta el documento completo | Uno o pocos reportes | Costo y tamaño de la ventana; se pierde lo del medio |
-| **RAG** | Se buscan solo los fragmentos relevantes y se adjuntan | Muchos documentos que cambian | Si la búsqueda falla, la respuesta falla |
+| **RAG** (búsqueda + generación) | Se buscan solo los fragmentos relevantes y se adjuntan | Muchos documentos que cambian | Si la búsqueda falla, la respuesta falla |
 | **Ajuste fino** | Se reentrena el modelo con ejemplos | Estilo o formato muy específico | Caro, lento y no sirve para datos que cambian |
 
 : {tbl-colwidths="[18,30,24,28]"}
@@ -276,21 +204,23 @@ Para reportes que llegan cada trimestre, la respuesta habitual es **RAG**. La "m
 :::
 
 ::: tiny
-165 fragmentos de 800 caracteres de los reportes 2T25 y 3T25, embeddings de 1.024 dimensiones (modelo abierto bge-m3), reducidos a 2D con UMAP.
+165 fragmentos de 800 caracteres de los reportes del segundo y tercer trimestre de 2025 (2T25 y 3T25). Embeddings de 1.024 dimensiones (modelo abierto bge-m3), reducidos a 2D con UMAP.
 :::
 
 ---
 
 ## Qué encontró la búsqueda
 
-::: tiny
-| Pregunta | 1.° resultado (similitud) | 2.° resultado | Qué pasó |
-|---|---|---|---|
-| **P1.** ¿Margen EBITDAR ajustado del 3T25? | 3T25 p.10 (0,68): el 29,8% entre decenas de cifras | 2T25 p.15 (0,64) | Encontró el dato en una tabla difícil; el 2.° es **otro trimestre** |
-| **P2.** ¿Cuánto distribuyó LATAM a sus accionistas? | 2T25 p.1 (0,66): US\$445 millones, pagados en el 2T25 | 3T25 p.5 (0,62) | Correcto, **pero del 2T25**: la pregunta no dijo qué trimestre |
-| **P3.** ¿Cuál será el EBITDAR del 4T25? | 3T25 p.10 (0,63) | 2T25 p.15 (0,62) | **No hay respuesta**, pero los puntajes son casi iguales a los de P1 |
+::: micro
+| Pregunta | 1.° | 2.° | 3.° | 4.° | 5.° | Qué pasó |
+|---|---|---|---|---|---|---|
+| **P1.** ¿Margen EBITDAR ajustado del 3T25? | **3T25 p.10** 0,68 | 2T25 p.15 0,64 | 3T25 p.11 0,63 | 2T25 p.10 0,63 | 3T25 p.2 0,61 | El 29,8% solo está en el 1.°, perdido en el estado de resultados. El 2.° y el 4.° son **otro trimestre**. La tabla de hitos (3T25 p.1), donde se lee fácil, no aparece |
+| **P2.** ¿Cuánto distribuyó LATAM a sus accionistas? | **2T25 p.1** 0,66 | 3T25 p.5 0,62 | **2T25 p.5** 0,59 | 2T25 p.2 0,58 | 3T25 p.1 0,58 | El 1.° y el 3.° dan US\$445 millones **del 2T25**; el 3T25 aparece mezclado. La pregunta no dijo qué trimestre |
+| **P3.** ¿Cuál será el EBITDAR del 4T25? | 3T25 p.10 0,63 | 2T25 p.15 0,62 | 2T25 p.10 0,61 | **3T25 p.2** 0,61 | 3T25 p.15 0,60 | **No hay respuesta**. Lo más cercano es el guidance anual 2025 (4.°). Puntajes casi iguales a los de P1 |
 
-: {tbl-colwidths="[24,30,14,32]"}
+: {tbl-colwidths="[17,9,9,9,9,9,38]"}
+
+Reporte, página y similitud coseno de los 5 fragmentos más parecidos. En negrita, los que traen información útil para responder.
 :::
 
 ::: smaller
@@ -379,17 +309,56 @@ Guía: **Actividad 02** en la sección Clases del sitio.
 
 ## Referencias
 
-::: tiny
-- Boonstra, L. (2025). *Prompt Engineering*. Google.
+::: micro
+- Boonstra, L. (2025). *Prompt Engineering* (whitepaper). Google. <https://www.kaggle.com/whitepaper-prompt-engineering>
 - Lewis, P. et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. NeurIPS. <https://arxiv.org/abs/2005.11401>
+- Liu, N. F. et al. (2023). *Lost in the Middle: How Language Models Use Long Contexts*. <https://arxiv.org/abs/2307.03172>
 - Yao, S. et al. (2023). *ReAct: Synergizing Reasoning and Acting in Language Models*. ICLR. <https://arxiv.org/abs/2210.03629>
 - Model Context Protocol: <https://modelcontextprotocol.io>
 - n8n: <https://n8n.io>
 - LATAM Airlines Group (2025). *Resultados 2T 2025* y *Resultados 3T 2025*.
-- Demo RAG: modelo abierto *BAAI/bge-m3* (sentence-transformers) y UMAP (McInnes et al., 2018). Script en `figuras/rag_demo.py`.
+- McInnes, L., Healy, J. y Melville, J. (2018). *UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction*. <https://arxiv.org/abs/1802.03426>
+- Demo RAG: modelo abierto BAAI/bge-m3 (<https://huggingface.co/BAAI/bge-m3>). Script en `figuras/rag_demo.py`.
+- Precios de API: [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), consultado el 03-12-2026.
 :::
 
 # Anexo
+
+---
+
+## Temas para profundizar
+
+::: tiny
+- **Evaluar respuestas de forma sistemática:** una lista de preguntas con su respuesta correcta para medir cada cambio de prompt o de modelo.
+- **Modelos que leen imágenes:** gráficos y tablas de un PDF leídos como imagen, en vez de texto extraído.
+- **Búsqueda web e investigación profunda:** análisis de pares, noticias y datos recientes.
+- **Ejecución de código:** que el modelo calcule márgenes y variaciones con Python en vez de "de memoria".
+- **MCP y skills:** conectar asistentes a herramientas y datos (MCP) y guardar métodos de trabajo reutilizables (skills).
+- **Regulación y uso responsable:** información privilegiada, datos de clientes y trazabilidad de las decisiones.
+:::
+
+---
+
+## Siglas y términos
+
+::: micro
+| Sigla | Significado |
+|---|---|
+| **2T25, 3T25, 4T25** | Segundo, tercer y cuarto trimestre de 2025 |
+| **API** | *Application programming interface*: interfaz para que un programa use otro |
+| **CLP** | Peso chileno |
+| **CMF** | Comisión para el Mercado Financiero |
+| **EBITDAR** | Resultado antes de intereses, impuestos, depreciación, amortización y arriendos |
+| **Guidance** | Proyección que la gerencia publica para el año (por ejemplo, EBITDAR esperado) |
+| **JSON** | *JavaScript Object Notation*: formato de texto para datos estructurados |
+| **LLM** | *Large language model*: modelo de lenguaje |
+| **LTM** | Nemotécnico de LATAM Airlines Group en la Bolsa de Santiago |
+| **MCP** | *Model Context Protocol*: estándar para conectar asistentes con herramientas y datos |
+| **RAG** | *Retrieval-augmented generation*: generación aumentada con recuperación |
+| **UMAP** | *Uniform Manifold Approximation and Projection*: técnica de reducción de dimensiones |
+
+: {tbl-colwidths="[22,78]"}
+:::
 
 ---
 
@@ -410,12 +379,11 @@ Guía: **Actividad 02** en la sección Clases del sitio.
 Al terminar, podrán:
 
 ::: smaller
-1. Cerrar la clase 01: **entrenamiento**, **contexto**, **costos** y **limitaciones**.
-2. Distinguir una **automatización**, un **asistente** y un **agente**.
-3. Escribir **prompts** estructurados y verificables para research.
-4. Explicar cómo un modelo usa **herramientas** a través de una **API**.
-5. Describir cómo funciona **RAG** y dónde falla.
-6. Diseñar un **agente** simple y reconocer sus **riesgos y costos**.
+1. Distinguir una **automatización**, un **asistente** y un **agente**.
+2. Escribir **prompts** estructurados y verificables para research.
+3. Explicar cómo un modelo usa **herramientas** a través de una **API**.
+4. Describir cómo funciona **RAG** y dónde falla.
+5. Diseñar un **agente** simple y reconocer sus **riesgos y costos**.
 :::
 
 ---

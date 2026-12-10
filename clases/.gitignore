@@ -8,3 +8,4 @@ figuras/build/
 /*.html
 /*.pdf
 /*_files/
+!/styles.html

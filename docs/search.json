@@ -39,42 +39,14 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#estructura-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\nClase 01\n25 min\nLo pendiente: entrenamiento, contexto, costos y limitaciones\n\n\n1\n10 min\nDe chatbot a agente\n\n\n2\n20 min\nPrompting para research\n\n\n3\n15 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n35 min\nConocimiento y RAG\n\n\n5\n20 min\nAgentes: anatomía, costos y riesgos\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nLa Actividad 01 y las láminas completas de la clase 01 están en la sección Clases del sitio. Al final hay un anexo con material complementario."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#entrenamiento-e-inferencia",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#entrenamiento-e-inferencia",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Entrenamiento e inferencia",
-    "text": "Entrenamiento e inferencia\n\n\n\n\n\n\n\nEl modelo no aprende de la conversación: sus pesos están fijos y solo conoce hasta su fecha de corte.\nEl mismo prompt puede dar respuestas distintas (temperatura). Razonar antes de responder mejora, pero esos tokens se pagan."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-ventana-de-contexto",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-ventana-de-contexto",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "La ventana de contexto",
-    "text": "La ventana de contexto\n\n\n\n\n\n\n\nTodo lo que el modelo “ve” en una consulta tiene un límite en tokens; en textos muy largos, lo del medio se usa peor.\nLas tablas de un PDF pueden llegar desalineadas al extraer el texto: verificar siempre las cifras contra el original."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuánto-cuesta-leer-un-reporte",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuánto-cuesta-leer-un-reporte",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Cuánto cuesta leer un reporte",
-    "text": "Cuánto cuesta leer un reporte\n\n\n\n\n\n\nUn reporte de 18 páginas ≈ 20 mil tokens. Leer 2.000 reportes cuesta entre US$5 y US$400 según el modelo (precios de API al 03-12-2026). Lo caro es verificar."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#capacidades-y-limitaciones",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#capacidades-y-limitaciones",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Capacidades y limitaciones",
-    "text": "Capacidades y limitaciones\n\n\n\n\n\n\n\n\n\nAyuda en…\nFalla en…\nQué hacer\n\n\n\n\nResumir y extraer cifras de reportes\nAlucinación: cifras o citas inventadas\nPedir página y cita textual; contrastar\n\n\nComparar trimestres o empresas\nCálculo: márgenes y variaciones\nUsar código o una planilla\n\n\nClasificar el tono de la gerencia\nFecha de corte: datos desactualizados\nEntregar la fuente o activar búsqueda\n\n\nRedactar borradores y fórmulas\nSesgo de la fuente: repite el tono promocional\nSeparar hechos de opiniones\n\n\n\n\n\nEl propio reporte 3T25 de LATAM dice en su primer párrafo “segundo trimestre que finalizó el 30 de junio”. ¿Un LLM lo detecta o lo repite?"
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\n1\n15 min\nDe chatbot a agente\n\n\n2\n30 min\nPrompting para research\n\n\n3\n20 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n40 min\nConocimiento y RAG\n\n\n5\n25 min\nAgentes: anatomía, costos y riesgos\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nAl final hay un anexo con material complementario, temas para profundizar y las siglas usadas."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuatro-niveles-de-autonomía",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuatro-niveles-de-autonomía",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Cuatro niveles de autonomía",
-    "text": "Cuatro niveles de autonomía\n\n\nLa pregunta clave no es “¿usa IA?”, sino ¿quién decide el siguiente paso?"
+    "text": "Cuatro niveles de autonomía\n\n\nLa pregunta clave no es “¿usa IA?”, sino ¿quién decide el siguiente paso? (LLM: modelo de lenguaje, como ChatGPT, Claude o Gemini.)"
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-buen-prompt",
@@ -95,7 +67,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Qué es una API",
-    "text": "Qué es una API\n\n\nUna API es la puerta por la que un programa le pide algo a otro: se envía una solicitud (request) y se recibe una respuesta (response), normalmente en JSON.\nLos chats (ChatGPT, Claude, Gemini) son una interfaz para personas; la API es la interfaz para programas. Es lo que usan n8n, Python o Excel para hablar con un modelo.\nPor API se paga por token (clase 01) y se necesita una clave (API key): trátela como una contraseña.\nEjemplos en finanzas: precios de mercado, datos de la CMF o del Banco Central, noticias, una planilla de Google."
+    "text": "Qué es una API\n\n\nUna API (application programming interface) es la puerta por la que un programa le pide algo a otro: envía una solicitud y recibe una respuesta, normalmente en JSON (texto con datos estructurados).\nLos chats (ChatGPT, Claude, Gemini) son la interfaz para personas; la API, la interfaz para programas como n8n, Python o Excel.\nPor API se paga por token (clase 01) y se necesita una clave (API key): trátela como una contraseña.\nEjemplos en finanzas: precios de mercado, datos de la Comisión para el Mercado Financiero (CMF) o del Banco Central, noticias, una planilla de Google."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-un-modelo-usa-herramientas",
@@ -109,7 +81,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#tres-formas-de-darle-conocimiento",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Tres formas de darle conocimiento",
-    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG. La “memoria” de un asistente funciona igual: es texto que vuelve a entrar en el contexto."
+    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG (búsqueda + generación)\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG. La “memoria” de un asistente funciona igual: es texto que vuelve a entrar en el contexto."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-buscar-antes-de-responder",
@@ -123,14 +95,14 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-real-con-los-reportes-de-latam",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "RAG real con los reportes de LATAM",
-    "text": "RAG real con los reportes de LATAM\n\n\n165 fragmentos de 800 caracteres de los reportes 2T25 y 3T25, embeddings de 1.024 dimensiones (modelo abierto bge-m3), reducidos a 2D con UMAP."
+    "text": "RAG real con los reportes de LATAM\n\n\n165 fragmentos de 800 caracteres de los reportes del segundo y tercer trimestre de 2025 (2T25 y 3T25). Embeddings de 1.024 dimensiones (modelo abierto bge-m3), reducidos a 2D con UMAP."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-encontró-la-búsqueda",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-encontró-la-búsqueda",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Qué encontró la búsqueda",
-    "text": "Qué encontró la búsqueda\n\n\n\n\n\n\n\n\n\n\nPregunta\n1.° resultado (similitud)\n2.° resultado\nQué pasó\n\n\n\n\nP1. ¿Margen EBITDAR ajustado del 3T25?\n3T25 p.10 (0,68): el 29,8% entre decenas de cifras\n2T25 p.15 (0,64)\nEncontró el dato en una tabla difícil; el 2.° es otro trimestre\n\n\nP2. ¿Cuánto distribuyó LATAM a sus accionistas?\n2T25 p.1 (0,66): US$445 millones, pagados en el 2T25\n3T25 p.5 (0,62)\nCorrecto, pero del 2T25: la pregunta no dijo qué trimestre\n\n\nP3. ¿Cuál será el EBITDAR del 4T25?\n3T25 p.10 (0,63)\n2T25 p.15 (0,62)\nNo hay respuesta, pero los puntajes son casi iguales a los de P1\n\n\n\n\n\nLa búsqueda siempre devuelve algo: el prompt debe permitir decir “no está”."
+    "text": "Qué encontró la búsqueda\n\n\n\n\n\n\n\n\n\n\n\n\n\nPregunta\n1.°\n2.°\n3.°\n4.°\n5.°\nQué pasó\n\n\n\n\nP1. ¿Margen EBITDAR ajustado del 3T25?\n3T25 p.10 0,68\n2T25 p.15 0,64\n3T25 p.11 0,63\n2T25 p.10 0,63\n3T25 p.2 0,61\nEl 29,8% solo está en el 1.°, perdido en el estado de resultados. El 2.° y el 4.° son otro trimestre. La tabla de hitos (3T25 p.1), donde se lee fácil, no aparece\n\n\nP2. ¿Cuánto distribuyó LATAM a sus accionistas?\n2T25 p.1 0,66\n3T25 p.5 0,62\n2T25 p.5 0,59\n2T25 p.2 0,58\n3T25 p.1 0,58\nEl 1.° y el 3.° dan US$445 millones del 2T25; el 3T25 aparece mezclado. La pregunta no dijo qué trimestre\n\n\nP3. ¿Cuál será el EBITDAR del 4T25?\n3T25 p.10 0,63\n2T25 p.15 0,62\n2T25 p.10 0,61\n3T25 p.2 0,61\n3T25 p.15 0,60\nNo hay respuesta. Lo más cercano es el guidance anual 2025 (4.°). Puntajes casi iguales a los de P1\n\n\n\nReporte, página y similitud coseno de los 5 fragmentos más parecidos. En negrita, los que traen información útil para responder.\n\n\nLa búsqueda siempre devuelve algo: el prompt debe permitir decir “no está”."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-agente",
@@ -172,7 +144,21 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#referencias",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Referencias",
-    "text": "Referencias\n\n\nBoonstra, L. (2025). Prompt Engineering. Google.\nLewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS. https://arxiv.org/abs/2005.11401\nYao, S. et al. (2023). ReAct: Synergizing Reasoning and Acting in Language Models. ICLR. https://arxiv.org/abs/2210.03629\nModel Context Protocol: https://modelcontextprotocol.io\nn8n: https://n8n.io\nLATAM Airlines Group (2025). Resultados 2T 2025 y Resultados 3T 2025.\nDemo RAG: modelo abierto BAAI/bge-m3 (sentence-transformers) y UMAP (McInnes et al., 2018). Script en figuras/rag_demo.py."
+    "text": "Referencias\n\n\nBoonstra, L. (2025). Prompt Engineering (whitepaper). Google. https://www.kaggle.com/whitepaper-prompt-engineering\nLewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS. https://arxiv.org/abs/2005.11401\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nYao, S. et al. (2023). ReAct: Synergizing Reasoning and Acting in Language Models. ICLR. https://arxiv.org/abs/2210.03629\nModel Context Protocol: https://modelcontextprotocol.io\nn8n: https://n8n.io\nLATAM Airlines Group (2025). Resultados 2T 2025 y Resultados 3T 2025.\nMcInnes, L., Healy, J. y Melville, J. (2018). UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. https://arxiv.org/abs/1802.03426\nDemo RAG: modelo abierto BAAI/bge-m3 (https://huggingface.co/BAAI/bge-m3). Script en figuras/rag_demo.py.\nPrecios de API: Anthropic, consultado el 03-12-2026."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#temas-para-profundizar",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#temas-para-profundizar",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Temas para profundizar",
+    "text": "Temas para profundizar\n\n\nEvaluar respuestas de forma sistemática: una lista de preguntas con su respuesta correcta para medir cada cambio de prompt o de modelo.\nModelos que leen imágenes: gráficos y tablas de un PDF leídos como imagen, en vez de texto extraído.\nBúsqueda web e investigación profunda: análisis de pares, noticias y datos recientes.\nEjecución de código: que el modelo calcule márgenes y variaciones con Python en vez de “de memoria”.\nMCP y skills: conectar asistentes a herramientas y datos (MCP) y guardar métodos de trabajo reutilizables (skills).\nRegulación y uso responsable: información privilegiada, datos de clientes y trazabilidad de las decisiones."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#siglas-y-términos",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#siglas-y-términos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Siglas y términos",
+    "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
@@ -186,7 +172,7 @@
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nCerrar la clase 01: entrenamiento, contexto, costos y limitaciones.\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nDiseñar un agente simple y reconocer sus riesgos y costos."
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nDiseñar un agente simple y reconocer sus riesgos y costos."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
