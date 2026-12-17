@@ -103,6 +103,34 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-material .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-listing_title','listing-pdf',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-listing_title","listing-pdf","listing-title","listing-subtitle","listing-author","listing-lang","listing-date","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-material'] = new List('listing-material', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-actividades .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -212,6 +240,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#clases-del-programa" id="toc-clases-del-programa" class="nav-link active" data-scroll-target="#clases-del-programa">Clases del programa</a></li>
+  <li><a href="#material-complementario" id="toc-material-complementario" class="nav-link" data-scroll-target="#material-complementario">Material complementario</a></li>
   <li><a href="#actividades" id="toc-actividades" class="nav-link" data-scroll-target="#actividades">Actividades</a></li>
   <li><a href="#calendario" id="toc-calendario" class="nav-link" data-scroll-target="#calendario">Calendario</a></li>
   <li><a href="#material-2025" id="toc-material-2025" class="nav-link" data-scroll-target="#material-2025">Material 2025</a></li>
@@ -259,6 +288,25 @@ window.Quarto = {
 </div>
 <p>Láminas para imprimir (una por página): <a href="202612_diapo01_fundamentos-ia-generativa_laminas.pdf">Clase 01</a> · <a href="202612_diapo02_agentes-flujos-trabajo_laminas.pdf">Clase 02</a></p>
 </section>
+<section id="material-complementario" class="level1">
+<h1>Material complementario</h1>
+<div id="listing-material" class="quarto-listing quarto-listing-container-custom">
+<table class="table caption-top">
+<tbody>
+<tr class="odd" data-index="0" data-listing-date-sort="1797476400000" data-listing-file-modified-sort="1797485145741" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2681">
+<td class="listing-title"><a href="../clases/202612_material01_que-es-rag.html">Material 01: ¿Qué es un RAG?</a></td>
+<td class="listing-pdf"><a href="202612_material01_que-es-rag.pdf" download="">Descargar PDF</a></td>
+</tr>
+<tr class="even" data-index="1" data-listing-date-sort="1797476400000" data-listing-file-modified-sort="1797482933324" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2066">
+<td class="listing-title"><a href="../clases/202612_material02_empresas-reguladas.html">Material 02: Empresas reguladas en el financial research</a></td>
+<td class="listing-pdf"><a href="202612_material02_empresas-reguladas.pdf" download="">Descargar PDF</a></td>
+</tr>
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p>Láminas para imprimir: <a href="202612_material01_que-es-rag_laminas.pdf">Material 01</a> · <a href="202612_material02_empresas-reguladas_laminas.pdf">Material 02</a></p>
+</section>
 <section id="actividades" class="level1">
 <h1>Actividades</h1>
 <div id="listing-actividades" class="quarto-listing quarto-listing-container-custom">
@@ -268,7 +316,7 @@ window.Quarto = {
 <td class="listing-title"><a href="../clases/202612_actividad01_llm-reporte-resultados.html">Actividad 01: un LLM frente a un reporte de resultados</a></td>
 <td class="listing-pdf"><a href="202612_actividad01_llm-reporte-resultados.pdf" download="">Descargar PDF</a></td>
 </tr>
-<tr class="even" data-index="1" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1796881903702" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="442">
+<tr class="even" data-index="1" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797484748739" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="814">
 <td class="listing-title"><a href="../clases/202612_actividad02_asistente-documentos.html">Actividad 02: un asistente sobre sus documentos</a></td>
 <td class="listing-pdf"><a href="202612_actividad02_asistente-documentos.pdf" download="">Descargar PDF</a></td>
 </tr>

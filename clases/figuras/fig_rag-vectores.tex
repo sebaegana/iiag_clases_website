@@ -1,0 +1,29 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usetikzlibrary{shapes.geometric}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[gris!60, rounded corners=4pt] (-0.5,-0.5) rectangle (13,7.5);
+  \node[font=\small, color=gris, anchor=north east] at (12.9,7.4) {espacio de significado (ilustrativo, 2 de 1.024 dimensiones)};
+  % Grupo rentabilidad
+  \fill[color=azul!8] (3.2,5.0) ellipse (3.0 and 1.6);
+  \node[font=\bfseries\small, color=azul] at (1.6,6.4) {Rentabilidad};
+  \foreach \x/\y/\t in {1.6/5.3/{``margen EBITDAR\\de 29,8\%''}, 4.4/5.6/{``utilidad neta\\de US\$379 MM''}, 3.0/4.1/{``EBITDAR ajustado\\creció 38,9\%''}}
+    {\fill[color=azul] (\x,\y) circle (3pt); \node[font=\scriptsize, align=center, below=2pt] at (\x,\y) {\t};}
+  % Grupo deuda
+  \fill[color=rojo!8] (10.0,5.2) ellipse (2.5 and 1.4);
+  \node[font=\bfseries\small, color=rojo] at (10.8,6.5) {Deuda y liquidez};
+  \foreach \x/\y/\t in {9.0/5.3/{``deuda neta\\de US\$5,4 mil MM''}, 11.2/4.7/{``liquidez de\\25,8\% de ingresos''}}
+    {\fill[color=rojo] (\x,\y) circle (3pt); \node[font=\scriptsize, align=center, below=2pt] at (\x,\y) {\t};}
+  % Grupo operación
+  \fill[color=verde!8] (6.5,1.4) ellipse (2.8 and 1.2);
+  \node[font=\bfseries\small, color=verde] at (4.4,2.6) {Operación};
+  \foreach \x/\y/\t in {5.4/1.4/{``factor de\\ocupación 83,5\%''}, 7.8/1.2/{``premio Skytrax\\a la tripulación''}}
+    {\fill[color=verde] (\x,\y) circle (3pt); \node[font=\scriptsize, align=center, below=2pt] at (\x,\y) {\t};}
+  % Pregunta
+  \node[star, star points=5, fill=black, inner sep=2.2pt] (q) at (2.9,5.45) {};
+  \node[font=\small\bfseries, anchor=west, align=left] (ql) at (5.6,3.3) {Pregunta: ``¿qué tan rentable\\fue LATAM en el 3T25?''};
+  \draw[flecha] (ql.west) to[bend left=15] (q);
+\end{tikzpicture}
+\end{document}

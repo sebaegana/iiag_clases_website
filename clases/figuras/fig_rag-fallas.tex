@@ -1,0 +1,31 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=2.3cm, minimum height=1.3cm, font=\small},
+           f/.style={rojo, text width=2.5cm, font=\scriptsize, minimum height=1.6cm, inner sep=4pt},
+           n/.style={circle, fill=rojo, text=white, font=\bfseries\scriptsize, inner sep=1.5pt}}
+  \node[gris, p] (d) at (0,0) {Documentos};
+  \node[gris, p] (c) at (3.0,0) {Fragmentos};
+  \node[caja, p] (e) at (6.0,0) {Embeddings};
+  \node[caja, p, fill=azul!22] (b) at (9.0,0) {Búsqueda\\top-$k$};
+  \node[caja, p] (p) at (12.0,0) {Prompt};
+  \node[fuerte, p] (l) at (15.0,0) {LLM};
+  \foreach \a/\b in {d/c,c/e,e/b,b/p,p/l} \draw[flecha] (\a) -- (\b);
+  \node[f] (f1) at (0,-2.4)  {PDF mal leído: tablas desarmadas, cifras sin título};
+  \node[f] (f2) at (3.0,-2.4) {Corte en mal lugar: la cifra queda lejos de su etiqueta};
+  \node[f] (f3) at (6.0,-2.4) {El embedding capta el tema, no la cifra ni el trimestre};
+  \node[f] (f4) at (9.0,-2.4) {Trae otro trimestre, o nada útil (y lo trae igual)};
+  \node[f] (f5) at (12.0,-2.4) {Sin permiso para decir ``no está''};
+  \node[f] (f6) at (15.0,-2.4) {Mezcla fragmentos o completa con memoria};
+  \foreach \a/\b/\i in {d/f1/1,c/f2/2,e/f3/3,b/f4/4,p/f5/5,l/f6/6} {
+    \draw[flecharoja, dashed] (\a.south) -- (\b.north);
+    \node[n] at (\b.north west) {\i};
+  }
+  \draw[decorate, decoration={brace, mirror, amplitude=6pt}, thick, gris] (-1.2,-3.5) -- (10.2,-3.5)
+    node[midway, below=8pt, font=\small, color=gris] {Fallas de \textbf{recuperación}: el texto correcto nunca llega al modelo};
+  \draw[decorate, decoration={brace, mirror, amplitude=6pt}, thick, gris] (10.8,-3.5) -- (16.2,-3.5)
+    node[midway, below=8pt, font=\small, color=gris, text width=5cm, align=center] {Fallas de \textbf{generación}: llega, pero se usa mal};
+\end{tikzpicture}
+\end{document}

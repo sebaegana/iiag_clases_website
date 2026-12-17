@@ -1,0 +1,24 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=3.4cm, minimum height=1.5cm, font=\small}}
+  % Lo que el modelo sí vio
+  \node[font=\bfseries\small, color=verde] at (0,2.2) {Lo que el modelo vio al entrenar};
+  \node[verde, p] (web) at (0,1.0) {Internet público,\\libros, código\\(hasta su fecha de corte)};
+  % Lo que no vio
+  \node[font=\bfseries\small, color=rojo] at (0,-0.9) {Lo que nunca vio};
+  \node[rojo, p] (nuevo) at (-2.0,-2.2) {\textbf{Lo nuevo}\\reporte 3T25\\(publicado después)};
+  \node[rojo, p] (priv) at (2.0,-2.2) {\textbf{Lo privado}\\notas internas,\\modelos del equipo};
+  % Modelo
+  \node[fuerte, text width=2.6cm, minimum height=1.6cm, font=\small] (llm) at (6.4,0) {\textbf{LLM}\\solo responde con\\lo que recuerda};
+  \draw[flecha, color=verde] (web.east) -- (llm.west |- web.east);
+  % Pregunta y respuesta
+  \node[gris, p, text width=3.5cm] (q) at (11.0,1.0) {``¿Cuál fue el margen\\EBITDAR de LATAM\\en el 3T25?''};
+  \node[rojo, p, text width=3.5cm] (r) at (11.0,-1.4) {Responde igual,\\con seguridad:\\\textbf{una cifra inventada}};
+  \draw[flecha] (q.west) -- (llm.east |- q.west);
+  \draw[flecharoja] (llm.east |- r.west) -- (r.west);
+  \draw[flecharoja, dashed] (priv.east) -- node[below right, font=\footnotesize, color=rojo] {no llega} (llm.south);
+\end{tikzpicture}
+\end{document}

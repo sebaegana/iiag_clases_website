@@ -1,0 +1,27 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\begin{tikzpicture}[x=0.6cm]
+  % Documento como barra
+  \node[font=\bfseries\small, anchor=west] at (0,1.75) {Reporte 3T25 (texto continuo, en caracteres)};
+  \draw[gris, thick, fill=gris!12, rounded corners=2pt] (0,0) rectangle (22,0.5);
+  \foreach \x/\l in {0/0, 7/700, 14/1.400}
+    \draw[gris] (\x,0) -- (\x,-0.12) node[below, font=\scriptsize] {\l};
+  \foreach \x/\l in {8/800, 15/1.500, 22/2.200}
+    \draw[gris] (\x,0.5) -- (\x,0.62) node[above, font=\scriptsize] {\l};
+  % Fragmentos
+  \draw[azul, very thick, fill=azul!15, rounded corners=2pt] (0,-1.0) rectangle (8,-1.5);
+  \node[font=\small] at (4,-1.25) {Fragmento 1};
+  \draw[verde, very thick, fill=verde!15, rounded corners=2pt] (7,-1.8) rectangle (15,-2.3);
+  \node[font=\small] at (11,-2.05) {Fragmento 2};
+  \draw[azul, very thick, fill=azul!15, rounded corners=2pt] (14,-2.6) rectangle (22,-3.1);
+  \node[font=\small] at (18,-2.85) {Fragmento 3};
+  % Traslapes
+  \fill[rojo!35, opacity=0.6] (7,-1.0) rectangle (8,-2.3);
+  \fill[rojo!35, opacity=0.6] (14,-1.8) rectangle (15,-3.1);
+  \draw[flecharoja] (11,-3.9) node[below, font=\small, color=rojo, align=center] {traslape de 100: la frase cortada\\en un fragmento sigue entera en el otro} -- (14.5,-3.15);
+  \draw[flecharoja] (11,-3.9) -- (7.5,-2.35);
+  % Metadatos
+  \node[caja, font=\small, text width=5.2cm, align=left, anchor=west] at (23.2,-2.05) {Cada fragmento se guarda con\\\textbf{metadatos}:\\empresa: LATAM\\periodo: 3T25\\página: 10};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,17 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{t/.style={text width=3.6cm, minimum height=1.9cm, font=\small}}
+  \node[fuerte, text width=3.0cm, minimum height=1.6cm, font=\small] (c) at (0,0) {\textbf{Empresa regulada}\\su desempeño depende\\del marco regulatorio};
+  \node[caja, t] (tar) at (-5.2,2.3) {\textbf{Tarifaria}\\precios y remuneración\\\textit{electricidad, agua, gas}};
+  \node[caja, t] (pru) at (0,3.2) {\textbf{Prudencial}\\capital, solvencia, liquidez\\\textit{bancos, seguros}};
+  \node[caja, t] (con) at (5.2,2.3) {\textbf{Concesional}\\derechos y plazos\\\textit{autopistas, puertos}};
+  \node[verde, t] (lic) at (-5.2,-2.3) {\textbf{Licencias restringidas}\\entrada al mercado\\\textit{casinos de juego}};
+  \node[verde, t] (sec) at (0,-3.2) {\textbf{Sectorial}\\reglas del negocio\\\textit{AFP, isapres, telecom}};
+  \node[verde, t] (amb) at (5.2,-2.3) {\textbf{Ambiental y extractiva}\\permisos y derechos\\\textit{minería, pesca, acuicultura}};
+  \foreach \n in {tar,pru,con,lic,sec,amb} \draw[flecha, {Stealth[length=3mm]}-] (c) -- (\n);
+  \node[font=\small, color=gris, anchor=west] at (-7.0,-4.6) {Azul: regula precios, capital o plazos. \quad Verde: regula quién entra y cómo opera.};
+\end{tikzpicture}
+\end{document}

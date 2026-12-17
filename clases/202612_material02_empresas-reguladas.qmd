@@ -1,0 +1,386 @@
+---
+listing_title: "Material 02: Empresas reguladas en el financial research"
+pdf: "202612_material02_empresas-reguladas.pdf"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "Material complementario – Empresas reguladas en el financial research"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-17"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_fen.jpg"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Para qué sirve este material
+
+::: smaller
+Muchas de las empresas que se analizan en Chile son **reguladas**: eléctricas, sanitarias, bancos, AFP, concesionarias, mineras. Su valor depende tanto de la regulación como de su gestión.
+
+Al terminar, podrán:
+
+1. Definir qué es una **empresa regulada** desde la perspectiva del research.
+2. Clasificar la regulación en **seis tipos** y reconocer que se combinan.
+3. Ubicar **dónde entra la regulación** en un modelo de valoración.
+4. Formular las **preguntas regulatorias** de una tesis de inversión, y usar IA para responderlas con fuentes.
+:::
+
+# 1. Qué es una empresa regulada
+
+---
+
+## Definición
+
+::: smaller
+> Las empresas reguladas son aquellas cuyo **modelo de negocio, estructura de ingresos, costos, inversiones o continuidad operacional** están significativamente condicionados por un **marco regulatorio sectorial específico**, generando efectos materiales sobre su **desempeño, riesgo y valoración**.
+:::
+
+::: tiny
+Tres palabras clave:
+
+- **Significativamente:** toda empresa cumple leyes; aquí la regulación **define** el negocio.
+- **Sectorial:** reglas propias de la industria, no solo las generales (tributarias, laborales).
+- **Material:** cambia las cifras que proyectamos y el valor que estimamos.
+:::
+
+---
+
+## Por qué importa en el research
+
+::: columns
+::: {.column width="33%"}
+::: smaller
+**Rentabilidad**
+
+La regulación puede **fijar el retorno**: una tarifa que remunera los activos a una tasa definida, o un capital mínimo que limita el retorno sobre patrimonio.
+:::
+:::
+
+::: {.column width="33%"}
+::: smaller
+**Flujos de caja**
+
+Las proyecciones dependen de **procesos regulatorios**: fijaciones tarifarias, planes de inversión exigidos, cambios de ley.
+:::
+:::
+
+::: {.column width="33%"}
+::: smaller
+**Valor de largo plazo**
+
+¿Se renueva la **concesión**? ¿Cambia la **ley**? El horizonte de los flujos y el valor terminal dependen de eso.
+:::
+:::
+:::
+
+::: smaller
+En una empresa regulada, **no se puede proyectar sin leer la regulación**.
+:::
+
+# 2. Clasificación
+
+---
+
+## Seis tipos de regulación
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_reg-clasificacion.svg){.nostretch fig-alt="Al centro, la empresa regulada, cuyo desempeño depende del marco regulatorio. Alrededor, seis tipos: tarifaria, que regula precios y remuneración en electricidad, agua y gas; prudencial, que regula capital, solvencia y liquidez en bancos y seguros; concesional, que regula derechos y plazos en autopistas y puertos; licencias restringidas, que regulan la entrada al mercado en casinos de juego; sectorial, que regula las reglas del negocio en AFP, isapres y telecomunicaciones; y ambiental y extractiva, que regula permisos y derechos en minería, pesca y acuicultura" width="820px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_reg-clasificacion.pdf){fig-alt="Al centro, la empresa regulada, cuyo desempeño depende del marco regulatorio. Alrededor, seis tipos: tarifaria, que regula precios y remuneración en electricidad, agua y gas; prudencial, que regula capital, solvencia y liquidez en bancos y seguros; concesional, que regula derechos y plazos en autopistas y puertos; licencias restringidas, que regulan la entrada al mercado en casinos de juego; sectorial, que regula las reglas del negocio en AFP, isapres y telecomunicaciones; y ambiental y extractiva, que regula permisos y derechos en minería, pesca y acuicultura" width=85%}
+:::
+
+---
+
+## La clasificación en detalle
+
+::: micro
+| Tipo | Qué se regula | Industrias | Reguladores en Chile (principales) |
+|---|---|---|---|
+| **Tarifaria** | Precios, tarifas y mecanismos de remuneración | Electricidad, agua potable, gas | CNE y SEC (energía), SISS (sanitarias) |
+| **Prudencial** | Capital, solvencia, liquidez y gestión de riesgos | Bancos, seguros | CMF |
+| **Concesional** | Derechos de explotación y plazos de operación | Autopistas, puertos, aeropuertos | MOP, empresas portuarias estatales |
+| **Licencias restringidas** | Autorizaciones y barreras de entrada | Casinos de juego | SCJ |
+| **Sectorial** | Condiciones específicas del modelo de negocio | AFP, isapres, telecomunicaciones | SP, Superintendencia de Salud, Subtel |
+| **Ambiental y extractiva** | Permisos, derechos y restricciones de explotación | Minería, pesca, acuicultura | SEA y SMA, Sernageomin, Subpesca y Sernapesca |
+
+: {tbl-colwidths="[18,28,22,32]"}
+:::
+
+::: tiny
+Las siglas están al final del material.
+:::
+
+---
+
+## Los tipos se combinan
+
+::: tiny
+| Empresa | Tarif. | Prud. | Conc. | Lic. | Sect. | Amb. |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Sanitaria** | ● | | ● | | | ● |
+| **Distribuidora eléctrica** | ● | | ● | | | |
+| **Banco** | | ● | | ● | ● | |
+| **Aseguradora** | | ● | | | ● | |
+| **Concesionaria de autopistas** | ● | | ● | | | ● |
+| **Minera** | | | | | | ● |
+| **Salmonera** | | | ● | | | ● |
+
+: {tbl-colwidths="[28,12,12,12,12,12,12]"}
+
+Ilustrativo: marca los tipos más relevantes, no todos los que aplican. Tarif.: tarifaria; Prud.: prudencial; Conc.: concesional; Lic.: licencias restringidas; Sect.: sectorial; Amb.: ambiental y extractiva.
+:::
+
+::: smaller
+Por eso la pregunta no es "¿es regulada?", sino **¿qué partes de su negocio fija la regulación?**
+:::
+
+# 3. Implicancias para el análisis
+
+---
+
+## Qué agregar al análisis tradicional
+
+::: micro
+| Bloque | Elemento | Dónde buscarlo |
+|---|---|---|
+| **Ingresos** | Restricciones a la generación de ingresos | Decretos tarifarios, contratos de concesión |
+| | Barreras de entrada y estructura competitiva | Licencias, número de actores autorizados |
+| **Costos e inversión** | Exigencias de inversión y capital | Planes de desarrollo, normas de capital |
+| | Cargas tributarias específicas | Royalty, patentes, impuestos sectoriales |
+| | Impacto sobre márgenes y rentabilidad | Comparación con la tasa regulada o el capital exigido |
+| **Riesgo y valor** | Riesgo regulatorio y cambios legislativos | Proyectos de ley, consultas públicas, fallos |
+| | Vigencia y renovación de permisos o concesiones | Plazos en contratos y memorias |
+| | Estabilidad y predictibilidad de los flujos | Historia de los procesos tarifarios |
+| | Costo de capital y valoración | Primas por riesgo regulatorio, comparables |
+
+: {tbl-colwidths="[18,42,40]"}
+:::
+
+---
+
+## Dónde entra la regulación en la valoración
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_reg-valoracion.svg){.nostretch fig-alt="La fórmula del valor por flujos descontados: la suma de ingresos menos costos, inversión e impuestos de cada año, dividida por uno más el WACC elevado a t, más el valor terminal descontado. La regulación entra en cada término: ingresos por tarifas fijadas y topes de precio; costos e inversión por planes exigidos y capital mínimo; impuestos por cargas específicas como royalty y patentes; tasa de descuento por riesgo regulatorio y cambios legislativos; y valor terminal según si se renueva la concesión o el permiso" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_reg-valoracion.pdf){fig-alt="La fórmula del valor por flujos descontados: la suma de ingresos menos costos, inversión e impuestos de cada año, dividida por uno más el WACC elevado a t, más el valor terminal descontado. La regulación entra en cada término: ingresos por tarifas fijadas y topes de precio; costos e inversión por planes exigidos y capital mínimo; impuestos por cargas específicas como royalty y patentes; tasa de descuento por riesgo regulatorio y cambios legislativos; y valor terminal según si se renueva la concesión o el permiso" width=100%}
+:::
+
+::: smaller
+La regulación no es un anexo del modelo: toca **todos los términos** de la fórmula. Se verá en detalle en la clase 05 (análisis fundamental y valoración).
+:::
+
+---
+
+## Ejemplo: cómo se fija un ingreso regulado
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_reg-tarifa.svg){.nostretch fig-alt="Barra apilada del ingreso permitido de una empresa ilustrativa: 120 millones de costos de operación eficientes, 50 de depreciación, 1.000 dividido en 20 años, y 70 de retorno regulado, 7 por ciento sobre una base de activos de 1.000. Total: 240 millones al año" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_reg-tarifa.pdf){fig-alt="Barra apilada del ingreso permitido de una empresa ilustrativa: 120 millones de costos de operación eficientes, 50 de depreciación, 1.000 dividido en 20 años, y 70 de retorno regulado, 7 por ciento sobre una base de activos de 1.000. Total: 240 millones al año" width=85%}
+:::
+
+::: tiny
+Esquema general de "bloques" de una regulación tarifaria, con cifras ilustrativas. Cada sector y país tiene su metodología propia.
+:::
+
+---
+
+## Qué aprende el analista del ejemplo
+
+::: smaller
+- Si el regulador baja la tasa de **7% a 6%**, el ingreso cae de 240 a **230**: −4%, sin que cambie la demanda ni la gestión.
+- Si la empresa opera con costos **menores** que los "eficientes" reconocidos, gana más que la tasa regulada; si son mayores, gana menos.
+- Invertir **aumenta la base de activos** y, con ella, el ingreso futuro: el plan de inversión es parte de la tesis.
+- El riesgo está concentrado en el **proceso tarifario**: cada cuánto se revisa, con qué metodología y qué pasó en los procesos anteriores.
+:::
+
+---
+
+## Preguntas de research por tipo
+
+::: tiny
+| Tipo | Preguntas clave para la tesis |
+|---|---|
+| **Tarifaria** | ¿Cuándo es la próxima fijación? ¿Qué tasa y qué base de activos se reconocen? ¿Cómo terminaron los procesos anteriores? |
+| **Prudencial** | ¿Cuánto capital sobra sobre el mínimo exigido? ¿Cómo limita eso el crecimiento y los dividendos? |
+| **Concesional** | ¿Cuántos años quedan? ¿Hay opción de renovación o extensión? ¿Qué pasa con los activos al final? |
+| **Licencias** | ¿Cuántas licencias hay y cuándo vencen? ¿Pueden entrar nuevos competidores? |
+| **Sectorial** | ¿Qué reformas están en discusión? ¿Qué variables del negocio (comisiones, precios, coberturas) fija la norma? |
+| **Ambiental y extractiva** | ¿Están vigentes los permisos? ¿Hay proyectos detenidos en evaluación? ¿Cómo afecta el royalty al margen? |
+
+: {tbl-colwidths="[20,80]"}
+:::
+
+# 4. Regulada no significa estable
+
+---
+
+## Un mito frecuente
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**La creencia**
+
+"Es regulada, así que sus ingresos son estables, el riesgo es bajo y la rentabilidad está garantizada."
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Lo que realmente la define**
+
+La **dependencia** de su desempeño respecto del marco regulatorio. Esa dependencia puede dar estabilidad… o concentrar el riesgo en una decisión.
+:::
+:::
+:::
+
+::: tiny
+- Un **proceso tarifario** puede bajar la rentabilidad de toda la industria de una vez.
+- Un **cambio legal o un fallo judicial** puede alterar el modelo de negocio: el caso de las isapres tras los fallos de la Corte Suprema de 2022.
+- Una **concesión que vence** sin renovación termina los flujos, por buena que sea la gestión.
+:::
+
+---
+
+## La regulación como parte de la tesis
+
+::: smaller
+El entendimiento de la regulación debe formar parte integral de:
+
+1. **La tesis de inversión:** ¿la regulación es una fuente de ventaja (barreras de entrada) o de riesgo (cambios de reglas)?
+2. **La modelación financiera:** ingresos, costos, inversión e impuestos según las reglas vigentes **y las que vienen**.
+3. **La valoración:** tasa de descuento y valor terminal coherentes con el riesgo regulatorio y los plazos.
+
+No es un elemento complementario del análisis: es **una de sus variables centrales**.
+:::
+
+# 5. Cómo ayuda la IA
+
+---
+
+## Dónde ayuda, y dónde no confiar
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**Dónde ayuda**
+
+- Resumir **normas, decretos y resoluciones** largas.
+- Extraer los **riesgos regulatorios** de memorias y reportes.
+- Comparar lo que dicen **varias empresas** del mismo sector.
+- Seguir **cambios**: proyectos de ley, consultas públicas, fallos.
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Dónde no confiar**
+
+- Preguntar por la **norma vigente** sin entregarla: el modelo puede citar una versión antigua o inventar un artículo.
+- Cifras regulatorias (tasas, plazos) **sin cita** al documento oficial.
+- Interpretaciones legales: la IA **resume**, no reemplaza la asesoría legal.
+:::
+:::
+:::
+
+::: smaller
+La solución es la del material 01: un **RAG con las fuentes oficiales**, con metadatos de **fecha de vigencia**, y citas obligatorias.
+:::
+
+---
+
+## Prompt: extraer los riesgos regulatorios
+
+::: tiny
+```text
+Eres analista de research de empresas reguladas en Chile.
+Usa SOLO la memoria anual adjunta. Si algo no está, escribe "no informado".
+
+Tarea: identifica todos los elementos regulatorios que afectan a la empresa.
+
+Formato: tabla con columnas
+| Tipo (tarifaria, prudencial, concesional, licencias, sectorial, ambiental)
+| Qué regula | Regulador | Plazo o próxima revisión | Efecto en ingresos,
+  costos, inversión o riesgo | Página |
+
+Al final, en 3 líneas: ¿cuál es el principal riesgo regulatorio para
+los próximos 3 años y por qué?
+```
+:::
+
+::: smaller
+Usa la **clasificación** de este material como estructura, y exige **página** para verificar cada fila.
+:::
+
+# Cierre
+
+---
+
+## Ideas clave
+
+::: smaller
+1. Una empresa es regulada cuando la regulación **condiciona significativamente** su negocio y su valor.
+2. Hay **seis tipos** de regulación, y una misma empresa suele tener varios.
+3. La regulación entra en **todos los términos** de la valoración: ingresos, costos, inversión, impuestos, tasa y valor terminal.
+4. Regulada **no significa estable**: significa que su desempeño depende de reglas que pueden cambiar.
+5. La IA ayuda a leer y comparar regulación, **siempre con la fuente oficial y la cita**.
+:::
+
+---
+
+## Siglas
+
+::: micro
+| Sigla | Significado |
+|---|---|
+| **AFP** | Administradora de Fondos de Pensiones |
+| **CMF** | Comisión para el Mercado Financiero |
+| **CNE** | Comisión Nacional de Energía |
+| **MOP** | Ministerio de Obras Públicas |
+| **SCJ** | Superintendencia de Casinos de Juego |
+| **SEA** | Servicio de Evaluación Ambiental |
+| **SEC** | Superintendencia de Electricidad y Combustibles |
+| **Sernageomin** | Servicio Nacional de Geología y Minería |
+| **Sernapesca** | Servicio Nacional de Pesca y Acuicultura |
+| **SISS** | Superintendencia de Servicios Sanitarios |
+| **SMA** | Superintendencia del Medio Ambiente |
+| **SP** | Superintendencia de Pensiones |
+| **Subpesca** | Subsecretaría de Pesca y Acuicultura |
+| **Subtel** | Subsecretaría de Telecomunicaciones |
+| **OPEX** | Gastos de operación (*operating expenses*) |
+| **VT** | Valor terminal |
+| **WACC** | Costo promedio ponderado de capital (*weighted average cost of capital*) |
+
+: {tbl-colwidths="[22,78]"}
+:::
