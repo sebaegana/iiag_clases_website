@@ -172,7 +172,7 @@
     "href": "clases/202612_diapo04_ia-research-financiero.html#estructura-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nDónde estamos\n\n\n1\n20 min\nLo que dejó el CencoDay: 150 láminas y un LLM\n\n\n2\n15 min\nLas fuentes de la clase 3, con lentes de IA\n\n\n3\n30 min\nUn flujo de research asistido por IA, con demo en vivo\n\n\nPausa\n20 min\n\n\n\n4\n15 min\nRiesgos y reglas del research con IA\n\n\nCierre\n65 min\nActividad 03 (45), conversación (15) e ideas clave (5)\n\n\n\nAl final hay un anexo con los prompts y el detalle de técnicas por fuente."
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nDónde estamos\n\n\n1\n20 min\nLo que dejó el CencoDay: 150 láminas y un LLM\n\n\n2\n15 min\nLas fuentes de la clase 3, con lentes de IA\n\n\n3\n20 min\nUn flujo de research asistido por IA\n\n\nPausa\n20 min\n\n\n\n4\n15 min\nRiesgos y reglas del research con IA\n\n\nCierre\n65 min\nActividad 03 (45), conversación (15) e ideas clave (5)\n\n\n\nAl final hay un anexo con los prompts y el detalle de técnicas por fuente."
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-pregunta-de-la-clase-3",
@@ -243,13 +243,6 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Paso 4: pedir los argumentos en contra",
     "text": "Paso 4: pedir los argumentos en contra\n\nLos LLM tienden a darle la razón a quien pregunta. Si el prompt dice “por qué comprar”, entregará razones para comprar.\n\n\nActúa como un analista escéptico del comité de inversiones.\nEsta es nuestra tesis de compra: [tesis en 3 líneas].\nUsando SOLO los documentos adjuntos:\n1. Los 3 argumentos más fuertes en CONTRA de la tesis, con página.\n2. Qué dato, si cambiara, invalidaría la recomendación.\n3. Qué riesgos menciona la clasificadora que la empresa no menciona.\nNo suavices: si la tesis es débil, dilo.\n\n\nEs lo que se pidió en la clase pasada (“los 5 principales riesgos o argumentos contra la acción”), pero con fuentes que no sean solo de la empresa."
-  },
-  {
-    "objectID": "clases/202612_diapo04_ia-research-financiero.html#demo-en-vivo-cencosud-en-notebooklm",
-    "href": "clases/202612_diapo04_ia-research-financiero.html#demo-en-vivo-cencosud-en-notebooklm",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Demo en vivo: Cencosud en NotebookLM",
-    "text": "Demo en vivo: Cencosud en NotebookLM\n\n10 minutos. El mismo flujo que harán en la actividad 03, una vez en pantalla:\n\nCuaderno con el informe de clasificación de Feller Rate (junio 2025) y una presentación del CencoDay.\nPrompt de extracción: afirmaciones de la presentación, clasificadas en hecho, opinión o proyección (anexo).\nPrompt de la clasificadora: ¿qué riesgos menciona que la presentación no muestra?\nPrompt de abogado del diablo contra una tesis de compra.\nAbrir una cita y comprobarla en el PDF.\n\n\n\nObserven qué hace bien el asistente, y dónde hay que corregirlo."
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-ficha-de-research",

@@ -73,7 +73,7 @@ Al terminar, podrán:
 | **Inicio** | 5 min | Dónde estamos |
 | **1** | 20 min | Lo que dejó el CencoDay: 150 láminas y un LLM |
 | **2** | 15 min | Las fuentes de la clase 3, con lentes de IA |
-| **3** | 30 min | Un flujo de research asistido por IA, con demo en vivo |
+| **3** | 20 min | Un flujo de research asistido por IA |
 | **Pausa** | 20 min | |
 | **4** | 15 min | Riesgos y reglas del research con IA |
 | **Cierre** | 65 min | Actividad 03 (45), conversación (15) e ideas clave (5) |
@@ -289,24 +289,6 @@ No suavices: si la tesis es débil, dilo.
 
 ::: smaller
 Es lo que se pidió en la clase pasada ("los 5 principales riesgos o argumentos contra la acción"), pero **con fuentes que no sean solo de la empresa**.
-:::
-
----
-
-## Demo en vivo: Cencosud en NotebookLM
-
-::: smaller
-**10 minutos.** El mismo flujo que harán en la actividad 03, una vez en pantalla:
-
-1. Cuaderno con el **informe de clasificación de Feller Rate** (junio 2025) y una **presentación del CencoDay**.
-2. Prompt de **extracción**: afirmaciones de la presentación, clasificadas en hecho, opinión o proyección (anexo).
-3. Prompt de la **clasificadora**: ¿qué riesgos menciona que la presentación no muestra?
-4. Prompt de **abogado del diablo** contra una tesis de compra.
-5. Abrir una **cita** y comprobarla en el PDF.
-:::
-
-::: smaller
-Observen qué hace bien el asistente, y **dónde hay que corregirlo**.
 :::
 
 ---
