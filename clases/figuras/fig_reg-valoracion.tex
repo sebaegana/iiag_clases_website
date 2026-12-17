@@ -1,0 +1,32 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{amsmath}
+\usepackage[eulergreek]{sansmath}
+\sansmath
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{e/.style={font=\Large, inner sep=3pt, rounded corners=2pt},
+           n/.style={font=\small, text width=3.4cm, align=center}}
+  % Ecuación
+  \node[e, anchor=east] (lhs) at (-5.4,0) {$V_0 \;=\; \displaystyle\sum_{t=1}^{T}$};
+  \node[e, fill=azul!15, anchor=south] (num) at (0,0.12) {$\text{Ingresos}_t - \text{Costos}_t - \text{Inversión}_t - \text{Impuestos}_t$};
+  \draw[thick] (num.south west) ++(0,-0.04) -- ([yshift=-0.04cm]num.south east);
+  \node[e, fill=rojo!12, anchor=north] (den) at (0,-0.12) {$(1+\text{WACC})^t$};
+  \node[e] (mas) at (5.75,0.1) {$+$};
+  \node[e, fill=verde!15, anchor=south] (vtn) at (7.35,0.12) {$VT_T$};
+  \draw[thick] (6.15,0.08) -- (8.55,0.08);
+  \node[e, fill=verde!15, anchor=north] (vtd) at (7.35,-0.12) {$(1+\text{WACC})^T$};
+  % Anotaciones
+  \node[n, caja] (a1) at (-4.1,2.8) {\textbf{Ingresos}\\tarifas fijadas,\\topes de precio};
+  \node[n, caja] (a2) at (0,2.8) {\textbf{Costos e inversión}\\planes de inversión\\exigidos, capital mínimo};
+  \node[n, caja] (a3) at (4.1,2.8) {\textbf{Impuestos}\\cargas específicas\\(royalty, patentes)};
+  \node[n, verde] (b2) at (8.4,2.8) {\textbf{Valor terminal}\\¿se renueva la concesión\\o el permiso?};
+  \node[n, rojo] (b1) at (0,-2.6) {\textbf{Tasa de descuento}\\riesgo regulatorio y\\de cambios legislativos};
+  \draw[flecha] (a1.south) -- ([xshift=-3.6cm]num.north);
+  \draw[flecha] (a2.south) -- ([xshift=0.5cm]num.north);
+  \draw[flecha] (a3.south) -- ([xshift=3.7cm]num.north);
+  \draw[flecha, color=verde] (b2.south) -- (vtn.north);
+  \draw[flecharoja] (b1.north) -- (den.south);
+\end{tikzpicture}
+\end{document}

@@ -35,6 +35,32 @@ library(fontawesome)
 
 ---
 
+## Dónde estamos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_programa-c02.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 2 del 10-12, Agentes y flujos, marcada como hoy" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_programa-c02.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 2 del 10-12, Agentes y flujos, marcada como hoy" width=100%}
+:::
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+::: smaller
+1. Distinguir una **automatización**, un **asistente** y un **agente**.
+2. Escribir **prompts** estructurados y verificables para research.
+3. Explicar cómo un modelo usa **herramientas** a través de una **API**.
+4. Describir cómo funciona **RAG** y dónde falla.
+5. Reconocer las partes de un **agente**, sus **riesgos** y sus **costos**.
+:::
+
+---
+
 ## Estructura de la sesión
 
 ::: tiny
@@ -45,13 +71,13 @@ library(fontawesome)
 | **2** | 30 min | Prompting para research |
 | **3** | 20 min | APIs y herramientas |
 | **Pausa** | 15 min | |
-| **4** | 40 min | Conocimiento y RAG |
-| **5** | 25 min | Agentes: anatomía, costos y riesgos |
+| **4** | 40 min | Memoria y RAG |
+| **5** | 25 min | Agentes y flujos en n8n |
 | **Cierre** | 30 min | Actividad 02 (20), conversación (5) e ideas clave (5) |
 
 : {tbl-colwidths="[20,20,60]"}
 
-Al final hay un **anexo** con material complementario, temas para profundizar y las siglas usadas.
+Al final hay un **anexo** con temas para profundizar y las siglas usadas.
 :::
 
 # Bloque 1: De chatbot a agente
@@ -70,6 +96,25 @@ Al final hay un **anexo** con material complementario, temas para profundizar y 
 
 ::: smaller
 La pregunta clave no es "¿usa IA?", sino **¿quién decide el siguiente paso?** (LLM: modelo de lenguaje, como ChatGPT, Claude o Gemini.)
+:::
+
+---
+
+## La diferencia en una tabla
+
+::: tiny
+| | LLM | Herramientas | Decide pasos | Ejemplo en research |
+|---|---|---|---|---|
+| **Automatización** | No | Fijas | No | Guardar cada reporte nuevo en una carpeta |
+| **Automatización con IA** | Sí | Fijas | No | Reporte nuevo → LLM extrae 8 cifras → planilla |
+| **Asistente** | Sí | Pocas | En parte | Chat que responde sobre los reportes de LATAM |
+| **Agente** | Sí | Sí | **Sí** | "Compara LATAM con sus pares y prepara un informe" |
+
+: {tbl-colwidths="[24,9,15,14,38]"}
+:::
+
+::: smaller
+En finanzas, hoy la mayor parte del valor está en el **segundo nivel**: flujos predecibles, auditables y baratos.
 :::
 
 # Bloque 2: Prompting para research
@@ -127,7 +172,102 @@ nada que el reporte no muestre.
 :::
 :::
 
+---
+
+## Técnicas que sirven en finanzas
+
+::: smaller
+- **Ejemplos (*few-shot*):** muestre una o dos filas de la tabla que espera; el modelo copia el formato.
+- **Pasos explícitos:** "primero extrae, después compara, al final concluye".
+- **Salida estructurada:** **JSON** o tabla con columnas fijas si el resultado va a otra herramienta.
+- **Citas obligatorias:** página o frase textual por cifra. Sin cita, no se usa.
+- **Permiso para decir "no sé":** reduce las cifras inventadas.
+- **Iterar:** probar con varios reportes y guardar las versiones que funcionan.
+:::
+
+---
+
+## Salida estructurada: del texto a los datos
+
+::: columns
+::: {.column width="45%"}
+::: smaller
+Pedimos al modelo que responda **solo** con este formato:
+
+- Se puede cargar directo en una planilla o en Python.
+- Se puede **validar**: si falta un campo, se rechaza.
+- `null` en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.
+:::
+:::
+
+::: {.column width="55%"}
+```json
+{
+  "empresa": "LATAM Airlines Group",
+  "periodo": "3T25",
+  "moneda": "USD millones",
+  "ingresos": 3856,
+  "ebitdar_ajustado": 1150,
+  "margen_ebitdar": 0.298,
+  "utilidad_neta": 379,
+  "guidance_ebitdar_2025": [4000, 4100],
+  "ebitdar_4t25": null,
+  "paginas": [1, 2, 7]
+}
+```
+:::
+:::
+
+---
+
+## El prompt de sistema
+
+::: smaller
+Es la instrucción **permanente** que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:
+:::
+
+::: tiny
+```text
+Eres un asistente especializado en los reportes trimestrales de LATAM Airlines.
+Responde solo con información de los documentos entregados. Si algo no está
+en ellos, o no es claro, dilo explícitamente: "no tengo información suficiente".
+
+Formato de respuesta:
+- Breve y directa.
+- Cifras específicas cuando existan, con unidad y periodo.
+- Indica siempre de qué reporte trimestral y de qué página viene cada dato.
+
+Objetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,
+sin detalles innecesarios.
+```
+:::
+
+::: smaller
+Lo usaremos en la **Actividad 02**.
+:::
+
 # Bloque 3: APIs y herramientas
+
+---
+
+## Por qué importan las herramientas
+
+::: tiny
+| El LLM solo… | Con una herramienta… |
+|---|---|
+| Calcula mal márgenes y variaciones | Usa una **calculadora** o ejecuta **código** |
+| No conoce precios de hoy | Consulta una **API de mercado** |
+| No ve sus planillas | Lee y escribe en **Google Sheets** o Excel |
+| No sabe lo que pasó ayer | Hace una **búsqueda web** |
+| No conoce sus documentos internos | **Busca** en ellos (RAG, bloque 4) |
+
+: {tbl-colwidths="[45,55]"}
+
+:::
+
+::: smaller
+Estándares como el **Model Context Protocol (MCP)** permiten escribir una herramienta una vez y usarla en varios asistentes.
+:::
 
 ---
 
@@ -152,9 +292,61 @@ nada que el reporte no muestre.
 ![](figuras/fig_function-calling.pdf){fig-alt="Diagrama de secuencia con cuatro participantes: el usuario pregunta a la aplicación; la aplicación envía la pregunta y la lista de herramientas al LLM; el LLM responde pidiendo usar la herramienta precio_accion; la aplicación llama a la API, recibe el resultado y se lo pasa al LLM, que redacta la respuesta final" width=95%}
 :::
 
+---
+
+## Cómo se describe una herramienta
+
+::: columns
+::: {.column width="55%"}
+::: tiny
+```json
+{
+  "name": "precio_accion",
+  "description": "Entrega el último precio y la
+    variación en el año de una acción chilena.
+    Úsala cuando pregunten por cotizaciones.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "ticker": {
+        "type": "string",
+        "description": "Nemotécnico en la Bolsa
+          de Santiago, por ejemplo LTM"
+      }
+    },
+    "required": ["ticker"]
+  }
+}
+```
+:::
+:::
+
+::: {.column width="45%"}
+::: smaller
+- **Nombre y descripción:** el modelo decide *cuándo* usarla leyendo esto.
+- **Parámetros:** qué datos debe entregar el modelo.
+- La aplicación **ejecuta** y devuelve el resultado.
+- Estándares como **MCP** permiten usar una herramienta en varios asistentes.
+:::
+:::
+:::
+
 # Pausa (15 min)
 
-# Bloque 4: Conocimiento y RAG
+# Bloque 4: Memoria y RAG
+
+---
+
+## Memoria: lo que el modelo recuerda
+
+::: smaller
+- El modelo **no recuerda nada** entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).
+- **Memoria de corto plazo:** los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.
+- **Memoria de largo plazo:** notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.
+- **Resumen:** cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.
+
+Toda "memoria" es, al final, **texto que vuelve a entrar en el contexto**.
+:::
 
 ---
 
@@ -172,7 +364,7 @@ nada que el reporte no muestre.
 :::
 
 ::: smaller
-Para reportes que llegan cada trimestre, la respuesta habitual es **RAG**. La "memoria" de un asistente funciona igual: es texto que vuelve a entrar en el contexto.
+Para reportes que llegan cada trimestre, la respuesta habitual es **RAG**.
 :::
 
 ---
@@ -189,6 +381,18 @@ Para reportes que llegan cada trimestre, la respuesta habitual es **RAG**. La "m
 
 ::: smaller
 *Retrieval-Augmented Generation*: generación aumentada con recuperación. Usa los **embeddings** de la clase 01.
+:::
+
+---
+
+## Fragmentos: tamaño y traslape
+
+::: smaller
+- Los documentos se cortan en **fragmentos** (*chunks*), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…
+- **Más grandes:** más contexto, pero más tokens y búsquedas menos precisas. **Más chicos:** búsqueda precisa, pero las ideas quedan partidas.
+- El **traslape** evita cortar una frase justo en la cifra importante.
+- **Metadatos:** empresa, trimestre y página junto a cada fragmento, para filtrar ("solo 3T25") y citar.
+- **Tablas:** al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros.
 :::
 
 ---
@@ -227,7 +431,20 @@ Reporte, página y similitud coseno de los 5 fragmentos más parecidos. En negri
 La búsqueda **siempre devuelve algo**: el prompt debe permitir decir "no está".
 :::
 
-# Bloque 5: Agentes
+---
+
+## Cómo mejorar un RAG financiero
+
+::: smaller
+- **Filtrar por metadatos** antes de buscar: empresa, trimestre, tipo de documento.
+- **Tratar las tablas aparte:** extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.
+- **Búsqueda híbrida:** similitud semántica + palabras exactas ("EBITDAR", "3T25").
+- **Más fragmentos y reordenar:** traer 20, pedirle a un modelo que elija los 5 mejores.
+- **Exigir citas** y permitir "no tengo información suficiente".
+- **Evaluar:** una lista de 20 preguntas con su respuesta correcta, para medir cada cambio.
+:::
+
+# Bloque 5: Agentes y flujos en n8n
 
 ---
 
@@ -239,6 +456,41 @@ La búsqueda **siempre devuelve algo**: el prompt debe permitir decir "no está"
 
 ::: {.content-visible when-format="pdf"}
 ![](figuras/fig_agente.pdf){fig-alt="Un disparador activa al agente, formado por un modelo y sus instrucciones, que entrega un resultado. El agente se conecta con herramientas, memoria y conocimiento, y trabaja en un ciclo de pensar, actuar, observar y repetir" width=90%}
+:::
+
+---
+
+## n8n: flujos sin programar (casi)
+
+::: columns
+::: {.column width="55%"}
+![](imagenes/flujo_rag_database.png){fig-alt="Flujo de n8n: un disparador de Google Drive descarga un archivo nuevo, lo carga, lo divide en fragmentos, calcula embeddings y lo guarda en Pinecone"}
+:::
+
+::: {.column width="45%"}
+::: tiny
+- **Automatización visual:** cada caja es un paso (nodo).
+- Este flujo **indexa** cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).
+- Un segundo flujo, el **agente**, responde preguntas usando esa base.
+:::
+:::
+:::
+
+---
+
+## El agente RAG en n8n, paso a paso
+
+::: tiny
+| Nodo | Qué se configura | Lo que vimos hoy |
+|---|---|---|
+| **Disparador** | Chat, correo, horario | Bloque 1 |
+| **AI Agent** | Prompt de sistema | Bloque 2 |
+| **Modelo** | Proveedor y modelo (por API) | Bloque 3 y clase 01 |
+| **Memoria** | Últimos *n* mensajes | Bloque 4 |
+| **Herramienta: buscar en la base vectorial** | Descripción: "reportes trimestrales de LATAM…" | Bloque 4 (RAG) |
+| **Herramienta: calculadora** | Para márgenes y variaciones | Bloque 3 |
+
+: {tbl-colwidths="[34,36,30]"}
 :::
 
 ---
@@ -358,256 +610,4 @@ Guía: **Actividad 02** en la sección Clases del sitio.
 | **UMAP** | *Uniform Manifold Approximation and Projection*: técnica de reducción de dimensiones |
 
 : {tbl-colwidths="[22,78]"}
-:::
-
----
-
-## Dónde estamos
-
-::: {.content-visible when-format="revealjs"}
-![](figuras/fig_programa-c02.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 2 del 10-12, Agentes y flujos, marcada como hoy" width="1000px"}
-:::
-
-::: {.content-visible when-format="pdf"}
-![](figuras/fig_programa-c02.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 2 del 10-12, Agentes y flujos, marcada como hoy" width=100%}
-:::
-
----
-
-## Objetivos de la sesión
-
-Al terminar, podrán:
-
-::: smaller
-1. Distinguir una **automatización**, un **asistente** y un **agente**.
-2. Escribir **prompts** estructurados y verificables para research.
-3. Explicar cómo un modelo usa **herramientas** a través de una **API**.
-4. Describir cómo funciona **RAG** y dónde falla.
-5. Reconocer las partes de un **agente**, sus **riesgos** y sus **costos**.
-:::
-
----
-
-## La diferencia en una tabla
-
-::: tiny
-| | LLM | Herramientas | Decide pasos | Ejemplo en research |
-|---|---|---|---|---|
-| **Automatización** | No | Fijas | No | Guardar cada reporte nuevo en una carpeta |
-| **Automatización con IA** | Sí | Fijas | No | Reporte nuevo → LLM extrae 8 cifras → planilla |
-| **Asistente** | Sí | Pocas | En parte | Chat que responde sobre los reportes de LATAM |
-| **Agente** | Sí | Sí | **Sí** | "Compara LATAM con sus pares y prepara un informe" |
-
-: {tbl-colwidths="[24,9,15,14,38]"}
-:::
-
-::: smaller
-En finanzas, hoy la mayor parte del valor está en el **segundo nivel**: flujos predecibles, auditables y baratos.
-:::
-
----
-
-## Técnicas que sirven en finanzas
-
-::: smaller
-- **Ejemplos (*few-shot*):** muestre una o dos filas de la tabla que espera; el modelo copia el formato.
-- **Pasos explícitos:** "primero extrae, después compara, al final concluye".
-- **Salida estructurada:** **JSON** o tabla con columnas fijas si el resultado va a otra herramienta.
-- **Citas obligatorias:** página o frase textual por cifra. Sin cita, no se usa.
-- **Permiso para decir "no sé":** reduce las cifras inventadas.
-- **Iterar:** probar con varios reportes y guardar las versiones que funcionan.
-:::
-
----
-
-## Salida estructurada: del texto a los datos
-
-::: columns
-::: {.column width="45%"}
-::: smaller
-Pedimos al modelo que responda **solo** con este formato:
-
-- Se puede cargar directo en una planilla o en Python.
-- Se puede **validar**: si falta un campo, se rechaza.
-- `null` en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.
-:::
-:::
-
-::: {.column width="55%"}
-```json
-{
-  "empresa": "LATAM Airlines Group",
-  "periodo": "3T25",
-  "moneda": "USD millones",
-  "ingresos": 3856,
-  "ebitdar_ajustado": 1150,
-  "margen_ebitdar": 0.298,
-  "utilidad_neta": 379,
-  "guidance_ebitdar_2025": [4000, 4100],
-  "ebitdar_4t25": null,
-  "paginas": [1, 2, 7]
-}
-```
-:::
-:::
-
----
-
-## El prompt de sistema
-
-::: smaller
-Es la instrucción **permanente** que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:
-:::
-
-::: tiny
-```text
-Eres un asistente especializado en los reportes trimestrales de LATAM Airlines.
-Responde solo con información de los documentos entregados. Si algo no está
-en ellos, o no es claro, dilo explícitamente: "no tengo información suficiente".
-
-Formato de respuesta:
-- Breve y directa.
-- Cifras específicas cuando existan, con unidad y periodo.
-- Indica siempre de qué reporte trimestral y de qué página viene cada dato.
-
-Objetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,
-sin detalles innecesarios.
-```
-:::
-
-::: smaller
-Lo usaremos en la **Actividad 02**.
-:::
-
----
-
-## Cómo se describe una herramienta
-
-::: columns
-::: {.column width="55%"}
-::: tiny
-```json
-{
-  "name": "precio_accion",
-  "description": "Entrega el último precio y la
-    variación en el año de una acción chilena.
-    Úsala cuando pregunten por cotizaciones.",
-  "input_schema": {
-    "type": "object",
-    "properties": {
-      "ticker": {
-        "type": "string",
-        "description": "Nemotécnico en la Bolsa
-          de Santiago, por ejemplo LTM"
-      }
-    },
-    "required": ["ticker"]
-  }
-}
-```
-:::
-:::
-
-::: {.column width="45%"}
-::: smaller
-- **Nombre y descripción:** el modelo decide *cuándo* usarla leyendo esto.
-- **Parámetros:** qué datos debe entregar el modelo.
-- La aplicación **ejecuta** y devuelve el resultado.
-- Estándares como **MCP** permiten usar una herramienta en varios asistentes.
-:::
-:::
-:::
-
----
-
-## Memoria: lo que el modelo recuerda
-
-::: smaller
-- El modelo **no recuerda nada** entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).
-- **Memoria de corto plazo:** los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.
-- **Memoria de largo plazo:** notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.
-- **Resumen:** cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.
-
-Toda "memoria" es, al final, **texto que vuelve a entrar en el contexto**.
-:::
-
----
-
-## Fragmentos: tamaño y traslape
-
-::: smaller
-- Los documentos se cortan en **fragmentos** (*chunks*), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…
-- **Más grandes:** más contexto, pero más tokens y búsquedas menos precisas. **Más chicos:** búsqueda precisa, pero las ideas quedan partidas.
-- El **traslape** evita cortar una frase justo en la cifra importante.
-- **Metadatos:** empresa, trimestre y página junto a cada fragmento, para filtrar ("solo 3T25") y citar.
-- **Tablas:** al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros.
-:::
-
----
-
-## Cómo mejorar un RAG financiero
-
-::: smaller
-- **Filtrar por metadatos** antes de buscar: empresa, trimestre, tipo de documento.
-- **Tratar las tablas aparte:** extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.
-- **Búsqueda híbrida:** similitud semántica + palabras exactas ("EBITDAR", "3T25").
-- **Más fragmentos y reordenar:** traer 20, pedirle a un modelo que elija los 5 mejores.
-- **Exigir citas** y permitir "no tengo información suficiente".
-- **Evaluar:** una lista de 20 preguntas con su respuesta correcta, para medir cada cambio.
-:::
-
----
-
-## n8n: flujos sin programar (casi)
-
-::: columns
-::: {.column width="55%"}
-![](imagenes/flujo_rag_database.png){fig-alt="Flujo de n8n: un disparador de Google Drive descarga un archivo nuevo, lo carga, lo divide en fragmentos, calcula embeddings y lo guarda en Pinecone"}
-:::
-
-::: {.column width="45%"}
-::: tiny
-- **Automatización visual:** cada caja es un paso (nodo).
-- Este flujo **indexa** cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).
-- Un segundo flujo, el **agente**, responde preguntas usando esa base.
-:::
-:::
-:::
-
----
-
-## Por qué importan las herramientas
-
-::: tiny
-| El LLM solo… | Con una herramienta… |
-|---|---|
-| Calcula mal márgenes y variaciones | Usa una **calculadora** o ejecuta **código** |
-| No conoce precios de hoy | Consulta una **API de mercado** |
-| No ve sus planillas | Lee y escribe en **Google Sheets** o Excel |
-| No sabe lo que pasó ayer | Hace una **búsqueda web** |
-| No conoce sus documentos internos | **Busca** en ellos (RAG, bloque 4) |
-
-: {tbl-colwidths="[45,55]"}
-
-:::
-
-::: smaller
-Estándares como el **Model Context Protocol (MCP)** permiten escribir una herramienta una vez y usarla en varios asistentes.
-:::
-
----
-
-## El agente RAG en n8n, paso a paso
-
-::: tiny
-| Nodo | Qué se configura | Lo que vimos hoy |
-|---|---|---|
-| **Disparador** | Chat, correo, horario | Bloque 1 |
-| **AI Agent** | Prompt de sistema | Bloque 2 |
-| **Modelo** | Proveedor y modelo (por API) | Bloque 3 y clase 01 |
-| **Memoria** | Últimos *n* mensajes | Bloque 4 |
-| **Herramienta: buscar en la base vectorial** | Descripción: "reportes trimestrales de LATAM…" | Bloque 4 (RAG) |
-| **Herramienta: calculadora** | Para márgenes y variaciones | Bloque 3 |
-
-: {tbl-colwidths="[34,36,30]"}
 :::

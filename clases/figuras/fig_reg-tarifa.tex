@@ -1,0 +1,30 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[eulergreek]{sansmath}
+\sansmath
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=6.5cm, height=8.5cm,
+  ybar stacked, bar width=1.6cm,
+  ymin=0, ymax=270,
+  symbolic x coords={Ingreso permitido}, xtick=data,
+  ylabel={US\$ millones al año}, label style={font=\small},
+  tick label style={font=\small},
+  axis lines*=left, enlarge x limits=0.6,
+  legend style={at={(1.05,0.5)}, anchor=west, draw=none, font=\small, legend cell align=left},
+  reverse legend,
+  nodes near coords, every node near coord/.append style={font=\small, color=white},
+]
+\addplot[fill=gris, draw=gris] coordinates {(Ingreso permitido,120)}; \addlegendentry{Costos de operación eficientes: 120}
+\addplot[fill=azul!60, draw=azul] coordinates {(Ingreso permitido,50)}; \addlegendentry{Depreciación: 1.000 / 20 años = 50}
+\addplot[fill=azul, draw=azul] coordinates {(Ingreso permitido,70)}; \addlegendentry{Retorno regulado: 7\% $\times$ 1.000 = 70}
+\end{axis}
+\node[anchor=west, font=\small, align=left] at (5.9,0.9) {%
+  $\text{Ingreso permitido} = \text{OPEX} + \text{Dep.} + r_{\text{reg}} \times \text{Base de activos}$\\[4pt]
+  $\phantom{\text{Ingreso permitido}} = 120 + 50 + 0{,}07 \times 1.000 = \mathbf{240}$};
+\end{tikzpicture}
+\end{document}

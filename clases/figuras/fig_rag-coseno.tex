@@ -1,0 +1,24 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{amsmath}
+\usepackage[eulergreek]{sansmath}
+\sansmath
+\begin{document}
+\begin{tikzpicture}[x=5cm,y=5cm]
+  \draw[gris, -{Stealth}] (0,0) -- (1.1,0) node[right, font=\small] {dim. 1};
+  \draw[gris, -{Stealth}] (0,0) -- (0,1.1) node[above, font=\small] {dim. 2};
+  \draw[very thick, -{Stealth[length=3mm]}] (0,0) -- (0.8,0.6) node[above right, font=\small] {$\mathbf{q}$ pregunta $(0{,}8;\ 0{,}6)$};
+  \draw[very thick, azul, -{Stealth[length=3mm]}] (0,0) -- (0.9,0.4) node[right, font=\small] {$\mathbf{a}$ ``margen EBITDAR'' $(0{,}9;\ 0{,}4)$};
+  \draw[very thick, rojo, -{Stealth[length=3mm]}] (0,0) -- (0.2,0.95) node[above, font=\small] {$\mathbf{b}$ ``premio Skytrax'' $(0{,}2;\ 0{,}95)$};
+  % ángulos
+  \draw[azul, thick] ({0.6*cos(24)},{0.6*sin(24)}) arc (24:37:0.6);
+  \node[font=\scriptsize, color=azul] at ({0.68*cos(30.5)},{0.68*sin(30.5)}) {$13^\circ$};
+  \draw[rojo, thick] ({0.4*cos(37)},{0.4*sin(37)}) arc (37:78:0.4) node[pos=0.5, above right=-1pt, font=\scriptsize] {$41^\circ$};
+  % Fórmula
+  \node[anchor=west, align=left, font=\small] at (1.35,0.75) {%
+    $\displaystyle \cos\theta = \frac{\mathbf{q}\cdot\mathbf{a}}{\lVert\mathbf{q}\rVert\,\lVert\mathbf{a}\rVert}$\\[10pt]
+    {\color{azul}$\cos(\mathbf{q},\mathbf{a}) = \dfrac{0{,}8\cdot0{,}9 + 0{,}6\cdot0{,}4}{1 \cdot 0{,}985} = \mathbf{0{,}97}$}\\[10pt]
+    {\color{rojo}$\cos(\mathbf{q},\mathbf{b}) = \dfrac{0{,}8\cdot0{,}2 + 0{,}6\cdot0{,}95}{1 \cdot 0{,}971} = \mathbf{0{,}75}$}};
+  \node[anchor=west, align=left, font=\small, color=gris] at (1.35,0.12) {1 = misma dirección (mismo tema)\\0 = sin relación};
+\end{tikzpicture}
+\end{document}

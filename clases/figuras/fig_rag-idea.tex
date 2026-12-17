@@ -1,0 +1,18 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=3.6cm, minimum height=2.3cm, font=\small}}
+  \node[caja, p, fill=azul!22] (r) at (0,0) {{\Large\bfseries R}\\\textbf{Recuperar}\\\textit{Retrieval}\\buscar los fragmentos\\más relevantes};
+  \node[caja, p] (a) at (4.8,0) {{\Large\bfseries A}\\\textbf{Aumentar}\\\textit{Augmented}\\pegarlos en el prompt\\junto a la pregunta};
+  \node[fuerte, p] (g) at (9.6,0) {{\Large\bfseries G}\\\textbf{Generar}\\\textit{Generation}\\el LLM responde\\usando ese texto};
+  \draw[flecha] (r) -- (a);
+  \draw[flecha] (a) -- (g);
+  \node[gris, text width=3.6cm, font=\small, minimum height=1.1cm] (q) at (0,-2.7) {Pregunta del usuario};
+  \node[verde, text width=3.6cm, font=\small, minimum height=1.1cm] (s) at (9.6,-2.7) {Respuesta con citas};
+  \draw[flecha] (q) -- (r);
+  \draw[flecha] (g) -- (s);
+  \node[font=\small, color=gris, text width=4.2cm, align=center] at (4.8,-2.7) {El modelo no cambia:\\cambia \textbf{lo que lee}};
+\end{tikzpicture}
+\end{document}

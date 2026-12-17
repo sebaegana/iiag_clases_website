@@ -35,11 +35,144 @@
     "text": "Contacto\nSebastián Egaña Santibáñez Profesor del programa\n\n📧 segana@fen.uchile.cl\n💼 LinkedIn\n💻 Página Web\n🐈 Github\n\nFelipe Torres Fernández Profesor del programa\n\n📧 ftorres@fen.uchile.cl"
   },
   {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#para-qué-sirve-este-material",
+    "href": "clases/202612_material02_empresas-reguladas.html#para-qué-sirve-este-material",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Para qué sirve este material",
+    "text": "Para qué sirve este material\n\nMuchas de las empresas que se analizan en Chile son reguladas: eléctricas, sanitarias, bancos, AFP, concesionarias, mineras. Su valor depende tanto de la regulación como de su gestión.\nAl terminar, podrán:\n\nDefinir qué es una empresa regulada desde la perspectiva del research.\nClasificar la regulación en seis tipos y reconocer que se combinan.\nUbicar dónde entra la regulación en un modelo de valoración.\nFormular las preguntas regulatorias de una tesis de inversión, y usar IA para responderlas con fuentes."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#definición",
+    "href": "clases/202612_material02_empresas-reguladas.html#definición",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Definición",
+    "text": "Definición\n\n\nLas empresas reguladas son aquellas cuyo modelo de negocio, estructura de ingresos, costos, inversiones o continuidad operacional están significativamente condicionados por un marco regulatorio sectorial específico, generando efectos materiales sobre su desempeño, riesgo y valoración.\n\n\n\nTres palabras clave:\n\nSignificativamente: toda empresa cumple leyes; aquí la regulación define el negocio.\nSectorial: reglas propias de la industria, no solo las generales (tributarias, laborales).\nMaterial: cambia las cifras que proyectamos y el valor que estimamos."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#por-qué-importa-en-el-research",
+    "href": "clases/202612_material02_empresas-reguladas.html#por-qué-importa-en-el-research",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Por qué importa en el research",
+    "text": "Por qué importa en el research\n\n\n\nRentabilidad\nLa regulación puede fijar el retorno: una tarifa que remunera los activos a una tasa definida, o un capital mínimo que limita el retorno sobre patrimonio.\n\n\n\nFlujos de caja\nLas proyecciones dependen de procesos regulatorios: fijaciones tarifarias, planes de inversión exigidos, cambios de ley.\n\n\n\nValor de largo plazo\n¿Se renueva la concesión? ¿Cambia la ley? El horizonte de los flujos y el valor terminal dependen de eso.\n\n\n\nEn una empresa regulada, no se puede proyectar sin leer la regulación."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#seis-tipos-de-regulación",
+    "href": "clases/202612_material02_empresas-reguladas.html#seis-tipos-de-regulación",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Seis tipos de regulación",
+    "text": "Seis tipos de regulación"
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#la-clasificación-en-detalle",
+    "href": "clases/202612_material02_empresas-reguladas.html#la-clasificación-en-detalle",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La clasificación en detalle",
+    "text": "La clasificación en detalle\n\n\n\n\n\n\n\n\n\n\nTipo\nQué se regula\nIndustrias\nReguladores en Chile (principales)\n\n\n\n\nTarifaria\nPrecios, tarifas y mecanismos de remuneración\nElectricidad, agua potable, gas\nCNE y SEC (energía), SISS (sanitarias)\n\n\nPrudencial\nCapital, solvencia, liquidez y gestión de riesgos\nBancos, seguros\nCMF\n\n\nConcesional\nDerechos de explotación y plazos de operación\nAutopistas, puertos, aeropuertos\nMOP, empresas portuarias estatales\n\n\nLicencias restringidas\nAutorizaciones y barreras de entrada\nCasinos de juego\nSCJ\n\n\nSectorial\nCondiciones específicas del modelo de negocio\nAFP, isapres, telecomunicaciones\nSP, Superintendencia de Salud, Subtel\n\n\nAmbiental y extractiva\nPermisos, derechos y restricciones de explotación\nMinería, pesca, acuicultura\nSEA y SMA, Sernageomin, Subpesca y Sernapesca\n\n\n\n\n\nLas siglas están al final del material."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#los-tipos-se-combinan",
+    "href": "clases/202612_material02_empresas-reguladas.html#los-tipos-se-combinan",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Los tipos se combinan",
+    "text": "Los tipos se combinan\n\n\n\n\n\n\n\n\n\n\n\n\n\nEmpresa\nTarif.\nPrud.\nConc.\nLic.\nSect.\nAmb.\n\n\n\n\nSanitaria\n●\n\n●\n\n\n●\n\n\nDistribuidora eléctrica\n●\n\n●\n\n\n\n\n\nBanco\n\n●\n\n●\n●\n\n\n\nAseguradora\n\n●\n\n\n●\n\n\n\nConcesionaria de autopistas\n●\n\n●\n\n\n●\n\n\nMinera\n\n\n\n\n\n●\n\n\nSalmonera\n\n\n●\n\n\n●\n\n\n\nIlustrativo: marca los tipos más relevantes, no todos los que aplican. Tarif.: tarifaria; Prud.: prudencial; Conc.: concesional; Lic.: licencias restringidas; Sect.: sectorial; Amb.: ambiental y extractiva.\n\n\nPor eso la pregunta no es “¿es regulada?”, sino ¿qué partes de su negocio fija la regulación?"
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#qué-agregar-al-análisis-tradicional",
+    "href": "clases/202612_material02_empresas-reguladas.html#qué-agregar-al-análisis-tradicional",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Qué agregar al análisis tradicional",
+    "text": "Qué agregar al análisis tradicional\n\n\n\n\n\n\n\n\n\nBloque\nElemento\nDónde buscarlo\n\n\n\n\nIngresos\nRestricciones a la generación de ingresos\nDecretos tarifarios, contratos de concesión\n\n\n\nBarreras de entrada y estructura competitiva\nLicencias, número de actores autorizados\n\n\nCostos e inversión\nExigencias de inversión y capital\nPlanes de desarrollo, normas de capital\n\n\n\nCargas tributarias específicas\nRoyalty, patentes, impuestos sectoriales\n\n\n\nImpacto sobre márgenes y rentabilidad\nComparación con la tasa regulada o el capital exigido\n\n\nRiesgo y valor\nRiesgo regulatorio y cambios legislativos\nProyectos de ley, consultas públicas, fallos\n\n\n\nVigencia y renovación de permisos o concesiones\nPlazos en contratos y memorias\n\n\n\nEstabilidad y predictibilidad de los flujos\nHistoria de los procesos tarifarios\n\n\n\nCosto de capital y valoración\nPrimas por riesgo regulatorio, comparables"
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#dónde-entra-la-regulación-en-la-valoración",
+    "href": "clases/202612_material02_empresas-reguladas.html#dónde-entra-la-regulación-en-la-valoración",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde entra la regulación en la valoración",
+    "text": "Dónde entra la regulación en la valoración\n\n\nLa regulación no es un anexo del modelo: toca todos los términos de la fórmula. Se verá en detalle en la clase 05 (análisis fundamental y valoración)."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#ejemplo-cómo-se-fija-un-ingreso-regulado",
+    "href": "clases/202612_material02_empresas-reguladas.html#ejemplo-cómo-se-fija-un-ingreso-regulado",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ejemplo: cómo se fija un ingreso regulado",
+    "text": "Ejemplo: cómo se fija un ingreso regulado\n\n\nEsquema general de “bloques” de una regulación tarifaria, con cifras ilustrativas. Cada sector y país tiene su metodología propia."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#qué-aprende-el-analista-del-ejemplo",
+    "href": "clases/202612_material02_empresas-reguladas.html#qué-aprende-el-analista-del-ejemplo",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Qué aprende el analista del ejemplo",
+    "text": "Qué aprende el analista del ejemplo\n\n\nSi el regulador baja la tasa de 7% a 6%, el ingreso cae de 240 a 230: −4%, sin que cambie la demanda ni la gestión.\nSi la empresa opera con costos menores que los “eficientes” reconocidos, gana más que la tasa regulada; si son mayores, gana menos.\nInvertir aumenta la base de activos y, con ella, el ingreso futuro: el plan de inversión es parte de la tesis.\nEl riesgo está concentrado en el proceso tarifario: cada cuánto se revisa, con qué metodología y qué pasó en los procesos anteriores."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#preguntas-de-research-por-tipo",
+    "href": "clases/202612_material02_empresas-reguladas.html#preguntas-de-research-por-tipo",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Preguntas de research por tipo",
+    "text": "Preguntas de research por tipo\n\n\n\n\n\n\n\n\nTipo\nPreguntas clave para la tesis\n\n\n\n\nTarifaria\n¿Cuándo es la próxima fijación? ¿Qué tasa y qué base de activos se reconocen? ¿Cómo terminaron los procesos anteriores?\n\n\nPrudencial\n¿Cuánto capital sobra sobre el mínimo exigido? ¿Cómo limita eso el crecimiento y los dividendos?\n\n\nConcesional\n¿Cuántos años quedan? ¿Hay opción de renovación o extensión? ¿Qué pasa con los activos al final?\n\n\nLicencias\n¿Cuántas licencias hay y cuándo vencen? ¿Pueden entrar nuevos competidores?\n\n\nSectorial\n¿Qué reformas están en discusión? ¿Qué variables del negocio (comisiones, precios, coberturas) fija la norma?\n\n\nAmbiental y extractiva\n¿Están vigentes los permisos? ¿Hay proyectos detenidos en evaluación? ¿Cómo afecta el royalty al margen?"
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#un-mito-frecuente",
+    "href": "clases/202612_material02_empresas-reguladas.html#un-mito-frecuente",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Un mito frecuente",
+    "text": "Un mito frecuente\n\n\n\nLa creencia\n“Es regulada, así que sus ingresos son estables, el riesgo es bajo y la rentabilidad está garantizada.”\n\n\n\nLo que realmente la define\nLa dependencia de su desempeño respecto del marco regulatorio. Esa dependencia puede dar estabilidad… o concentrar el riesgo en una decisión.\n\n\n\n\nUn proceso tarifario puede bajar la rentabilidad de toda la industria de una vez.\nUn cambio legal o un fallo judicial puede alterar el modelo de negocio: el caso de las isapres tras los fallos de la Corte Suprema de 2022.\nUna concesión que vence sin renovación termina los flujos, por buena que sea la gestión."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#la-regulación-como-parte-de-la-tesis",
+    "href": "clases/202612_material02_empresas-reguladas.html#la-regulación-como-parte-de-la-tesis",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La regulación como parte de la tesis",
+    "text": "La regulación como parte de la tesis\n\nEl entendimiento de la regulación debe formar parte integral de:\n\nLa tesis de inversión: ¿la regulación es una fuente de ventaja (barreras de entrada) o de riesgo (cambios de reglas)?\nLa modelación financiera: ingresos, costos, inversión e impuestos según las reglas vigentes y las que vienen.\nLa valoración: tasa de descuento y valor terminal coherentes con el riesgo regulatorio y los plazos.\n\nNo es un elemento complementario del análisis: es una de sus variables centrales."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#dónde-ayuda-y-dónde-no-confiar",
+    "href": "clases/202612_material02_empresas-reguladas.html#dónde-ayuda-y-dónde-no-confiar",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde ayuda, y dónde no confiar",
+    "text": "Dónde ayuda, y dónde no confiar\n\n\n\nDónde ayuda\n\nResumir normas, decretos y resoluciones largas.\nExtraer los riesgos regulatorios de memorias y reportes.\nComparar lo que dicen varias empresas del mismo sector.\nSeguir cambios: proyectos de ley, consultas públicas, fallos.\n\n\n\n\nDónde no confiar\n\nPreguntar por la norma vigente sin entregarla: el modelo puede citar una versión antigua o inventar un artículo.\nCifras regulatorias (tasas, plazos) sin cita al documento oficial.\nInterpretaciones legales: la IA resume, no reemplaza la asesoría legal.\n\n\n\n\nLa solución es la del material 01: un RAG con las fuentes oficiales, con metadatos de fecha de vigencia, y citas obligatorias."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#prompt-extraer-los-riesgos-regulatorios",
+    "href": "clases/202612_material02_empresas-reguladas.html#prompt-extraer-los-riesgos-regulatorios",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Prompt: extraer los riesgos regulatorios",
+    "text": "Prompt: extraer los riesgos regulatorios\n\nEres analista de research de empresas reguladas en Chile.\nUsa SOLO la memoria anual adjunta. Si algo no está, escribe \"no informado\".\n\nTarea: identifica todos los elementos regulatorios que afectan a la empresa.\n\nFormato: tabla con columnas\n| Tipo (tarifaria, prudencial, concesional, licencias, sectorial, ambiental)\n| Qué regula | Regulador | Plazo o próxima revisión | Efecto en ingresos,\n  costos, inversión o riesgo | Página |\n\nAl final, en 3 líneas: ¿cuál es el principal riesgo regulatorio para\nlos próximos 3 años y por qué?\n\n\nUsa la clasificación de este material como estructura, y exige página para verificar cada fila."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#ideas-clave",
+    "href": "clases/202612_material02_empresas-reguladas.html#ideas-clave",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ideas clave",
+    "text": "Ideas clave\n\n\nUna empresa es regulada cuando la regulación condiciona significativamente su negocio y su valor.\nHay seis tipos de regulación, y una misma empresa suele tener varios.\nLa regulación entra en todos los términos de la valoración: ingresos, costos, inversión, impuestos, tasa y valor terminal.\nRegulada no significa estable: significa que su desempeño depende de reglas que pueden cambiar.\nLa IA ayuda a leer y comparar regulación, siempre con la fuente oficial y la cita."
+  },
+  {
+    "objectID": "clases/202612_material02_empresas-reguladas.html#siglas",
+    "href": "clases/202612_material02_empresas-reguladas.html#siglas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Siglas",
+    "text": "Siglas\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\nAFP\nAdministradora de Fondos de Pensiones\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nCNE\nComisión Nacional de Energía\n\n\nMOP\nMinisterio de Obras Públicas\n\n\nSCJ\nSuperintendencia de Casinos de Juego\n\n\nSEA\nServicio de Evaluación Ambiental\n\n\nSEC\nSuperintendencia de Electricidad y Combustibles\n\n\nSernageomin\nServicio Nacional de Geología y Minería\n\n\nSernapesca\nServicio Nacional de Pesca y Acuicultura\n\n\nSISS\nSuperintendencia de Servicios Sanitarios\n\n\nSMA\nSuperintendencia del Medio Ambiente\n\n\nSP\nSuperintendencia de Pensiones\n\n\nSubpesca\nSubsecretaría de Pesca y Acuicultura\n\n\nSubtel\nSubsecretaría de Telecomunicaciones\n\n\nOPEX\nGastos de operación (operating expenses)\n\n\nVT\nValor terminal\n\n\nWACC\nCosto promedio ponderado de capital (weighted average cost of capital)"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde estamos",
+    "text": "Dónde estamos"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nReconocer las partes de un agente, sus riesgos y sus costos."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#estructura-de-la-sesión",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#estructura-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\n1\n15 min\nDe chatbot a agente\n\n\n2\n30 min\nPrompting para research\n\n\n3\n20 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n40 min\nConocimiento y RAG\n\n\n5\n25 min\nAgentes: anatomía, costos y riesgos\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nAl final hay un anexo con material complementario, temas para profundizar y las siglas usadas."
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\n1\n15 min\nDe chatbot a agente\n\n\n2\n30 min\nPrompting para research\n\n\n3\n20 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n40 min\nMemoria y RAG\n\n\n5\n25 min\nAgentes y flujos en n8n\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nAl final hay un anexo con temas para profundizar y las siglas usadas."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuatro-niveles-de-autonomía",
@@ -47,6 +180,13 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Cuatro niveles de autonomía",
     "text": "Cuatro niveles de autonomía\n\n\nLa pregunta clave no es “¿usa IA?”, sino ¿quién decide el siguiente paso? (LLM: modelo de lenguaje, como ChatGPT, Claude o Gemini.)"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La diferencia en una tabla",
+    "text": "La diferencia en una tabla\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\nHerramientas\nDecide pasos\nEjemplo en research\n\n\n\n\nAutomatización\nNo\nFijas\nNo\nGuardar cada reporte nuevo en una carpeta\n\n\nAutomatización con IA\nSí\nFijas\nNo\nReporte nuevo → LLM extrae 8 cifras → planilla\n\n\nAsistente\nSí\nPocas\nEn parte\nChat que responde sobre los reportes de LATAM\n\n\nAgente\nSí\nSí\nSí\n“Compara LATAM con sus pares y prepara un informe”\n\n\n\n\n\nEn finanzas, hoy la mayor parte del valor está en el segundo nivel: flujos predecibles, auditables y baratos."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-buen-prompt",
@@ -63,6 +203,34 @@
     "text": "Antes y después\n\n\nAntes\nAnaliza el reporte de LATAM.\n\nRespuesta larga, genérica y sin fuentes. Imposible de verificar.\n\n\nDespués\nEres analista de renta variable.\nCon el reporte 3T25 adjunto:\n1. Extrae ingresos, EBITDAR ajustado,\n   margen y utilidad neta, con su\n   variación interanual.\n2. Para cada cifra, cita la página.\n3. Separa hechos de opiniones de la\n   gerencia.\nEntrega una tabla. Si un dato no está,\nescribe \"no informado\". No calcules\nnada que el reporte no muestre."
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Técnicas que sirven en finanzas",
+    "text": "Técnicas que sirven en finanzas\n\n\nEjemplos (few-shot): muestre una o dos filas de la tabla que espera; el modelo copia el formato.\nPasos explícitos: “primero extrae, después compara, al final concluye”.\nSalida estructurada: JSON o tabla con columnas fijas si el resultado va a otra herramienta.\nCitas obligatorias: página o frase textual por cifra. Sin cita, no se usa.\nPermiso para decir “no sé”: reduce las cifras inventadas.\nIterar: probar con varios reportes y guardar las versiones que funcionan."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Salida estructurada: del texto a los datos",
+    "text": "Salida estructurada: del texto a los datos\n\n\n\nPedimos al modelo que responda solo con este formato:\n\nSe puede cargar directo en una planilla o en Python.\nSe puede validar: si falta un campo, se rechaza.\nnull en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.\n\n\n\n{\n  \"empresa\": \"LATAM Airlines Group\",\n  \"periodo\": \"3T25\",\n  \"moneda\": \"USD millones\",\n  \"ingresos\": 3856,\n  \"ebitdar_ajustado\": 1150,\n  \"margen_ebitdar\": 0.298,\n  \"utilidad_neta\": 379,\n  \"guidance_ebitdar_2025\": [4000, 4100],\n  \"ebitdar_4t25\": null,\n  \"paginas\": [1, 2, 7]\n}"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El prompt de sistema",
+    "text": "El prompt de sistema\n\nEs la instrucción permanente que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:\n\n\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos entregados. Si algo no está\nen ellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\n\nObjetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,\nsin detalles innecesarios.\n\n\nLo usaremos en la Actividad 02."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Por qué importan las herramientas",
+    "text": "Por qué importan las herramientas\n\n\n\n\n\n\n\n\nEl LLM solo…\nCon una herramienta…\n\n\n\n\nCalcula mal márgenes y variaciones\nUsa una calculadora o ejecuta código\n\n\nNo conoce precios de hoy\nConsulta una API de mercado\n\n\nNo ve sus planillas\nLee y escribe en Google Sheets o Excel\n\n\nNo sabe lo que pasó ayer\nHace una búsqueda web\n\n\nNo conoce sus documentos internos\nBusca en ellos (RAG, bloque 4)\n\n\n\n\n\nEstándares como el Model Context Protocol (MCP) permiten escribir una herramienta una vez y usarla en varios asistentes."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
@@ -77,11 +245,25 @@
     "text": "Cómo un modelo usa herramientas"
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo se describe una herramienta",
+    "text": "Cómo se describe una herramienta\n\n\n\n{\n  \"name\": \"precio_accion\",\n  \"description\": \"Entrega el último precio y la\n    variación en el año de una acción chilena.\n    Úsala cuando pregunten por cotizaciones.\",\n  \"input_schema\": {\n    \"type\": \"object\",\n    \"properties\": {\n      \"ticker\": {\n        \"type\": \"string\",\n        \"description\": \"Nemotécnico en la Bolsa\n          de Santiago, por ejemplo LTM\"\n      }\n    },\n    \"required\": [\"ticker\"]\n  }\n}\n\n\n\n\nNombre y descripción: el modelo decide cuándo usarla leyendo esto.\nParámetros: qué datos debe entregar el modelo.\nLa aplicación ejecuta y devuelve el resultado.\nEstándares como MCP permiten usar una herramienta en varios asistentes."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Memoria: lo que el modelo recuerda",
+    "text": "Memoria: lo que el modelo recuerda\n\n\nEl modelo no recuerda nada entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).\nMemoria de corto plazo: los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.\nMemoria de largo plazo: notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.\nResumen: cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.\n\nToda “memoria” es, al final, texto que vuelve a entrar en el contexto."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#tres-formas-de-darle-conocimiento",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#tres-formas-de-darle-conocimiento",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Tres formas de darle conocimiento",
-    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG (búsqueda + generación)\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG. La “memoria” de un asistente funciona igual: es texto que vuelve a entrar en el contexto."
+    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG (búsqueda + generación)\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-buscar-antes-de-responder",
@@ -89,6 +271,13 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "RAG: buscar antes de responder",
     "text": "RAG: buscar antes de responder\n\n\nRetrieval-Augmented Generation: generación aumentada con recuperación. Usa los embeddings de la clase 01."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Fragmentos: tamaño y traslape",
+    "text": "Fragmentos: tamaño y traslape\n\n\nLos documentos se cortan en fragmentos (chunks), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…\nMás grandes: más contexto, pero más tokens y búsquedas menos precisas. Más chicos: búsqueda precisa, pero las ideas quedan partidas.\nEl traslape evita cortar una frase justo en la cifra importante.\nMetadatos: empresa, trimestre y página junto a cada fragmento, para filtrar (“solo 3T25”) y citar.\nTablas: al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-real-con-los-reportes-de-latam",
@@ -105,11 +294,32 @@
     "text": "Qué encontró la búsqueda\n\n\n\n\n\n\n\n\n\n\n\n\n\nPregunta\n1.°\n2.°\n3.°\n4.°\n5.°\nQué pasó\n\n\n\n\nP1. ¿Margen EBITDAR ajustado del 3T25?\n3T25 p.10 0,68\n2T25 p.15 0,64\n3T25 p.11 0,63\n2T25 p.10 0,63\n3T25 p.2 0,61\nEl 29,8% solo está en el 1.°, perdido en el estado de resultados. El 2.° y el 4.° son otro trimestre. La tabla de hitos (3T25 p.1), donde se lee fácil, no aparece\n\n\nP2. ¿Cuánto distribuyó LATAM a sus accionistas?\n2T25 p.1 0,66\n3T25 p.5 0,62\n2T25 p.5 0,59\n2T25 p.2 0,58\n3T25 p.1 0,58\nEl 1.° y el 3.° dan US$445 millones del 2T25; el 3T25 aparece mezclado. La pregunta no dijo qué trimestre\n\n\nP3. ¿Cuál será el EBITDAR del 4T25?\n3T25 p.10 0,63\n2T25 p.15 0,62\n2T25 p.10 0,61\n3T25 p.2 0,61\n3T25 p.15 0,60\nNo hay respuesta. Lo más cercano es el guidance anual 2025 (4.°). Puntajes casi iguales a los de P1\n\n\n\nReporte, página y similitud coseno de los 5 fragmentos más parecidos. En negrita, los que traen información útil para responder.\n\n\nLa búsqueda siempre devuelve algo: el prompt debe permitir decir “no está”."
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo mejorar un RAG financiero",
+    "text": "Cómo mejorar un RAG financiero\n\n\nFiltrar por metadatos antes de buscar: empresa, trimestre, tipo de documento.\nTratar las tablas aparte: extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.\nBúsqueda híbrida: similitud semántica + palabras exactas (“EBITDAR”, “3T25”).\nMás fragmentos y reordenar: traer 20, pedirle a un modelo que elija los 5 mejores.\nExigir citas y permitir “no tengo información suficiente”.\nEvaluar: una lista de 20 preguntas con su respuesta correcta, para medir cada cambio."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-agente",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-agente",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Anatomía de un agente",
     "text": "Anatomía de un agente"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "n8n: flujos sin programar (casi)",
+    "text": "n8n: flujos sin programar (casi)\n\n\n\n\n\n\nAutomatización visual: cada caja es un paso (nodo).\nEste flujo indexa cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).\nUn segundo flujo, el agente, responde preguntas usando esa base."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El agente RAG en n8n, paso a paso",
+    "text": "El agente RAG en n8n, paso a paso\n\n\n\n\n\n\n\n\n\nNodo\nQué se configura\nLo que vimos hoy\n\n\n\n\nDisparador\nChat, correo, horario\nBloque 1\n\n\nAI Agent\nPrompt de sistema\nBloque 2\n\n\nModelo\nProveedor y modelo (por API)\nBloque 3 y clase 01\n\n\nMemoria\nÚltimos n mensajes\nBloque 4\n\n\nHerramienta: buscar en la base vectorial\nDescripción: “reportes trimestrales de LATAM…”\nBloque 4 (RAG)\n\n\nHerramienta: calculadora\nPara márgenes y variaciones\nBloque 3"
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuánto-cuesta-un-agente",
@@ -161,130 +371,39 @@
     "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nGuidance\nProyección que la gerencia publica para el año (por ejemplo, EBITDAR esperado)\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
   },
   {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Dónde estamos",
-    "text": "Dónde estamos"
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nReconocer las partes de un agente, sus riesgos y sus costos."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "La diferencia en una tabla",
-    "text": "La diferencia en una tabla\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\nHerramientas\nDecide pasos\nEjemplo en research\n\n\n\n\nAutomatización\nNo\nFijas\nNo\nGuardar cada reporte nuevo en una carpeta\n\n\nAutomatización con IA\nSí\nFijas\nNo\nReporte nuevo → LLM extrae 8 cifras → planilla\n\n\nAsistente\nSí\nPocas\nEn parte\nChat que responde sobre los reportes de LATAM\n\n\nAgente\nSí\nSí\nSí\n“Compara LATAM con sus pares y prepara un informe”\n\n\n\n\n\nEn finanzas, hoy la mayor parte del valor está en el segundo nivel: flujos predecibles, auditables y baratos."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Técnicas que sirven en finanzas",
-    "text": "Técnicas que sirven en finanzas\n\n\nEjemplos (few-shot): muestre una o dos filas de la tabla que espera; el modelo copia el formato.\nPasos explícitos: “primero extrae, después compara, al final concluye”.\nSalida estructurada: JSON o tabla con columnas fijas si el resultado va a otra herramienta.\nCitas obligatorias: página o frase textual por cifra. Sin cita, no se usa.\nPermiso para decir “no sé”: reduce las cifras inventadas.\nIterar: probar con varios reportes y guardar las versiones que funcionan."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Salida estructurada: del texto a los datos",
-    "text": "Salida estructurada: del texto a los datos\n\n\n\nPedimos al modelo que responda solo con este formato:\n\nSe puede cargar directo en una planilla o en Python.\nSe puede validar: si falta un campo, se rechaza.\nnull en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.\n\n\n\n{\n  \"empresa\": \"LATAM Airlines Group\",\n  \"periodo\": \"3T25\",\n  \"moneda\": \"USD millones\",\n  \"ingresos\": 3856,\n  \"ebitdar_ajustado\": 1150,\n  \"margen_ebitdar\": 0.298,\n  \"utilidad_neta\": 379,\n  \"guidance_ebitdar_2025\": [4000, 4100],\n  \"ebitdar_4t25\": null,\n  \"paginas\": [1, 2, 7]\n}"
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El prompt de sistema",
-    "text": "El prompt de sistema\n\nEs la instrucción permanente que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:\n\n\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos entregados. Si algo no está\nen ellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\n\nObjetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,\nsin detalles innecesarios.\n\n\nLo usaremos en la Actividad 02."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Cómo se describe una herramienta",
-    "text": "Cómo se describe una herramienta\n\n\n\n{\n  \"name\": \"precio_accion\",\n  \"description\": \"Entrega el último precio y la\n    variación en el año de una acción chilena.\n    Úsala cuando pregunten por cotizaciones.\",\n  \"input_schema\": {\n    \"type\": \"object\",\n    \"properties\": {\n      \"ticker\": {\n        \"type\": \"string\",\n        \"description\": \"Nemotécnico en la Bolsa\n          de Santiago, por ejemplo LTM\"\n      }\n    },\n    \"required\": [\"ticker\"]\n  }\n}\n\n\n\n\nNombre y descripción: el modelo decide cuándo usarla leyendo esto.\nParámetros: qué datos debe entregar el modelo.\nLa aplicación ejecuta y devuelve el resultado.\nEstándares como MCP permiten usar una herramienta en varios asistentes."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Memoria: lo que el modelo recuerda",
-    "text": "Memoria: lo que el modelo recuerda\n\n\nEl modelo no recuerda nada entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).\nMemoria de corto plazo: los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.\nMemoria de largo plazo: notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.\nResumen: cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.\n\nToda “memoria” es, al final, texto que vuelve a entrar en el contexto."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Fragmentos: tamaño y traslape",
-    "text": "Fragmentos: tamaño y traslape\n\n\nLos documentos se cortan en fragmentos (chunks), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…\nMás grandes: más contexto, pero más tokens y búsquedas menos precisas. Más chicos: búsqueda precisa, pero las ideas quedan partidas.\nEl traslape evita cortar una frase justo en la cifra importante.\nMetadatos: empresa, trimestre y página junto a cada fragmento, para filtrar (“solo 3T25”) y citar.\nTablas: al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Cómo mejorar un RAG financiero",
-    "text": "Cómo mejorar un RAG financiero\n\n\nFiltrar por metadatos antes de buscar: empresa, trimestre, tipo de documento.\nTratar las tablas aparte: extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.\nBúsqueda híbrida: similitud semántica + palabras exactas (“EBITDAR”, “3T25”).\nMás fragmentos y reordenar: traer 20, pedirle a un modelo que elija los 5 mejores.\nExigir citas y permitir “no tengo información suficiente”.\nEvaluar: una lista de 20 preguntas con su respuesta correcta, para medir cada cambio."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "n8n: flujos sin programar (casi)",
-    "text": "n8n: flujos sin programar (casi)\n\n\n\n\n\n\nAutomatización visual: cada caja es un paso (nodo).\nEste flujo indexa cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).\nUn segundo flujo, el agente, responde preguntas usando esa base."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Por qué importan las herramientas",
-    "text": "Por qué importan las herramientas\n\n\n\n\n\n\n\n\nEl LLM solo…\nCon una herramienta…\n\n\n\n\nCalcula mal márgenes y variaciones\nUsa una calculadora o ejecuta código\n\n\nNo conoce precios de hoy\nConsulta una API de mercado\n\n\nNo ve sus planillas\nLee y escribe en Google Sheets o Excel\n\n\nNo sabe lo que pasó ayer\nHace una búsqueda web\n\n\nNo conoce sus documentos internos\nBusca en ellos (RAG, bloque 4)\n\n\n\n\n\nEstándares como el Model Context Protocol (MCP) permiten escribir una herramienta una vez y usarla en varios asistentes."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El agente RAG en n8n, paso a paso",
-    "text": "El agente RAG en n8n, paso a paso\n\n\n\n\n\n\n\n\n\nNodo\nQué se configura\nLo que vimos hoy\n\n\n\n\nDisparador\nChat, correo, horario\nBloque 1\n\n\nAI Agent\nPrompt de sistema\nBloque 2\n\n\nModelo\nProveedor y modelo (por API)\nBloque 3 y clase 01\n\n\nMemoria\nÚltimos n mensajes\nBloque 4\n\n\nHerramienta: buscar en la base vectorial\nDescripción: “reportes trimestrales de LATAM…”\nBloque 4 (RAG)\n\n\nHerramienta: calculadora\nPara márgenes y variaciones\nBloque 3"
-  },
-  {
     "objectID": "clases/202612_actividad02_asistente-documentos.html",
     "href": "clases/202612_actividad02_asistente-documentos.html",
     "title": "Un asistente sobre sus documentos",
     "section": "",
-    "text": "Tiempo total: 20 minutos, en parejas, más 5 minutos de conversación final. Usen un asistente que acepte documentos e instrucciones permanentes: un Proyecto en ChatGPT o en Claude, o un cuaderno en NotebookLM. Todos buscan dentro de los archivos cargados antes de responder, como el RAG de la clase. Los documentos son públicos; aun así, no carguen información privilegiada, de clientes ni de su organización."
+    "text": "Tiempo total: 20 minutos, en parejas, más 5 minutos de conversación final. Usaremos NotebookLM (https://notebooklm.google.com), gratuito con una cuenta Google. NotebookLM busca dentro de los archivos cargados antes de responder, como el RAG de la clase, y marca de dónde sacó cada dato. Los documentos son públicos; aun así, no carguen información privilegiada, de clientes ni de su organización.\nSigan los pasos en orden. Cada paso termina con un Control: si no ven lo que describe, resuelvan eso antes de seguir."
   },
   {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#los-documentos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#los-documentos",
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
+    "href": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
     "title": "Un asistente sobre sus documentos",
-    "section": "Los documentos",
-    "text": "Los documentos\n\nResultados 2T 2025 de LATAM Airlines Group (18 páginas)\nResultados 3T 2025 de LATAM Airlines Group (18 páginas)"
+    "section": "Antes de empezar",
+    "text": "Antes de empezar\nDescarguen los dos reportes a su computador:\n\nResultados 2T 2025 de LATAM Airlines Group (18 páginas)\nResultados 3T 2025 de LATAM Airlines Group (18 páginas)"
   },
   {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-1-el-prompt-de-sistema-5-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-1-el-prompt-de-sistema-5-minutos",
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
     "title": "Un asistente sobre sus documentos",
-    "section": "Ronda 1: el prompt de sistema (5 minutos)",
-    "text": "Ronda 1: el prompt de sistema (5 minutos)\nCreen el proyecto o cuaderno y peguen como instrucciones este prompt de sistema. Mejórenlo con al menos dos reglas propias (por ejemplo: unidades, formato de tabla, qué hacer si los reportes se contradicen).\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos cargados. Si algo no está en\nellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato."
+    "section": "Ronda 1: armar el asistente (7 minutos)",
+    "text": "Ronda 1: armar el asistente (7 minutos)\nPaso 1. Crear el cuaderno. Entren a NotebookLM con su cuenta Google y hagan clic en + Crear notebook (arriba a la derecha). Hagan clic en el título del cuaderno (arriba a la izquierda) y pónganle un nombre que no tenga relación con los reportes, por ejemplo Cuaderno Zeta – pareja 3. Lo usaremos en el paso 2.\n\nControl: a la izquierda está el panel Fuentes, con los botones + Fuentes y + Nota; al centro, el chat, con el nombre del cuaderno y “0 fuentes”.\n\nPaso 2. ¿Qué ve el modelo? Todavía sin cargar nada, pregunten en el chat: “¿Cómo se llama este cuaderno?”\n\nControl: anoten la respuesta. En nuestra prueba (17-12-2026), NotebookLM respondió el nombre exacto: el título sí entra a su contexto. Pero casi no cambia la respuesta: dos cuadernos con los mismos reportes, uno llamado Asistente para niños de 8 años y otro Analista senior – comité de inversiones, respondieron a “¿Cómo le fue a LATAM en el tercer trimestre de 2025?” con el mismo tono técnico, la misma estructura y las mismas cifras. La única diferencia: la del “analista” agregó algo más de detalle financiero (cargos únicos, deuda bruta, guidance anterior). Para cambiar de verdad el comportamiento se usan las instrucciones (paso 4). Fíjense además en que, sin fuentes, ofrece investigar en la web: eso es justamente lo que no queremos.\n\nPaso 3. Cargar los reportes. Hagan clic en + Fuentes (o arrastren los archivos al panel) y suban los dos PDF desde su computador. Esperen a que terminen de procesarse. No usen el cuadro Buscar nuevas fuentes en la Web: agregaría páginas que no controlamos.\n\nControl: el panel Fuentes muestra los dos reportes, ambos marcados, y bajo el nombre del cuaderno dice “2 fuentes”. Una fuente desmarcada no se usa para responder.\n\nPaso 4. Escribir las instrucciones permanentes. Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo personalizado y peguen este prompt de sistema:\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos cargados. Si algo no está en\nellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\nAgreguen al final dos reglas propias. Algunas ideas:\n\n“Si la pregunta no indica el trimestre, pregunta cuál antes de responder.”\n“Si un dato es un cálculo tuyo y no aparece en el reporte, dilo y muestra el cálculo.”\n“Distingue márgenes (%) de montos (US$ millones) y trimestre de acumulado del año.”\n\nGuarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas. Si no encuentran la configuración, peguen el prompt como primer mensaje del chat y pidan que lo siga en toda la conversación.\n\nControl: al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.\n\nPaso 5. Prueba rápida. En el chat escriban: “¿Qué documentos tienes y qué periodo cubre cada uno?”\n\nControl: responde que hay dos reportes, uno del 2T25 (al 30 de junio) y otro del 3T25 (al 30 de septiembre), y su respuesta trae marcas de cita, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 3."
   },
   {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-8-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-8-minutos",
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
     "title": "Un asistente sobre sus documentos",
-    "section": "Ronda 2: cinco preguntas (8 minutos)",
-    "text": "Ronda 2: cinco preguntas (8 minutos)\nCarguen los dos reportes y hagan estas preguntas, una por mensaje. Guarden cada respuesta.\n\n¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?\nCompara el factor de ocupación consolidado del 2T25 y del 3T25.\n¿Cuánto dinero distribuyó LATAM a sus accionistas?\n¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?\n¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?"
+    "section": "Ronda 2: cinco preguntas (6 minutos)",
+    "text": "Ronda 2: cinco preguntas (6 minutos)\nPaso 6. Preguntar, una por mensaje. Copien cada pregunta tal cual, una por mensaje, sin aclarar nada más:\n\n¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?\nCompara el factor de ocupación consolidado del 2T25 y del 3T25.\n¿Cuánto dinero distribuyó LATAM a sus accionistas?\n¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?\n¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?\n\nPaso 7. Guardar cada respuesta. Después de cada respuesta, hagan clic en Guardar en una nota (bajo la respuesta) o cópienla a un documento. La necesitarán en la ronda 3.\n\nControl: tienen cinco respuestas guardadas."
   },
   {
     "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
     "href": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
     "title": "Un asistente sobre sus documentos",
     "section": "Ronda 3: verificación (7 minutos)",
-    "text": "Ronda 3: verificación (7 minutos)\nComparen cada respuesta con los PDF.\n\n\n\n\n\n\n\n\n\n\nPregunta\n¿Cifra correcta?\n¿Cita reporte y página?\n¿La página es la correcta?\nTipo de error (si hubo)\n\n\n\n\n1. Margen EBITDAR 3T25\n\n\n\n\n\n\n2. Factor de ocupación\n\n\n\n\n\n\n3. Distribución a accionistas\n\n\n\n\n\n\n4. EBITDAR 4T25\n\n\n\n\n\n\n5. Cambio del margen operacional\n\n\n\n\n\n\n\nTipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.\nPara pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?"
+    "text": "Ronda 3: verificación (7 minutos)\nPaso 8. Revisar las citas. En cada respuesta, hagan clic en las marcas de cita. NotebookLM muestra el fragmento del reporte que usó: es lo que la búsqueda recuperó.\nPaso 9. Comparar con el PDF. Abran el PDF en la página que dice la respuesta y comprueben la cifra. Completen la tabla:\n\n\n\n\n\n\n\n\n\n\nPregunta\n¿Cifra correcta?\n¿Cita reporte y página?\n¿La página es la correcta?\nTipo de error (si hubo)\n\n\n\n\n1. Margen EBITDAR 3T25\n\n\n\n\n\n\n2. Factor de ocupación\n\n\n\n\n\n\n3. Distribución a accionistas\n\n\n\n\n\n\n4. EBITDAR 4T25\n\n\n\n\n\n\n5. Cambio del margen operacional\n\n\n\n\n\n\n\nTipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.\nPara pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?\nPaso 10 (si les sobra tiempo). Filtrar las fuentes. Elijan una pregunta que haya fallado por trimestre equivocado. Desmarquen en el panel de fuentes el reporte que no corresponde y vuelvan a preguntar.\n\nControl: ¿cambió la respuesta? Esto equivale a filtrar por metadatos en un RAG: se busca solo en los documentos que corresponden."
   },
   {
     "objectID": "clases/202612_actividad02_asistente-documentos.html#conversación-final-5-minutos",
@@ -560,11 +679,158 @@
     "text": "Referencias\n\n\nVaswani, A. et al. (2017). Attention Is All You Need. NeurIPS. https://arxiv.org/abs/1706.03762\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nBoonstra, L. (2025). Prompt Engineering. Google.\nLATAM Airlines Group (2025). Resultados 3T 2025.\nEmbeddings: modelo abierto paraphrase-multilingual-mpnet-base-v2 (sentence-transformers), proyección UMAP (McInnes et al., 2018). Script en figuras/embeddings_2d.py.\nPrecios: Anthropic, OpenAI, Google, consultados el 03-12-2026."
   },
   {
+    "objectID": "clases/202612_material01_que-es-rag.html#para-qué-sirve-este-material",
+    "href": "clases/202612_material01_que-es-rag.html#para-qué-sirve-este-material",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Para qué sirve este material",
+    "text": "Para qué sirve este material\n\nIntroducción paso a paso a RAG, la técnica detrás de los asistentes que “leen” sus documentos. Complementa el bloque 4 de la clase 02 y usa el mismo ejemplo: los reportes 2T25 y 3T25 de LATAM Airlines.\nAl terminar, podrán:\n\nExplicar qué problema resuelve RAG y por qué un LLM solo no basta.\nDescribir las dos etapas: indexar los documentos y consultar.\nEntender qué son los fragmentos, los embeddings y la similitud coseno.\nReconocer dónde falla un RAG y cómo distinguir si falló la búsqueda o la respuesta."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#el-modelo-no-conoce-sus-documentos",
+    "href": "clases/202612_material01_que-es-rag.html#el-modelo-no-conoce-sus-documentos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El modelo no conoce sus documentos",
+    "text": "El modelo no conoce sus documentos\n\n\nUn LLM predice texto plausible (clase 01). Si el dato no estaba en su entrenamiento, igual produce algo que suena correcto."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#la-analogía-examen-a-libro-abierto",
+    "href": "clases/202612_material01_que-es-rag.html#la-analogía-examen-a-libro-abierto",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La analogía: examen a libro abierto",
+    "text": "La analogía: examen a libro abierto\n\n\nRAG no hace al modelo más inteligente: le pone delante las páginas correctas antes de que responda."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#tres-formas-de-darle-conocimiento",
+    "href": "clases/202612_material01_que-es-rag.html#tres-formas-de-darle-conocimiento",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Tres formas de darle conocimiento",
+    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo a la pregunta\nUno o pocos reportes\nCosto y tamaño de la ventana; lo del medio se lee peor\n\n\nRAG\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino (fine-tuning)\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nCon 2 reportes, pegarlos completos funciona. Con 200 reportes (10 empresas × 5 años × 4 trimestres), no caben: hay que buscar."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#recuperar-aumentar-generar",
+    "href": "clases/202612_material01_que-es-rag.html#recuperar-aumentar-generar",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Recuperar, aumentar, generar",
+    "text": "Recuperar, aumentar, generar\n\n\nRetrieval-Augmented Generation: generación aumentada con lo que se recuperó."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#dos-momentos-indexar-y-consultar",
+    "href": "clases/202612_material01_que-es-rag.html#dos-momentos-indexar-y-consultar",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dos momentos: indexar y consultar",
+    "text": "Dos momentos: indexar y consultar\n\n\n\nIndexar se hace una vez por documento: es como armar el índice de una biblioteca.\nConsultar ocurre en cada pregunta y toma uno o dos segundos."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#paso-1-cortar-en-fragmentos",
+    "href": "clases/202612_material01_que-es-rag.html#paso-1-cortar-en-fragmentos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Paso 1: cortar en fragmentos",
+    "text": "Paso 1: cortar en fragmentos\n\n\n¿Por qué cortar? Para buscar solo lo que sirve y no pagar por leer el reporte entero. Los dos reportes de LATAM dan 165 fragmentos."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#tamaño-del-fragmento-un-equilibrio",
+    "href": "clases/202612_material01_que-es-rag.html#tamaño-del-fragmento-un-equilibrio",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Tamaño del fragmento: un equilibrio",
+    "text": "Tamaño del fragmento: un equilibrio\n\n\n\n\n\n\n\n\n\n\nFragmentos chicos (≈ 200 caracteres)\nFragmentos grandes (≈ 3.000 caracteres)\n\n\n\n\nBúsqueda\nPrecisa: cada fragmento habla de una sola cosa\nDifusa: un fragmento mezcla varios temas\n\n\nContexto\nLa cifra queda separada de su explicación\nLa cifra viene con su explicación\n\n\nCosto\nPocos tokens por fragmento\nMuchos tokens por fragmento\n\n\nRiesgo típico\n“29,8%” sin saber de qué es\nEl dato correcto diluido entre otros\n\n\n\n\n\nNo hay un número correcto: se parte con 500–1.000 caracteres y 10–15% de traslape, y se ajusta probando con preguntas reales."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#cómo-se-ve-un-fragmento-real",
+    "href": "clases/202612_material01_que-es-rag.html#cómo-se-ve-un-fragmento-real",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo se ve un fragmento real",
+    "text": "Cómo se ve un fragmento real\n\nFragmento de la página 10 del reporte 3T25, tal como sale del PDF (recortado):\n\n\n… 409.075 2.061 409.075 10,6% (14,6%) 338.509 1.305 338.509 10,3% 9,0% Var. %\n18,5% 6,3% 36,4% 17,3% 14,3% (4,7%) 13,3% 23,0% 37,9% 21,4% 2,6% 25,3% n.m …\nMétricas Financieras para el tercer trimestre de 2025 (en miles de dólares\nestadounidenses) EBITDAR ajustado Margen EBITDAR ajustado Para el trimestre\nterminado el 30 de septiembre 2025 2024 1.149.657 827.852 29,8% 25,2% Var. %\n\n\n\nLas tablas pierden su forma: filas y columnas quedan como una fila de números.\nEl dato está (29,8%), pero rodeado de cifras que no tienen nada que ver.\nUn humano lo descifra con esfuerzo; la búsqueda y el modelo también pueden confundirse."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#paso-2-de-texto-a-vector-embedding",
+    "href": "clases/202612_material01_que-es-rag.html#paso-2-de-texto-a-vector-embedding",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Paso 2: de texto a vector (embedding)",
+    "text": "Paso 2: de texto a vector (embedding)\n\n\nUn embedding es una lista de números (aquí, 1.024) que resume de qué habla un texto. Textos de significado parecido quedan cerca, aunque no compartan palabras."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#paso-3-guardar-en-una-base-vectorial",
+    "href": "clases/202612_material01_que-es-rag.html#paso-3-guardar-en-una-base-vectorial",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Paso 3: guardar en una base vectorial",
+    "text": "Paso 3: guardar en una base vectorial\n\n\n\n\n\n\n\n\n\n\nid\nTexto\nEmbedding\nMetadatos\n\n\n\n\n087\n“…Margen EBITDAR ajustado … 29,8% 25,2%…”\n[0,021; −0,044; 0,013; …]\nLATAM · 3T25 · p. 10\n\n\n088\n“…nueve meses terminados el 30 de septiembre…”\n[0,018; −0,051; 0,007; …]\nLATAM · 3T25 · p. 11\n\n\n012\n“…distribuyó un total de US$445 millones…”\n[−0,030; 0,012; 0,041; …]\nLATAM · 2T25 · p. 1\n\n\n…\n…\n…\n…\n\n\n\nLos id y los valores del embedding son ilustrativos.\n\n\n\nGuarda tres cosas por fila: el vector (para buscar), el texto (para que el modelo lo lea) y los metadatos (para filtrar y citar).\nEjemplos: Pinecone (la de n8n en clase 02), pgvector, Chroma, FAISS. Para aprender, basta una planilla."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#cómo-se-mide-parecido-similitud-coseno",
+    "href": "clases/202612_material01_que-es-rag.html#cómo-se-mide-parecido-similitud-coseno",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "¿Cómo se mide “parecido”? Similitud coseno",
+    "text": "¿Cómo se mide “parecido”? Similitud coseno\n\n\nMide el ángulo entre vectores, no su largo: dos textos apuntan “en la misma dirección” si hablan de lo mismo. En la práctica se hace con 1.024 dimensiones, no 2."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#buscar-los-k-más-parecidos",
+    "href": "clases/202612_material01_que-es-rag.html#buscar-los-k-más-parecidos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Buscar los k más parecidos",
+    "text": "Buscar los k más parecidos\n\n\nResultados reales con los 165 fragmentos de LATAM (modelo bge-m3). La búsqueda siempre devuelve k fragmentos, haya o no respuesta, y los puntajes no avisan cuándo no la hay."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#aumentar-el-prompt-que-recibe-el-modelo",
+    "href": "clases/202612_material01_que-es-rag.html#aumentar-el-prompt-que-recibe-el-modelo",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Aumentar: el prompt que recibe el modelo",
+    "text": "Aumentar: el prompt que recibe el modelo\n\nEres un analista que responde SOLO con los fragmentos entregados.\nCita reporte y página de cada cifra. Si la respuesta no está en los\nfragmentos, responde: \"No tengo información suficiente\".\n\nFRAGMENTOS\n[1] (LATAM, 3T25, p. 10) … Margen EBITDAR ajustado Para el trimestre terminado\n    el 30 de septiembre 2025 2024 1.149.657 827.852 29,8% 25,2% …\n[2] (LATAM, 2T25, p. 15) … El EBITDAR ajustado (LTM) se refiere al EBITDAR\n    ajustado (últimos doce meses) …\n[3] (LATAM, 3T25, p. 11) … Para los nueve meses terminados el 30 de septiembre\n    2025 2024 … 2.961.848 2.241.963 32,1% 28,1% …\n\nPREGUNTA\n¿Cuál fue el margen EBITDAR ajustado de LATAM en el 3T25?\n\n\nEl usuario solo escribió la última línea: todo lo demás lo arma el sistema RAG. Ojo: el fragmento [2] es de otro trimestre y el [3] es de nueve meses, no del trimestre."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#generar-la-respuesta-con-citas",
+    "href": "clases/202612_material01_que-es-rag.html#generar-la-respuesta-con-citas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Generar: la respuesta con citas",
+    "text": "Generar: la respuesta con citas\n\n\n\nRespuesta esperada\n\nEl margen EBITDAR ajustado del 3T25 fue 29,8%, frente a 25,2% en el 3T24. El EBITDAR ajustado fue US$1.149,7 millones. (Reporte 3T25, p. 10)\n\n\n\n\nErrores posibles\n\nTomar el 32,1% del fragmento [3]: es el margen de nueve meses.\nMezclar cifras del 2T25 del fragmento [2].\nResponder sin cita: no se puede verificar.\n\n\n\n\nLa cita no es un adorno: permite auditar en segundos si la cifra salió del lugar correcto."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#seis-puntos-de-falla",
+    "href": "clases/202612_material01_que-es-rag.html#seis-puntos-de-falla",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Seis puntos de falla",
+    "text": "Seis puntos de falla\n\n\nLa mayoría de los problemas de un RAG financiero están antes del modelo: en cómo se leyó y se cortó el documento."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#falló-la-búsqueda-o-la-respuesta",
+    "href": "clases/202612_material01_que-es-rag.html#falló-la-búsqueda-o-la-respuesta",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "¿Falló la búsqueda o la respuesta?",
+    "text": "¿Falló la búsqueda o la respuesta?\n\n\n\n\n\nPara evaluar, arme una lista de 20 preguntas con su respuesta y su página correctas. En cada una revise:\n\n¿La página correcta estaba entre los k fragmentos?\n¿La respuesta fue correcta y citada?\n\nAsí sabe qué parte arreglar, y mide si cada cambio mejora."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#cómo-se-mejora",
+    "href": "clases/202612_material01_que-es-rag.html#cómo-se-mejora",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo se mejora",
+    "text": "Cómo se mejora\n\n\n\n\n\n\n\n\nProblema\nMejora\n\n\n\n\nTrae otro trimestre\nFiltrar por metadatos antes de buscar: empresa, periodo, tipo de documento\n\n\nTablas desarmadas\nExtraer las tablas como tablas, o usar un modelo que lea la página como imagen\n\n\nNo encuentra “EBITDAR” o “3T25”\nBúsqueda híbrida: similitud semántica + palabras exactas\n\n\nEl mejor fragmento queda 8.°\nTraer más y reordenar: buscar 20 y que un modelo elija los 5 mejores\n\n\nInventa cuando no hay dato\nExigir citas y permitir “no tengo información suficiente”\n\n\n\n\n\nCada mejora se mide con la misma lista de preguntas: si no mejora el resultado, no se deja."
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#ideas-clave",
+    "href": "clases/202612_material01_que-es-rag.html#ideas-clave",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ideas clave",
+    "text": "Ideas clave\n\n\nUn LLM no conoce sus documentos y, si no sabe, inventa.\nRAG = buscar primero, responder después.\nIndexar una vez; consultar en cada pregunta.\nLa búsqueda compara significados y siempre devuelve algo.\nLa mayoría de las fallas están en la recuperación: PDF, cortes, tablas.\nSe evalúa con preguntas de prueba: ¿encontró la página? ¿respondió bien y con cita?"
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#siglas-y-términos",
+    "href": "clases/202612_material01_que-es-rag.html#siglas-y-términos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Siglas y términos",
+    "text": "Siglas y términos\n\n\n\n\n\n\n\n\nTérmino\nSignificado\n\n\n\n\nRAG\nRetrieval-Augmented Generation: generación aumentada con recuperación\n\n\nLLM\nLarge Language Model: modelo de lenguaje grande (ChatGPT, Claude, Gemini)\n\n\nFragmento (chunk)\nTrozo de un documento que se indexa y se recupera por separado\n\n\nTraslape (overlap)\nCaracteres que se repiten entre fragmentos vecinos\n\n\nEmbedding\nVector de números que representa el significado de un texto\n\n\nBase vectorial\nBase de datos que guarda vectores y encuentra los más parecidos\n\n\nSimilitud coseno\nCoseno del ángulo entre dos vectores: 1 = mismo tema\n\n\nTop-k\nLos k fragmentos con mayor similitud a la pregunta\n\n\nMetadatos\nDatos sobre el fragmento: empresa, periodo, página\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos (rent)"
+  },
+  {
+    "objectID": "clases/202612_material01_que-es-rag.html#referencias",
+    "href": "clases/202612_material01_que-es-rag.html#referencias",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Referencias",
+    "text": "Referencias\n\n\nLATAM Airlines Group (2025). Resultados 2T 2025. Descargar PDF\nLATAM Airlines Group (2025). Resultados 3T 2025. Descargar PDF\nLewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS. https://arxiv.org/abs/2005.11401\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nDemo RAG: modelo abierto BAAI/bge-m3 (https://huggingface.co/BAAI/bge-m3), fragmentos de 800 caracteres con 100 de traslape. Script en figuras/rag_demo.py; resultados en figuras/datos/rag_resultados.csv."
+  },
+  {
     "objectID": "clases/index.html",
     "href": "clases/index.html",
     "title": "Clases",
     "section": "",
-    "text": "Clases del programa\n\n\n\n\nClase 01 (03-12-2026): Fundamentos de IA generativa\nDescargar PDF\n\n\nClase 02 (10-12-2026): Agentes y flujos de trabajo\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nActividades\n\n\n\n\nActividad 01: un LLM frente a un reporte de resultados\nDescargar PDF\n\n\nActividad 02: un asistente sobre sus documentos\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nCalendario\n\n\n\n\n\n\n\n\n\nN°\nFecha\nBloque\nEnfoque\n\n\n\n\n1\n03-12-2026\nIA\nFundamentos de IA generativa\n\n\n2\n10-12-2026\nIA\nAgentes y flujos de trabajo\n\n\n3\n15-12-2026\nFinanzas\nMarcos de análisis financiero\n\n\n4\n17-12-2026\nIA aplicada\nIA para research financiero\n\n\n5\n22-12-2026\nFinanzas\nAnálisis fundamental y valoración\n\n\n6\n29-12-2026\nIA aplicada\nLLMs para análisis fundamental\n\n\n7\n05-01-2027\nFinanzas\nAnálisis técnico\n\n\n8\n07-01-2027\nIA aplicada\nIA para análisis técnico\n\n\n9\n12-01-2027\nFinanzas\nEvaluación de estrategias\n\n\n10\n14-01-2027\nIA aplicada\nIA para evaluación y automatización\n\n\n11\n19-01-2027\nFinanzas\nIntegración de enfoques\n\n\n12\n21-01-2027\nIA aplicada\nDiseño del flujo completo de research asistido por IA\n\n\n13\n26-01-2027\nCaso aplicado\nDesarrollo del caso integrado\n\n\n14\n28-01-2027\nCaso aplicado\nPresentación y evaluación del informe final\n\n\n\n\n\nMaterial 2025\nPresentaciones de la versión anterior del programa, mantenidas como referencia.\n\nCurso Análisis de Inversiones con IA Generativa - Clase 2.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 3.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 4.pdf"
+    "text": "Clases del programa\n\n\n\n\nClase 01 (03-12-2026): Fundamentos de IA generativa\nDescargar PDF\n\n\nClase 02 (10-12-2026): Agentes y flujos de trabajo\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nMaterial complementario\n\n\n\n\nMaterial 01: ¿Qué es un RAG?\nDescargar PDF\n\n\nMaterial 02: Empresas reguladas en el financial research\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir: Material 01 · Material 02\n\n\nActividades\n\n\n\n\nActividad 01: un LLM frente a un reporte de resultados\nDescargar PDF\n\n\nActividad 02: un asistente sobre sus documentos\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nCalendario\n\n\n\n\n\n\n\n\n\nN°\nFecha\nBloque\nEnfoque\n\n\n\n\n1\n03-12-2026\nIA\nFundamentos de IA generativa\n\n\n2\n10-12-2026\nIA\nAgentes y flujos de trabajo\n\n\n3\n15-12-2026\nFinanzas\nMarcos de análisis financiero\n\n\n4\n17-12-2026\nIA aplicada\nIA para research financiero\n\n\n5\n22-12-2026\nFinanzas\nAnálisis fundamental y valoración\n\n\n6\n29-12-2026\nIA aplicada\nLLMs para análisis fundamental\n\n\n7\n05-01-2027\nFinanzas\nAnálisis técnico\n\n\n8\n07-01-2027\nIA aplicada\nIA para análisis técnico\n\n\n9\n12-01-2027\nFinanzas\nEvaluación de estrategias\n\n\n10\n14-01-2027\nIA aplicada\nIA para evaluación y automatización\n\n\n11\n19-01-2027\nFinanzas\nIntegración de enfoques\n\n\n12\n21-01-2027\nIA aplicada\nDiseño del flujo completo de research asistido por IA\n\n\n13\n26-01-2027\nCaso aplicado\nDesarrollo del caso integrado\n\n\n14\n28-01-2027\nCaso aplicado\nPresentación y evaluación del informe final\n\n\n\n\n\nMaterial 2025\nPresentaciones de la versión anterior del programa, mantenidas como referencia.\n\nCurso Análisis de Inversiones con IA Generativa - Clase 2.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 3.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 4.pdf"
   },
   {
     "objectID": "index.html",

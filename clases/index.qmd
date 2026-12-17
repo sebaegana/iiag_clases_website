@@ -8,6 +8,13 @@ listing:
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
+  - id: material
+    contents:
+      - "202612_material01_que-es-rag.qmd"
+      - "202612_material02_empresas-reguladas.qmd"
+    template: "_listado-clases.ejs.md"
+    sort: "listing_title"
+    fields: [listing_title, pdf]
   - id: actividades
     contents:
       - "202612_actividad01_llm-reporte-resultados.qmd"
@@ -23,6 +30,13 @@ listing:
 :::
 
 Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf) · [Clase 02](202612_diapo02_agentes-flujos-trabajo_laminas.pdf)
+
+# Material complementario
+
+::: {#material}
+:::
+
+Láminas para imprimir: [Material 01](202612_material01_que-es-rag_laminas.pdf) · [Material 02](202612_material02_empresas-reguladas_laminas.pdf)
 
 # Actividades
 

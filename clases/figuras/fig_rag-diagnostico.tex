@@ -1,0 +1,16 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{q/.style={minimum width=5.2cm, minimum height=2.4cm, text width=4.8cm, font=\small, align=center}}
+  \node[verde, q] at (0,0) {\textbf{Todo bien}\\encontró el fragmento\\y respondió bien};
+  \node[rojo, q] at (5.6,0) {\textbf{Falla la generación}\\tenía el dato y lo leyó mal:\\ajustar prompt o modelo};
+  \node[gris, q] at (0,-2.8) {\textbf{Suerte (peligro)}\\no encontró el fragmento,\\pero ``acertó'' de memoria};
+  \node[rojo, q] at (5.6,-2.8) {\textbf{Falla la recuperación}\\el dato nunca llegó:\\ajustar fragmentos y búsqueda};
+  \node[font=\bfseries\small] at (0,1.6) {Respuesta correcta};
+  \node[font=\bfseries\small] at (5.6,1.6) {Respuesta incorrecta};
+  \node[font=\bfseries\small, rotate=90] at (-3.1,0) {Recuperó bien};
+  \node[font=\bfseries\small, rotate=90] at (-3.1,-2.8) {Recuperó mal};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,438 @@
+---
+listing_title: "Material 01: ¿Qué es un RAG?"
+pdf: "202612_material01_que-es-rag.pdf"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "Material complementario – ¿Qué es un RAG?"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-17"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_fen.jpg"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Para qué sirve este material
+
+::: smaller
+Introducción paso a paso a **RAG**, la técnica detrás de los asistentes que "leen" sus documentos. Complementa el bloque 4 de la clase 02 y usa el mismo ejemplo: los reportes 2T25 y 3T25 de LATAM Airlines.
+
+Al terminar, podrán:
+
+1. Explicar **qué problema** resuelve RAG y por qué un LLM solo no basta.
+2. Describir las dos etapas: **indexar** los documentos y **consultar**.
+3. Entender qué son los **fragmentos**, los **embeddings** y la **similitud coseno**.
+4. Reconocer **dónde falla** un RAG y cómo distinguir si falló la búsqueda o la respuesta.
+:::
+
+# 1. El problema
+
+---
+
+## El modelo no conoce sus documentos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-problema.svg){.nostretch fig-alt="El LLM aprendió de internet público, libros y código hasta su fecha de corte. Nunca vio lo nuevo, como el reporte 3T25 publicado después, ni lo privado, como notas internas. Ante la pregunta por el margen EBITDAR del 3T25 responde igual, con seguridad, una cifra inventada" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-problema.pdf){fig-alt="El LLM aprendió de internet público, libros y código hasta su fecha de corte. Nunca vio lo nuevo, como el reporte 3T25 publicado después, ni lo privado, como notas internas. Ante la pregunta por el margen EBITDAR del 3T25 responde igual, con seguridad, una cifra inventada" width=100%}
+:::
+
+::: smaller
+Un LLM **predice texto plausible** (clase 01). Si el dato no estaba en su entrenamiento, igual produce algo que *suena* correcto.
+:::
+
+---
+
+## La analogía: examen a libro abierto
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-libro-abierto.svg){.nostretch fig-alt="Arriba, examen a libro cerrado: la pregunta llega al modelo, que responde de memoria y si no sabe improvisa. Abajo, examen a libro abierto: la pregunta va primero a una búsqueda en una biblioteca de reportes, actas y notas; el modelo lee esas páginas y responde citando la página" width="720px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-libro-abierto.pdf){fig-alt="Arriba, examen a libro cerrado: la pregunta llega al modelo, que responde de memoria y si no sabe improvisa. Abajo, examen a libro abierto: la pregunta va primero a una búsqueda en una biblioteca de reportes, actas y notas; el modelo lee esas páginas y responde citando la página" width=85%}
+:::
+
+::: smaller
+RAG no hace al modelo más inteligente: le **pone delante las páginas correctas** antes de que responda.
+:::
+
+---
+
+## Tres formas de darle conocimiento
+
+::: tiny
+| | Cómo funciona | Bueno para | Límite |
+|---|---|---|---|
+| **Pegar en el contexto** | Se adjunta el documento completo a la pregunta | Uno o pocos reportes | Costo y tamaño de la ventana; lo del medio se lee peor |
+| **RAG** | Se buscan solo los fragmentos relevantes y se adjuntan | Muchos documentos que cambian | Si la búsqueda falla, la respuesta falla |
+| **Ajuste fino** (*fine-tuning*) | Se reentrena el modelo con ejemplos | Estilo o formato muy específico | Caro, lento y no sirve para datos que cambian |
+
+: {tbl-colwidths="[20,30,22,28]"}
+:::
+
+::: smaller
+Con 2 reportes, pegarlos completos funciona. Con **200 reportes** (10 empresas × 5 años × 4 trimestres), no caben: hay que **buscar**.
+:::
+
+# 2. La idea: R + A + G
+
+---
+
+## Recuperar, aumentar, generar
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-idea.svg){.nostretch fig-alt="Tres pasos: R, recuperar, buscar los fragmentos más relevantes a partir de la pregunta; A, aumentar, pegarlos en el prompt junto a la pregunta; G, generar, el LLM responde usando ese texto y entrega una respuesta con citas. El modelo no cambia, cambia lo que lee" width="950px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-idea.pdf){fig-alt="Tres pasos: R, recuperar, buscar los fragmentos más relevantes a partir de la pregunta; A, aumentar, pegarlos en el prompt junto a la pregunta; G, generar, el LLM responde usando ese texto y entrega una respuesta con citas. El modelo no cambia, cambia lo que lee" width=95%}
+:::
+
+::: smaller
+*Retrieval-Augmented Generation*: generación **aumentada** con lo que se **recuperó**.
+:::
+
+---
+
+## Dos momentos: indexar y consultar
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag.svg){.nostretch fig-alt="Dos filas. Indexar: documentos, fragmentos de 800 caracteres, embeddings, base vectorial. Consultar: pregunta, embedding de la pregunta, buscar los k fragmentos más parecidos en la base vectorial, armar el prompt con pregunta y fragmentos, y el LLM responde citando reporte y página" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag.pdf){fig-alt="Dos filas. Indexar: documentos, fragmentos de 800 caracteres, embeddings, base vectorial. Consultar: pregunta, embedding de la pregunta, buscar los k fragmentos más parecidos en la base vectorial, armar el prompt con pregunta y fragmentos, y el LLM responde citando reporte y página" width=100%}
+:::
+
+::: smaller
+- **Indexar** se hace **una vez** por documento: es como armar el índice de una biblioteca.
+- **Consultar** ocurre en **cada pregunta** y toma uno o dos segundos.
+:::
+
+# 3. Indexar: preparar la biblioteca
+
+---
+
+## Paso 1: cortar en fragmentos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-fragmentos.svg){.nostretch fig-alt="El reporte 3T25 como una barra de texto continuo de 0 a 2.200 caracteres, cortado en tres fragmentos de 800 caracteres: 0 a 800, 700 a 1.500 y 1.400 a 2.200. Las zonas de traslape de 100 caracteres están marcadas: una frase cortada en un fragmento sigue entera en el otro. Cada fragmento se guarda con metadatos: empresa, periodo y página" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-fragmentos.pdf){fig-alt="El reporte 3T25 como una barra de texto continuo de 0 a 2.200 caracteres, cortado en tres fragmentos de 800 caracteres: 0 a 800, 700 a 1.500 y 1.400 a 2.200. Las zonas de traslape de 100 caracteres están marcadas: una frase cortada en un fragmento sigue entera en el otro. Cada fragmento se guarda con metadatos: empresa, periodo y página" width=100%}
+:::
+
+::: smaller
+¿Por qué cortar? Para buscar **solo lo que sirve** y no pagar por leer el reporte entero. Los dos reportes de LATAM dan **165 fragmentos**.
+:::
+
+---
+
+## Tamaño del fragmento: un equilibrio
+
+::: tiny
+| | Fragmentos chicos (≈ 200 caracteres) | Fragmentos grandes (≈ 3.000 caracteres) |
+|---|---|---|
+| **Búsqueda** | Precisa: cada fragmento habla de una sola cosa | Difusa: un fragmento mezcla varios temas |
+| **Contexto** | La cifra queda separada de su explicación | La cifra viene con su explicación |
+| **Costo** | Pocos tokens por fragmento | Muchos tokens por fragmento |
+| **Riesgo típico** | "29,8%" sin saber de qué es | El dato correcto diluido entre otros |
+
+: {tbl-colwidths="[18,41,41]"}
+:::
+
+::: smaller
+No hay un número correcto: se parte con **500–1.000 caracteres y 10–15% de traslape**, y se ajusta probando con preguntas reales.
+:::
+
+---
+
+## Cómo se ve un fragmento real
+
+::: smaller
+Fragmento de la página 10 del reporte 3T25, tal como sale del PDF (recortado):
+:::
+
+::: smaller
+```text
+… 409.075 2.061 409.075 10,6% (14,6%) 338.509 1.305 338.509 10,3% 9,0% Var. %
+18,5% 6,3% 36,4% 17,3% 14,3% (4,7%) 13,3% 23,0% 37,9% 21,4% 2,6% 25,3% n.m …
+Métricas Financieras para el tercer trimestre de 2025 (en miles de dólares
+estadounidenses) EBITDAR ajustado Margen EBITDAR ajustado Para el trimestre
+terminado el 30 de septiembre 2025 2024 1.149.657 827.852 29,8% 25,2% Var. %
+```
+:::
+
+::: smaller
+- Las **tablas pierden su forma**: filas y columnas quedan como una fila de números.
+- El dato está (**29,8%**), pero rodeado de cifras que no tienen nada que ver.
+- Un humano lo descifra con esfuerzo; la búsqueda y el modelo también **pueden confundirse**.
+:::
+
+---
+
+## Paso 2: de texto a vector (embedding)
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-vectores.svg){.nostretch fig-alt="Espacio de significado ilustrativo. Las frases sobre rentabilidad, como margen EBITDAR de 29,8 por ciento, utilidad neta y crecimiento del EBITDAR, quedan juntas arriba a la izquierda. Las de deuda y liquidez quedan arriba a la derecha y las de operación abajo. La pregunta sobre qué tan rentable fue LATAM en el 3T25 cae en el grupo de rentabilidad" width="660px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-vectores.pdf){fig-alt="Espacio de significado ilustrativo. Las frases sobre rentabilidad, como margen EBITDAR de 29,8 por ciento, utilidad neta y crecimiento del EBITDAR, quedan juntas arriba a la izquierda. Las de deuda y liquidez quedan arriba a la derecha y las de operación abajo. La pregunta sobre qué tan rentable fue LATAM en el 3T25 cae en el grupo de rentabilidad" width=80%}
+:::
+
+::: smaller
+Un **embedding** es una lista de números (aquí, 1.024) que resume **de qué habla** un texto. Textos de significado parecido quedan **cerca**, aunque no compartan palabras.
+:::
+
+---
+
+## Paso 3: guardar en una base vectorial
+
+::: tiny
+| id | Texto | Embedding | Metadatos |
+|---|---|---|---|
+| 087 | "…Margen EBITDAR ajustado … 29,8% 25,2%…" | [0,021; −0,044; 0,013; …] | LATAM · 3T25 · p. 10 |
+| 088 | "…nueve meses terminados el 30 de septiembre…" | [0,018; −0,051; 0,007; …] | LATAM · 3T25 · p. 11 |
+| 012 | "…distribuyó un total de US\$445 millones…" | [−0,030; 0,012; 0,041; …] | LATAM · 2T25 · p. 1 |
+| … | … | … | … |
+
+: {tbl-colwidths="[8,44,26,22]"}
+
+Los id y los valores del embedding son ilustrativos.
+:::
+
+::: smaller
+- Guarda **tres cosas** por fila: el vector (para buscar), el texto (para que el modelo lo lea) y los metadatos (para filtrar y citar).
+- Ejemplos: Pinecone (la de n8n en clase 02), pgvector, Chroma, FAISS. Para aprender, basta una planilla.
+:::
+
+# 4. Consultar: buscar y responder
+
+---
+
+## ¿Cómo se mide "parecido"? Similitud coseno
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-coseno.svg){.nostretch fig-alt="Tres vectores en dos dimensiones: la pregunta q en 0,8 y 0,6; el fragmento a, margen EBITDAR, en 0,9 y 0,4, a 13 grados de la pregunta; y el fragmento b, premio Skytrax, en 0,2 y 0,95, a 41 grados. La fórmula del coseno, producto punto dividido por el producto de las normas, da 0,97 para a y 0,75 para b" width="900px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-coseno.pdf){fig-alt="Tres vectores en dos dimensiones: la pregunta q en 0,8 y 0,6; el fragmento a, margen EBITDAR, en 0,9 y 0,4, a 13 grados de la pregunta; y el fragmento b, premio Skytrax, en 0,2 y 0,95, a 41 grados. La fórmula del coseno, producto punto dividido por el producto de las normas, da 0,97 para a y 0,75 para b" width=90%}
+:::
+
+::: smaller
+Mide el **ángulo** entre vectores, no su largo: dos textos apuntan "en la misma dirección" si hablan de lo mismo. En la práctica se hace con 1.024 dimensiones, no 2.
+:::
+
+---
+
+## Buscar los *k* más parecidos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-topk.svg){.nostretch fig-alt="Barras de similitud coseno de los cinco fragmentos más parecidos para dos preguntas reales. P1, margen EBITDAR ajustado del 3T25, que sí está en los reportes: 0,675, 0,639, 0,633, 0,625 y 0,613. P3, EBITDAR del 4T25, que no está: 0,634, 0,623, 0,606, 0,605 y 0,597. Los puntajes son muy parecidos" width="850px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-topk.pdf){fig-alt="Barras de similitud coseno de los cinco fragmentos más parecidos para dos preguntas reales. P1, margen EBITDAR ajustado del 3T25, que sí está en los reportes: 0,675, 0,639, 0,633, 0,625 y 0,613. P3, EBITDAR del 4T25, que no está: 0,634, 0,623, 0,606, 0,605 y 0,597. Los puntajes son muy parecidos" width=85%}
+:::
+
+::: smaller
+Resultados reales con los 165 fragmentos de LATAM (modelo bge-m3). La búsqueda **siempre devuelve *k* fragmentos**, haya o no respuesta, y los puntajes **no avisan** cuándo no la hay.
+:::
+
+---
+
+## Aumentar: el prompt que recibe el modelo
+
+::: tiny
+```text
+Eres un analista que responde SOLO con los fragmentos entregados.
+Cita reporte y página de cada cifra. Si la respuesta no está en los
+fragmentos, responde: "No tengo información suficiente".
+
+FRAGMENTOS
+[1] (LATAM, 3T25, p. 10) … Margen EBITDAR ajustado Para el trimestre terminado
+    el 30 de septiembre 2025 2024 1.149.657 827.852 29,8% 25,2% …
+[2] (LATAM, 2T25, p. 15) … El EBITDAR ajustado (LTM) se refiere al EBITDAR
+    ajustado (últimos doce meses) …
+[3] (LATAM, 3T25, p. 11) … Para los nueve meses terminados el 30 de septiembre
+    2025 2024 … 2.961.848 2.241.963 32,1% 28,1% …
+
+PREGUNTA
+¿Cuál fue el margen EBITDAR ajustado de LATAM en el 3T25?
+```
+:::
+
+::: smaller
+El usuario solo escribió la última línea: **todo lo demás lo arma el sistema RAG**. Ojo: el fragmento [2] es de **otro trimestre** y el [3] es de **nueve meses**, no del trimestre.
+:::
+
+---
+
+## Generar: la respuesta con citas
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**Respuesta esperada**
+
+> El margen EBITDAR ajustado del 3T25 fue **29,8%**, frente a 25,2% en el 3T24. El EBITDAR ajustado fue US\$1.149,7 millones. *(Reporte 3T25, p. 10)*
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Errores posibles**
+
+- Tomar el **32,1%** del fragmento [3]: es el margen de nueve meses.
+- Mezclar cifras del **2T25** del fragmento [2].
+- Responder **sin cita**: no se puede verificar.
+:::
+:::
+:::
+
+::: smaller
+La cita no es un adorno: permite **auditar** en segundos si la cifra salió del lugar correcto.
+:::
+
+# 5. Dónde falla y cómo se evalúa
+
+---
+
+## Seis puntos de falla
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-fallas.svg){.nostretch fig-alt="La cadena documentos, fragmentos, embeddings, búsqueda top-k, prompt y LLM, con una falla posible bajo cada paso: PDF mal leído, corte en mal lugar, embedding que capta el tema pero no la cifra ni el trimestre, búsqueda que trae otro trimestre, prompt sin permiso para decir que no está, y LLM que mezcla fragmentos o completa con memoria. Las cuatro primeras son fallas de recuperación y las dos últimas de generación" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-fallas.pdf){fig-alt="La cadena documentos, fragmentos, embeddings, búsqueda top-k, prompt y LLM, con una falla posible bajo cada paso: PDF mal leído, corte en mal lugar, embedding que capta el tema pero no la cifra ni el trimestre, búsqueda que trae otro trimestre, prompt sin permiso para decir que no está, y LLM que mezcla fragmentos o completa con memoria. Las cuatro primeras son fallas de recuperación y las dos últimas de generación" width=100%}
+:::
+
+::: smaller
+La mayoría de los problemas de un RAG financiero están **antes** del modelo: en cómo se leyó y se cortó el documento.
+:::
+
+---
+
+## ¿Falló la búsqueda o la respuesta?
+
+::: columns
+::: {.column width="55%"}
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_rag-diagnostico.svg){fig-alt="Matriz de dos por dos. Recuperó bien y respuesta correcta: todo bien. Recuperó bien y respuesta incorrecta: falla la generación, ajustar prompt o modelo. Recuperó mal y respuesta correcta: suerte, peligro, acertó de memoria. Recuperó mal y respuesta incorrecta: falla la recuperación, ajustar fragmentos y búsqueda"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_rag-diagnostico.pdf){fig-alt="Matriz de dos por dos. Recuperó bien y respuesta correcta: todo bien. Recuperó bien y respuesta incorrecta: falla la generación, ajustar prompt o modelo. Recuperó mal y respuesta correcta: suerte, peligro, acertó de memoria. Recuperó mal y respuesta incorrecta: falla la recuperación, ajustar fragmentos y búsqueda" width=90%}
+:::
+:::
+
+::: {.column width="45%"}
+::: tiny
+Para evaluar, arme una lista de **20 preguntas** con su respuesta y su página correctas. En cada una revise:
+
+1. ¿La página correcta estaba entre los *k* fragmentos?
+2. ¿La respuesta fue correcta y citada?
+
+Así sabe **qué parte** arreglar, y mide si cada cambio mejora.
+:::
+:::
+:::
+
+---
+
+## Cómo se mejora
+
+::: tiny
+| Problema | Mejora |
+|---|---|
+| Trae otro trimestre | **Filtrar por metadatos** antes de buscar: empresa, periodo, tipo de documento |
+| Tablas desarmadas | **Extraer las tablas como tablas**, o usar un modelo que lea la página como imagen |
+| No encuentra "EBITDAR" o "3T25" | **Búsqueda híbrida**: similitud semántica + palabras exactas |
+| El mejor fragmento queda 8.° | **Traer más y reordenar**: buscar 20 y que un modelo elija los 5 mejores |
+| Inventa cuando no hay dato | **Exigir citas** y permitir "no tengo información suficiente" |
+
+: {tbl-colwidths="[30,70]"}
+:::
+
+::: smaller
+Cada mejora se mide con la misma lista de preguntas: si no mejora el resultado, no se deja.
+:::
+
+# Cierre
+
+---
+
+## Ideas clave
+
+::: smaller
+1. Un LLM **no conoce sus documentos** y, si no sabe, inventa.
+2. RAG = **buscar primero, responder después**.
+3. **Indexar** una vez; **consultar** en cada pregunta.
+4. La búsqueda compara **significados** y **siempre devuelve algo**.
+5. La mayoría de las fallas están en la **recuperación**: PDF, cortes, tablas.
+6. Se evalúa con **preguntas de prueba**: ¿encontró la página? ¿respondió bien y con cita?
+:::
+
+---
+
+## Siglas y términos
+
+::: micro
+| Término | Significado |
+|---|---|
+| **RAG** | *Retrieval-Augmented Generation*: generación aumentada con recuperación |
+| **LLM** | *Large Language Model*: modelo de lenguaje grande (ChatGPT, Claude, Gemini) |
+| **Fragmento** (*chunk*) | Trozo de un documento que se indexa y se recupera por separado |
+| **Traslape** (*overlap*) | Caracteres que se repiten entre fragmentos vecinos |
+| **Embedding** | Vector de números que representa el significado de un texto |
+| **Base vectorial** | Base de datos que guarda vectores y encuentra los más parecidos |
+| **Similitud coseno** | Coseno del ángulo entre dos vectores: 1 = mismo tema |
+| **Top-*k*** | Los *k* fragmentos con mayor similitud a la pregunta |
+| **Metadatos** | Datos sobre el fragmento: empresa, periodo, página |
+| **2T25, 3T25, 4T25** | Segundo, tercer y cuarto trimestre de 2025 |
+| **EBITDAR** | Resultado antes de intereses, impuestos, depreciación, amortización y arriendos (*rent*) |
+
+: {tbl-colwidths="[24,76]"}
+:::
+
+---
+
+## Referencias
+
+::: tiny
+- LATAM Airlines Group (2025). *Resultados 2T 2025*. [Descargar PDF](materials/Results_-_SPA_2Q2025.pdf)
+- LATAM Airlines Group (2025). *Resultados 3T 2025*. [Descargar PDF](materials/Earning-Release-Q325-SPA.pdf)
+- Lewis, P. et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. NeurIPS. <https://arxiv.org/abs/2005.11401>
+- Liu, N. F. et al. (2023). *Lost in the Middle: How Language Models Use Long Contexts*. <https://arxiv.org/abs/2307.03172>
+- Demo RAG: modelo abierto BAAI/bge-m3 (<https://huggingface.co/BAAI/bge-m3>), fragmentos de 800 caracteres con 100 de traslape. Script en `figuras/rag_demo.py`; resultados en `figuras/datos/rag_resultados.csv`.
+:::

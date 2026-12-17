@@ -1,0 +1,26 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=3.0cm, minimum height=1.35cm, font=\small}}
+  % Libro cerrado
+  \node[font=\bfseries, color=rojo] at (2.9,1.5) {Examen a libro cerrado: LLM solo};
+  \node[gris, p] (q1) at (0,0) {Pregunta};
+  \node[fuerte, p] (m1) at (3.6,0) {Responde\\de memoria};
+  \node[rojo, p] (r1) at (7.2,0) {Si no lo sabe,\\\textbf{improvisa}};
+  \draw[flecha] (q1) -- (m1);
+  \draw[flecha] (m1) -- (r1);
+  % Libro abierto
+  \node[font=\bfseries, color=verde] at (5.0,-1.9) {Examen a libro abierto: RAG};
+  \node[gris, p] (q2) at (0,-3.4) {Pregunta};
+  \node[caja, p, fill=azul!22] (b2) at (3.6,-3.4) {\textbf{Busca} las páginas\\que sirven};
+  \node[fuerte, p] (m2) at (7.2,-3.4) {\textbf{Lee} y responde\\con esas páginas};
+  \node[verde, p] (r2) at (10.8,-3.4) {Responde\\\textbf{y cita la página}};
+  \node[gris, p, text width=3.0cm] (lib) at (3.6,-5.6) {Biblioteca:\\reportes, actas,\\notas del equipo};
+  \draw[flecha] (q2) -- (b2);
+  \draw[flecha] (b2) -- (m2);
+  \draw[flecha] (m2) -- (r2);
+  \draw[flecha, dashed] (lib) -- (b2);
+\end{tikzpicture}
+\end{document}
