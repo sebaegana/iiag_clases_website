@@ -166,9 +166,9 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="materials/Earning-Release-Q325-SPA.pdf">Resultados 3T 2025 de LATAM Airlines Group</a> (18 páginas)</li>
 </ul>
 </section>
-<section id="ronda-1-armar-el-asistente-6-minutos" class="level2">
-<h2 class="anchored" data-anchor-id="ronda-1-armar-el-asistente-6-minutos">Ronda 1: armar el asistente (6 minutos)</h2>
-<p><strong>Paso 1. Crear el cuaderno.</strong> Entren a NotebookLM con su cuenta Google y creen un cuaderno nuevo. Pónganle un nombre, por ejemplo <em>LATAM 2025 – pareja 3</em>.</p>
+<section id="ronda-1-armar-el-asistente-7-minutos" class="level2">
+<h2 class="anchored" data-anchor-id="ronda-1-armar-el-asistente-7-minutos">Ronda 1: armar el asistente (7 minutos)</h2>
+<p><strong>Paso 1. Crear el cuaderno.</strong> Entren a NotebookLM con su cuenta Google y creen un cuaderno nuevo. Pónganle un nombre que <strong>no tenga relación con los reportes</strong>, por ejemplo <em>Cuaderno Zeta – pareja 3</em>. Lo usaremos en el paso 3.</p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> ven un cuaderno vacío, con un panel de <strong>fuentes</strong> y un panel de <strong>chat</strong>.</p>
 </blockquote>
@@ -176,7 +176,11 @@ ul.task-list li input[type="checkbox"] {
 <blockquote class="blockquote">
 <p><strong>Control:</strong> el panel de fuentes muestra los dos reportes, <strong>ambos marcados</strong>. Una fuente desmarcada no se usa para responder.</p>
 </blockquote>
-<p><strong>Paso 3. Escribir las instrucciones permanentes.</strong> Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo <strong>personalizado</strong> y peguen este prompt de sistema:</p>
+<p><strong>Paso 3. ¿Qué ve el modelo?</strong> Antes de darle instrucciones, pregunten en el chat: <em>“¿Cómo se llama este cuaderno?”</em></p>
+<blockquote class="blockquote">
+<p><strong>Control:</strong> anoten la respuesta. Si dice el nombre exacto que pusieron, el título <strong>entra</strong> a su contexto. Si dice que no sabe, o inventa un nombre a partir de los reportes (por ejemplo, “Resultados de LATAM 2025”), el título <strong>no entra</strong>: el modelo solo sabe lo que está en su contexto, que son las fuentes marcadas, las instrucciones y la conversación. Por eso las reglas van en las instrucciones del paso 4, no en el nombre del cuaderno.</p>
+</blockquote>
+<p><strong>Paso 4. Escribir las instrucciones permanentes.</strong> Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo <strong>personalizado</strong> y peguen este prompt de sistema:</p>
 <pre class="text"><code>Eres un asistente especializado en los reportes trimestrales de LATAM Airlines.
 Responde solo con información de los documentos cargados. Si algo no está en
 ellos, o no es claro, dilo explícitamente: "no tengo información suficiente".
@@ -195,14 +199,14 @@ Formato de respuesta:
 <blockquote class="blockquote">
 <p><strong>Control:</strong> al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.</p>
 </blockquote>
-<p><strong>Paso 4. Prueba rápida.</strong> En el chat escriban: <em>“¿Qué documentos tienes y qué periodo cubre cada uno?”</em></p>
+<p><strong>Paso 5. Prueba rápida.</strong> En el chat escriban: <em>“¿Qué documentos tienes y qué periodo cubre cada uno?”</em></p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> responde que hay <strong>dos</strong> reportes, uno del <strong>2T25</strong> (al 30 de junio) y otro del <strong>3T25</strong> (al 30 de septiembre), y su respuesta trae <strong>marcas de cita</strong>, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 2.</p>
 </blockquote>
 </section>
-<section id="ronda-2-cinco-preguntas-7-minutos" class="level2">
-<h2 class="anchored" data-anchor-id="ronda-2-cinco-preguntas-7-minutos">Ronda 2: cinco preguntas (7 minutos)</h2>
-<p><strong>Paso 5. Preguntar, una por mensaje.</strong> Copien cada pregunta tal cual, <strong>una por mensaje</strong>, sin aclarar nada más:</p>
+<section id="ronda-2-cinco-preguntas-6-minutos" class="level2">
+<h2 class="anchored" data-anchor-id="ronda-2-cinco-preguntas-6-minutos">Ronda 2: cinco preguntas (6 minutos)</h2>
+<p><strong>Paso 6. Preguntar, una por mensaje.</strong> Copien cada pregunta tal cual, <strong>una por mensaje</strong>, sin aclarar nada más:</p>
 <ol type="1">
 <li>¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?</li>
 <li>Compara el factor de ocupación consolidado del 2T25 y del 3T25.</li>
@@ -210,15 +214,15 @@ Formato de respuesta:
 <li>¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?</li>
 <li>¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?</li>
 </ol>
-<p><strong>Paso 6. Guardar cada respuesta.</strong> Después de cada respuesta, guárdenla como <strong>nota</strong> del cuaderno (o cópienla a un documento). La necesitarán en la ronda 3.</p>
+<p><strong>Paso 7. Guardar cada respuesta.</strong> Después de cada respuesta, guárdenla como <strong>nota</strong> del cuaderno (o cópienla a un documento). La necesitarán en la ronda 3.</p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> tienen cinco respuestas guardadas.</p>
 </blockquote>
 </section>
 <section id="ronda-3-verificación-7-minutos" class="level2">
 <h2 class="anchored" data-anchor-id="ronda-3-verificación-7-minutos">Ronda 3: verificación (7 minutos)</h2>
-<p><strong>Paso 7. Revisar las citas.</strong> En cada respuesta, hagan clic en las marcas de cita. NotebookLM muestra el <strong>fragmento</strong> del reporte que usó: es lo que la búsqueda recuperó.</p>
-<p><strong>Paso 8. Comparar con el PDF.</strong> Abran el PDF en la página que dice la respuesta y comprueben la cifra. Completen la tabla:</p>
+<p><strong>Paso 8. Revisar las citas.</strong> En cada respuesta, hagan clic en las marcas de cita. NotebookLM muestra el <strong>fragmento</strong> del reporte que usó: es lo que la búsqueda recuperó.</p>
+<p><strong>Paso 9. Comparar con el PDF.</strong> Abran el PDF en la página que dice la respuesta y comprueben la cifra. Completen la tabla:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 30%">
@@ -276,7 +280,7 @@ Formato de respuesta:
 </table>
 <p>Tipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.</p>
 <p>Para pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?</p>
-<p><strong>Paso 9 (si les sobra tiempo). Filtrar las fuentes.</strong> Elijan una pregunta que haya fallado por <strong>trimestre equivocado</strong>. Desmarquen en el panel de fuentes el reporte que no corresponde y vuelvan a preguntar.</p>
+<p><strong>Paso 10 (si les sobra tiempo). Filtrar las fuentes.</strong> Elijan una pregunta que haya fallado por <strong>trimestre equivocado</strong>. Desmarquen en el panel de fuentes el reporte que no corresponde y vuelvan a preguntar.</p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> ¿cambió la respuesta? Esto equivale a <strong>filtrar por metadatos</strong> en un RAG: se busca solo en los documentos que corresponden.</p>
 </blockquote>
