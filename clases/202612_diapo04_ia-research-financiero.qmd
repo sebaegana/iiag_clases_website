@@ -38,11 +38,11 @@ library(fontawesome)
 ## Dónde estamos
 
 ::: {.content-visible when-format="revealjs"}
-![](figuras/fig_programa-c04.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color por ser de Felipe Torres" width="1000px"}
+![](figuras/fig_programa-c04.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color" width="1000px"}
 :::
 
 ::: {.content-visible when-format="pdf"}
-![](figuras/fig_programa-c04.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color por ser de Felipe Torres" width=100%}
+![](figuras/fig_programa-c04.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color" width=100%}
 :::
 
 ::: smaller
