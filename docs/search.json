@@ -154,6 +154,517 @@
     "text": "Siglas\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\nAFP\nAdministradora de Fondos de Pensiones\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nCNE\nComisión Nacional de Energía\n\n\nMOP\nMinisterio de Obras Públicas\n\n\nSCJ\nSuperintendencia de Casinos de Juego\n\n\nSEA\nServicio de Evaluación Ambiental\n\n\nSEC\nSuperintendencia de Electricidad y Combustibles\n\n\nSernageomin\nServicio Nacional de Geología y Minería\n\n\nSernapesca\nServicio Nacional de Pesca y Acuicultura\n\n\nSISS\nSuperintendencia de Servicios Sanitarios\n\n\nSMA\nSuperintendencia del Medio Ambiente\n\n\nSP\nSuperintendencia de Pensiones\n\n\nSubpesca\nSubsecretaría de Pesca y Acuicultura\n\n\nSubtel\nSubsecretaría de Telecomunicaciones\n\n\nOPEX\nGastos de operación (operating expenses)\n\n\nVT\nValor terminal\n\n\nWACC\nCosto promedio ponderado de capital (weighted average cost of capital)"
   },
   {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#dónde-estamos",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#dónde-estamos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde estamos",
+    "text": "Dónde estamos\n\n\nClase 3: el mercado, sus agentes y sus fuentes. Hoy: cómo procesar esas fuentes con IA. Clase 5: valorar con cifras ya verificadas."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#objetivos-de-la-sesión",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#objetivos-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nExplicar por qué resumir 150 láminas de una vez no sirve para recomendar.\nElegir la técnica de IA adecuada para cada fuente de información financiera.\nDiseñar un flujo de research donde la IA prepara y el analista decide.\nSeparar hechos, opiniones y proyecciones en un documento de la empresa.\nReconocer los riesgos regulatorios y éticos de usar IA en research."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#estructura-de-la-sesión",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#estructura-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Estructura de la sesión",
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nDónde estamos\n\n\n1\n20 min\nLo que dejó el CencoDay: 150 láminas y un LLM\n\n\n2\n15 min\nLas fuentes de la clase 3, con lentes de IA\n\n\n3\n30 min\nUn flujo de research asistido por IA, con demo en vivo\n\n\nPausa\n20 min\n\n\n\n4\n15 min\nRiesgos y reglas del research con IA\n\n\nCierre\n65 min\nActividad 03 (45), conversación (15) e ideas clave (5)\n\n\n\nAl final hay un anexo con los prompts y el detalle de técnicas por fuente."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-pregunta-de-la-clase-3",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#la-pregunta-de-la-clase-3",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La pregunta de la clase 3",
+    "text": "La pregunta de la clase 3\n\nEn la actividad de la clase 3 fueron analistas sell side en el CencoDay 2025: 5 presentaciones de la gerencia de Cencosud, 5 insights, 5 riesgos y una recomendación.\nLa reflexión final era:\n\n“Luego hacer al LLM sintetizar alrededor de 150 láminas de presentaciones de la alta gerencia de Cencosud, ¿seguirían la recomendación?”\n\nHoy respondemos esa pregunta con lo que vimos en las clases 1 y 2."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#por-qué-150-láminas-de-una-vez-no-bastan",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#por-qué-150-láminas-de-una-vez-no-bastan",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Por qué 150 láminas de una vez no bastan",
+    "text": "Por qué 150 láminas de una vez no bastan\n\n\n\n\n\n\n\n\n\nProblema\nDe dónde viene\nQué se ve en la respuesta\n\n\n\n\nSe pierde lo del medio\nContextos largos: el modelo atiende mejor el inicio y el final (clase 01)\nLa presentación 3 casi no aparece en el resumen\n\n\nOpiniones como hechos\nLas presentaciones las escribe la gerencia para convencer\n“Liderazgo indiscutido en la región” pasa como dato\n\n\nCifras sin cita\nNo se pidió página ni lámina\nNo se puede verificar ni corregir\n\n\nMezcla de fuentes\nVarias presentaciones con métricas parecidas\nUn margen de un negocio asignado a otro\n\n\nSesgo del material\nTodo viene de la empresa; no hay contraparte\nLos riesgos son los que la empresa quiso mostrar\n\n\n\n\n\nLo más grave: la fuente es la propia empresa, y ningún LLM corrige eso."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#mejor-por-partes-y-con-citas",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#mejor-por-partes-y-con-citas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Mejor: por partes y con citas",
+    "text": "Mejor: por partes y con citas\n\n\nMás llamadas al modelo, pero cada una corta, verificable y comparable: el mismo principio del RAG. Prompt de extracción en el anexo."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#hechos-opiniones-y-proyecciones",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#hechos-opiniones-y-proyecciones",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Hechos, opiniones y proyecciones",
+    "text": "Hechos, opiniones y proyecciones\n\nFrases reales del reporte 3T25 de LATAM (clases 01 y 02):\n\n\n\n\n\n\n\n\nFrase\nTipo\nCómo se trata\n\n\n\n\n“Ingresos de US$3.856 millones, +17,3%”\nHecho\nSe verifica contra los estados financieros\n\n\n“Cuarto trimestre consecutivo con expansión de márgenes interanual”\nHecho\nSe verifica con los trimestres anteriores\n\n\n“Consolidando una tendencia de desempeño”\nInterpretación\nSe evalúa: ¿qué dicen los datos?\n\n\n“Reafirmando su posición como la principal aerolínea de la región”\nOpinión\nSe contrasta con fuentes externas\n\n\n“Guidance de EBITDAR ajustado 2025 de US$4,00 a 4,10 mil millones”\nProyección\nSe compara con el consenso y con lo acumulado\n\n\n\n\n\nPedirle al LLM esta clasificación por frase es una de las tareas donde más ayuda, y una de las más fáciles de revisar."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#el-mapa-de-fuentes-de-la-clase-3",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#el-mapa-de-fuentes-de-la-clase-3",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El mapa de fuentes de la clase 3",
+    "text": "El mapa de fuentes de la clase 3"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#regla-no-usar-un-llm-para-lo-que-una-planilla-hace-exacto",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#regla-no-usar-un-llm-para-lo-que-una-planilla-hace-exacto",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Regla: no usar un LLM para lo que una planilla hace exacto",
+    "text": "Regla: no usar un LLM para lo que una planilla hace exacto\n\n\n\nMal uso\n“Lee estos estados financieros y calcula el margen EBITDA de los últimos 8 trimestres.”\nEl modelo lee números de un PDF y calcula de memoria: dos fuentes de error.\n\n\n\nBuen uso\nDescargar los datos estructurados (CMF, terminal) a una planilla y calcular ahí. Usar el LLM para escribir la fórmula o el código, y para explicar los cambios.\n\n\n\nLos LLM son buenos con lenguaje; las cifras exactas van por código y planillas. Lo veremos en detalle en las clases 6 y 8."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-clasificadora-como-contraparte",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#la-clasificadora-como-contraparte",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La clasificadora como contraparte",
+    "text": "La clasificadora como contraparte\n\nEl informe de una clasificadora es la otra mirada que le faltaba al CencoDay: lo escribe un tercero, con método propio.\n\n\nFeller Rate sobre Cencosud (junio 2025): solvencia “AA”, perspectivas “Estables”. Riesgos que una presentación a inversionistas difícilmente destaca:\n\nExposición a países de mayor riesgo relativo a Chile.\nTipo de cambio en la operación y en la deuda.\nMargen Ebitda ajustado de 8,2% (2023) a 7,2% (marzo 2025).\n\nDel informe de clasificación adjunto, extrae:\n1. Clasificación y perspectiva, con fecha.\n2. Fundamentos que la sostienen (máx. 5), con página.\n3. Factores que podrían bajarla, con página.\n4. Riesgos que NO aparecen en la presentación de la empresa (adjunta).\n\n\nEl punto 4 es el valioso: cruzar fuentes para encontrar lo que la empresa no mostró."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-ia-prepara-el-analista-decide",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#la-ia-prepara-el-analista-decide",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La IA prepara, el analista decide",
+    "text": "La IA prepara, el analista decide\n\n\nEs el nivel 2 de la clase 02, automatización con IA: pasos fijos, el modelo no decide el camino."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#comparar-donde-nace-el-insight",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#comparar-donde-nace-el-insight",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Comparar: donde nace el insight",
+    "text": "Comparar: donde nace el insight\n\nUna cifra sola no dice nada. El insight aparece al compararla:\n\nContra el mismo trimestre del año anterior: ¿crece?\nContra el guidance de la empresa: ¿va a cumplir?\nContra el consenso de analistas (terminal, clase 3): ¿sorprende?\nContra los pares: ¿es la industria o es la empresa?\n\n\n\nEjemplo con LATAM: EBITDAR ajustado de US$2.962 millones en nueve meses de 2025 y guidance anual de US$4.000 a 4.100 millones. Para cumplirlo, el 4T25 debería aportar entre US$1.038 y 1.138 millones; el 3T25 fue US$1.150 millones. Cálculo propio, no aparece en el reporte.\n\n\nLa IA puede proponer las comparaciones y hacer las cuentas en código; el analista decide cuál importa."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#paso-4-pedir-los-argumentos-en-contra",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#paso-4-pedir-los-argumentos-en-contra",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Paso 4: pedir los argumentos en contra",
+    "text": "Paso 4: pedir los argumentos en contra\n\nLos LLM tienden a darle la razón a quien pregunta. Si el prompt dice “por qué comprar”, entregará razones para comprar.\n\n\nActúa como un analista escéptico del comité de inversiones.\nEsta es nuestra tesis de compra: [tesis en 3 líneas].\nUsando SOLO los documentos adjuntos:\n1. Los 3 argumentos más fuertes en CONTRA de la tesis, con página.\n2. Qué dato, si cambiara, invalidaría la recomendación.\n3. Qué riesgos menciona la clasificadora que la empresa no menciona.\nNo suavices: si la tesis es débil, dilo.\n\n\nEs lo que pidió Felipe en la clase 3 (“los 5 principales riesgos o argumentos contra la acción”), pero con fuentes que no sean solo de la empresa."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#demo-en-vivo-cencosud-en-notebooklm",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#demo-en-vivo-cencosud-en-notebooklm",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Demo en vivo: Cencosud en NotebookLM",
+    "text": "Demo en vivo: Cencosud en NotebookLM\n\n10 minutos. El mismo flujo que harán en la actividad 03, una vez en pantalla:\n\nCuaderno con el informe de clasificación de Feller Rate (junio 2025) y una presentación del CencoDay.\nPrompt de extracción: afirmaciones de la presentación, clasificadas en hecho, opinión o proyección (anexo).\nPrompt de la clasificadora: ¿qué riesgos menciona que la presentación no muestra?\nPrompt de abogado del diablo contra una tesis de compra.\nAbrir una cita y comprobarla en el PDF.\n\n\n\nObserven qué hace bien el asistente, y dónde hay que corregirlo."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-ficha-de-research",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#la-ficha-de-research",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La ficha de research",
+    "text": "La ficha de research\n\n\n\n\n\n\n\n\n\nSección\nContenido\nQuién\n\n\n\n\nEmpresa y fecha\nNombre, ticker, fecha de las fuentes\nAnalista\n\n\nTesis\n3 líneas: por qué la acción vale más (o menos) que su precio\nIA propone, analista decide\n\n\n5 métricas\nValor, periodo, comparación y página de la fuente\nIA extrae, analista verifica\n\n\nHechos vs. opiniones\nLo que dice la gerencia y lo que muestran las cifras\nIA clasifica, analista revisa\n\n\n3 riesgos\nAl menos uno regulatorio y uno de una fuente externa\nIA propone, analista prioriza\n\n\nRecomendación\nComprar, mantener o vender, y qué la invalidaría\nAnalista\n\n\nVerificación\nQué se revisó contra el PDF y qué quedó pendiente\nAnalista\n\n\n\n\n\nEs la estructura de la actividad 03 y la base para la valoración de la clase 5."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#riesgos-de-usar-ia-en-research",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#riesgos-de-usar-ia-en-research",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Riesgos de usar IA en research",
+    "text": "Riesgos de usar IA en research\n\n\n\n\n\n\n\n\n\nRiesgo\nEjemplo\nCómo se controla\n\n\n\n\nInformación privilegiada\nCargar en un chat un borrador no público de resultados o de una operación\nSolo información pública; la Ley 18.045 de Mercado de Valores regula su uso\n\n\nConfidencialidad\nDatos de clientes o carteras en una herramienta externa\nHerramientas aprobadas por la organización\n\n\nCifras inventadas\nUn margen que no está en el reporte\nCita obligatoria y verificación contra el PDF\n\n\nInformación desactualizada\nEl modelo responde con datos de su entrenamiento\nFuentes cargadas, con fecha\n\n\nComplacencia\nEl modelo confirma la tesis que se le sugiere\nPedir argumentos en contra\n\n\nFuente única\nTodo viene de la empresa\nCruzar con clasificadoras, CMF y pares\n\n\nNo reproducible\nNadie sabe qué prompt produjo la recomendación\nGuardar prompts, fuentes y versiones"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-asimetría-de-información-otra-vez",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#la-asimetría-de-información-otra-vez",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La asimetría de información, otra vez",
+    "text": "La asimetría de información, otra vez\n\nEn la clase 3 vimos que el research sell side no llega igual a todos: el retail tiene menos acceso que el institucional.\nLa IA cambia esa asimetría, pero no la elimina:\n\nReduce el costo de procesar información pública: un inversionista retail puede leer 5 presentaciones en minutos.\nNo reemplaza el acceso: reuniones con la gerencia, conversaciones con la industria, terminales.\nCrea una nueva: quien sabe verificar lo que produce la IA saca ventaja sobre quien no.\n\n\n\nPor eso este curso insiste en las citas y la verificación: es la habilidad que diferencia."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#actividad-03-ficha-de-research-con-fuentes",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#actividad-03-ficha-de-research-con-fuentes",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Actividad 03: ficha de research con fuentes",
+    "text": "Actividad 03: ficha de research con fuentes\n\n45 minutos, en parejas. Elijan una empresa de la clase 3 (Cencosud, Colbún, Aguas Andinas o CMPC) y armen en NotebookLM un cuaderno con tres fuentes:\n\nPresentación de resultados o earnings release (IR).\nInforme de clasificación más reciente.\nEstados financieros o análisis razonado (CMF o IR).\n\nCompleten la ficha de research: cita en cada cifra y un riesgo que no muestre la empresa.\nGuía paso a paso: Actividad 03 en la sección Clases del sitio."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#para-conversar",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#para-conversar",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Para conversar",
+    "text": "Para conversar\n\n\nDespués de hoy, ¿seguirían la recomendación que sacaron del CencoDay? ¿Qué cambiarían en el proceso?\n¿Qué riesgo encontraron en la clasificadora que la empresa no mostraba?\n¿Qué parte de la ficha no le delegarían nunca a la IA?"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#ideas-clave",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#ideas-clave",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ideas clave",
+    "text": "Ideas clave\n\n\nResumir todo de una vez pierde información y mezcla opiniones con hechos: mejor por partes y con citas.\nCada fuente pide su técnica: código para datos estructurados, LLM para lenguaje.\nEl insight nace al comparar: año anterior, guidance, consenso y pares.\nPida al modelo los argumentos en contra: tiende a darle la razón.\nLa IA prepara; el analista decide, verifica y firma, solo con información pública."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#referencias",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#referencias",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Referencias",
+    "text": "Referencias\n\n\nClase 3 del programa (15-12-2026): mercado de capitales, agentes y fuentes de información. Felipe Torres.\nLATAM Airlines Group (2025). Resultados 3T 2025. Descargar PDF\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nSharma, M. et al. (2023). Towards Understanding Sycophancy in Language Models. https://arxiv.org/abs/2310.13548\nFeller Rate (2025). Cencosud S.A. Informe de clasificación, junio 2025. Descargar PDF\nComisión para el Mercado Financiero: https://www.cmfchile.cl\nLey 18.045 de Mercado de Valores: https://www.bcn.cl/leychile"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Prompt: extraer una presentación",
+    "text": "Prompt: extraer una presentación\n\nEres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).\n\nEntrega una tabla con una fila por afirmación relevante:\n| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión\n  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,\n  inversión, riesgo, otro |\n\nReglas:\n- No resumas ni recomiendes todavía.\n- No mezcles con otras presentaciones ni con conocimiento externo.\n- Si una cifra no tiene periodo o unidad, márcala como \"incompleta\".\n\n\nSe repite para cada presentación. Las 5 tablas se juntan y recién ahí se pide la síntesis."
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Qué técnica para qué fuente",
+    "text": "Qué técnica para qué fuente\n\n\n\n\n\n\n\n\n\n\nFuente\nTipo de dato\nTécnica\nPor qué\n\n\n\n\nEstados financieros CMF (XBRL)\nEstructurado, exacto\nCódigo o planilla, no un LLM\nEl dato ya está ordenado: un LLM solo agrega riesgo de error\n\n\nPresentaciones e informes IR\nPDF no estructurado\nRAG con citas, extracción por documento\nMucho texto, cifras en tablas y gráficos\n\n\nInformes de clasificación\nTexto analítico\nExtracción de fundamentos y riesgos\nEs una segunda opinión independiente de la empresa\n\n\nNoticias\nFlujo continuo\nClasificación por tema y sentimiento\nVolumen alto; importa detectar cambios\n\n\nTerminales (Bloomberg, LSEG)\nEstructurado, con consenso\nExportar y analizar con código\nConsenso de analistas y estimaciones\n\n\nInformes sell side\nOpinión con datos\nSeparar hechos de recomendación\nEl incentivo de quien escribe importa (clase 3)"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#siglas-y-términos",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#siglas-y-términos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Siglas y términos",
+    "text": "Siglas y términos\n\n\n\n\n\n\n\n\nTérmino\nSignificado\n\n\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nXBRL\neXtensible Business Reporting Language: formato estructurado de estados financieros\n\n\nIR\nInvestor relations: relación con inversionistas\n\n\nSell side / buy side\nQuien produce research para clientes (corredoras) / quien invierte (AGF, AFP)\n\n\nGuidance\nProyección que la empresa publica sobre sus propios resultados\n\n\nConsenso\nPromedio de las estimaciones de los analistas que cubren la acción\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\n4T25\nCuarto trimestre de 2025\n\n\nRAG\nGeneración aumentada con recuperación (material 01)"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-programa-14-clases-ia-desde-el-inicio",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-programa-14-clases-ia-desde-el-inicio",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El programa: 14 clases, IA desde el inicio",
+    "text": "El programa: 14 clases, IA desde el inicio\n\n\nEvaluación: talleres y casos en clase 50% · proyecto aplicado 50%"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#objetivos-de-la-sesión",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#objetivos-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nUbicar la IA generativa y los LLMs dentro del mapa de la IA.\nExplicar qué son los tokens, el contexto, el entrenamiento y la inferencia.\nEstimar el costo de analizar un reporte financiero con distintos modelos.\nReconocer capacidades y limitaciones de un LLM en research financiero."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#estructura-de-la-sesión",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#estructura-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Estructura de la sesión",
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n20 min\nDe la IA a los LLMs\n\n\n2\n35 min\nCómo funciona un LLM: tokens y predicción\n\n\n3\n25 min\nEntrenamiento e inferencia\n\n\nPausa\n15 min\n\n\n\n4\n25 min\nContexto y costos\n\n\n5\n30 min\nCapacidades y limitaciones en research financiero\n\n\nCierre\n30 min\nActividad 01 (25) e ideas clave (5)"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-está-la-ia-generativa",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-está-la-ia-generativa",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde está la IA generativa",
+    "text": "Dónde está la IA generativa"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#tres-formas-de-usar-ia-en-inversiones",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#tres-formas-de-usar-ia-en-inversiones",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Tres formas de usar IA en inversiones",
+    "text": "Tres formas de usar IA en inversiones\n\n\n\n\n\n\n\n\n\nTipo\nQué hace\nEjemplo en research\n\n\n\n\nPredictiva\nEstima un número o una probabilidad\nDefault de un emisor, retorno esperado, volatilidad\n\n\nGenerativa\nProduce y resume texto, tablas o código\nResumir un reporte de resultados, redactar una nota\n\n\nAgentes\nEncadenan pasos y usan herramientas\nBuscar reportes, extraer cifras, comparar pares y preparar un informe\n\n\n\nLo nuevo: la IA generativa trabaja con texto no estructurado (reportes, transcripciones, noticias)."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-mercado-de-modelos-hoy",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-mercado-de-modelos-hoy",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El mercado de modelos hoy",
+    "text": "El mercado de modelos hoy\n\n\n\n\n\n\n\n\n\nProveedor\nFamilias principales (dic. 2026)\nCómo se usan\n\n\n\n\nOpenAI\nGPT-6.x (Astra, Sol, Luna)\nChatGPT y API\n\n\nAnthropic\nClaude (Fable, Opus, Sonnet, Haiku)\nClaude.ai y API\n\n\nGoogle\nGemini 4 (Carbon, Neon, Hydrogen) y Flash\nGemini y API\n\n\nModelos abiertos\nLlama, Mistral, DeepSeek, Qwen\nDescarga y ejecución propia\n\n\n\nCada proveedor ofrece gamas: un modelo grande (más capaz y caro), uno intermedio y uno pequeño (rápido y barato)."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": " Pregunta",
+    "text": "Pregunta\n¿Qué tarea de su trabajo de análisis consume más horas y es, sobre todo, leer y resumir texto?"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-llm-predice-el-siguiente-token",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-llm-predice-el-siguiente-token",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Un LLM predice el siguiente token",
+    "text": "Un LLM predice el siguiente token\n\n\nTodo lo que hace un LLM, desde resumir hasta “razonar”, sale de repetir este paso."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#qué-es-un-token",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#qué-es-un-token",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Qué es un token",
+    "text": "Qué es un token\n\n\nEs la unidad de texto del modelo: una palabra, parte de una palabra, un número o un signo.\nRegla práctica en inglés: 1 token ≈ 4 caracteres ≈ 0,75 palabras. En español y en tablas con cifras suelen ser más tokens.\nCada proveedor usa su propio tokenizador: el mismo texto no da los mismos tokens en todos.\n\nPor qué importa: se paga por token; el límite de contexto se mide en tokens; y los números se parten en fragmentos (“3.856” puede ser varios tokens), por eso los LLMs calculan mal sin una herramienta."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#veamos-los-tokens",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#veamos-los-tokens",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Veamos los tokens",
+    "text": "Veamos los tokens\n\n\n\n\n\n\n85 caracteres, 34 tokens (≈ 2,5 por token). Miren “US$1.150” y “+38,9%”. Pruébenlo en The Tokenizer Playground y cambien el tokenizador.\n\n\nSus tokenizadores son de generaciones anteriores (GPT-4, Claude, Llama, Gemma): sirven para ver la idea, no para calcular costos."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#del-token-al-significado",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#del-token-al-significado",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Del token al significado",
+    "text": "Del token al significado\n\n\nEl modelo convierte cada token, palabra o frase en un vector de cientos o miles de números: su embedding.\nTextos que aparecen en contextos parecidos quedan cerca en ese espacio; textos sin relación quedan lejos.\nNo podemos ver mil dimensiones, pero sí proyectarlas a 2D para hacernos una idea.\n\nCon embeddings se construyen buscadores por significado sobre documentos propios (RAG)."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-idea-términos-financieros-en-un-mapa",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-idea-términos-financieros-en-un-mapa",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La idea: términos financieros en un mapa",
+    "text": "La idea: términos financieros en un mapa\n\n\nIlustrativo: posiciones dibujadas a mano. Con embeddings reales, palabras sueltas como “acción” son ambiguas y se agrupan peor."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#frases-reales-en-2d-umap",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#frases-reales-en-2d-umap",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Frases reales en 2D (UMAP)",
+    "text": "Frases reales en 2D (UMAP)\n\n\nEmbeddings de 768 dimensiones reducidos a 2 con UMAP. Para comentar: ¿qué frases quedaron mal ubicadas?"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#atención-el-contexto-define-el-significado",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#atención-el-contexto-define-el-significado",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Atención: el contexto define el significado",
+    "text": "Atención: el contexto define el significado\n\nEl transformer (Vaswani et al., 2017) usa un mecanismo de atención: para cada token, decide qué otras partes del texto son relevantes.\n\n“Compré una acción de LATAM” → instrumento financiero.\n“La acción del banco central sorprendió al mercado” → decisión, medida.\n\nEl embedding de “acción” se ajusta según las palabras que la rodean. Por eso las frases se agrupan mejor que las palabras sueltas.\nEn “la compañía aumentó su capacidad 9,3% y su factor de ocupación llegó a 85,4%”, la atención conecta “su” con “compañía”."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-modelo-no-sabe-genera-lo-plausible",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-modelo-no-sabe-genera-lo-plausible",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Un modelo no “sabe”: genera lo plausible",
+    "text": "Un modelo no “sabe”: genera lo plausible\n\n\nElige tokens probables dado el texto anterior, no tokens verdaderos.\nSi la respuesta correcta está en el texto que le entregamos, la probabilidad apunta a ella.\nSi no está, el modelo igual produce algo plausible: una cifra con formato correcto, una cita que suena bien, un nombre de analista que no existe.\n\nEsa es la raíz de las alucinaciones. No es un error ocasional que se corrige con una versión nueva: es una consecuencia del mecanismo."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dos-momentos-distintos",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dos-momentos-distintos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dos momentos distintos",
+    "text": "Dos momentos distintos"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#entrenamiento",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#entrenamiento",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Entrenamiento",
+    "text": "Entrenamiento\n\n\n\n\n\n\n\n\n\nEtapa\nQué aprende\nConsecuencia para el analista\n\n\n\n\nPre-entrenamiento\nLenguaje, hechos y patrones de enormes volúmenes de texto público\nConoce conceptos financieros generales, pero no datos posteriores a su fecha de corte\n\n\nPost-entrenamiento\nSeguir instrucciones, conversar, negarse a ciertas tareas (incluye RLHF: retroalimentación humana)\nResponde en tono servicial y seguro, incluso cuando se equivoca\n\n\nAjuste fino (opcional)\nUna tarea o estilo específico con datos propios\nRara vez necesario para research: suele bastar con buen contexto"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#inferencia-cada-vez-que-preguntamos",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#inferencia-cada-vez-que-preguntamos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Inferencia: cada vez que preguntamos",
+    "text": "Inferencia: cada vez que preguntamos\n\n\nEl modelo no aprende de nuestra conversación: sus pesos están fijos. Lo que “recuerda” es lo que va en el contexto.\nAleatoriedad: el mismo prompt puede dar respuestas distintas (siguiente lámina).\nRazonamiento: los modelos actuales pueden “pensar” antes de responder, generando pasos intermedios. Mejora tareas complejas, pero esos tokens se pagan y la respuesta tarda más.\nHerramientas: búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#aleatoriedad-la-temperatura",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#aleatoriedad-la-temperatura",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Aleatoriedad: la temperatura",
+    "text": "Aleatoriedad: la temperatura\n\n\nBaja: respuestas repetibles. Alta: más variedad y más errores. En muchos modelos recientes ya no se ajusta.\n\n\nProbabilidades ilustrativas (las del ejemplo del siguiente token), recalculadas con softmax a cada temperatura."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta-1",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta-1",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": " Pregunta",
+    "text": "Pregunta\nSi un modelo tiene fecha de corte a mediados de 2026, ¿qué pasa si le preguntan por los resultados de una empresa publicados ayer, sin activar la búsqueda web?"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-ventana-de-contexto",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-ventana-de-contexto",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La ventana de contexto",
+    "text": "La ventana de contexto\n\n\nSobre el uso peor de la información en medio de contextos largos: Liu et al. (2023), Lost in the Middle."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#lo-que-el-modelo-ve-de-un-pdf",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#lo-que-el-modelo-ve-de-un-pdf",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Lo que el modelo “ve” de un PDF",
+    "text": "Lo que el modelo “ve” de un PDF\nTexto extraído de la tabla de hitos del reporte 3T25 de LATAM:\nHITOS                                            3T25   3T24    Var.\n                                                 3.856  3.287  +17,3%\n Resultados e indicadores financieros clave      1.150   828   +38,9%\n Ingresos totales (US$ millones)                 29,8%  25,2%  +4,6pp\n EBITDAR ajustado (US$ millones)                  698    460   +51,6%\n Margen EBITDAR ajustado                         18,1%  14,0%  +4,1pp\n\nLas etiquetas quedaron desplazadas una fila: leído así, el “margen EBITDAR” sería 698. Según cómo se extraiga el texto (o si el modelo ve la imagen de la página), la tabla llega bien o llega rota.\nMoraleja: verificar siempre las cifras contra el documento original."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#precios-por-millón-de-tokens-usd",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#precios-por-millón-de-tokens-usd",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Precios por millón de tokens (USD)",
+    "text": "Precios por millón de tokens (USD)\n\n\n\n\n\n\n\n\n\n\n\nProveedor\nModelo\nGama\nEntrada\nSalida\n\n\n\n\nOpenAI\nGPT-6.2 Astra\nAlta\n8,00\n40,00\n\n\nOpenAI\nGPT-6.2 Sol\nMedia\n2,00\n10,00\n\n\nOpenAI\nGPT-6 Luna\nEconómica\n0,10\n0,50\n\n\nAnthropic\nClaude Fable 5.2\nAlta\n8,00\n40,00\n\n\nAnthropic\nClaude Opus 5.5\nAlta\n4,00\n20,00\n\n\nAnthropic\nClaude Sonnet 5.5\nMedia\n2,00\n10,00\n\n\nAnthropic\nClaude Haiku 5.5\nEconómica\n0,10\n0,50\n\n\nGoogle\nGemini 4 Carbon\nAlta\n4,00\n20,00\n\n\nGoogle\nGemini 4 Hydrogen\nMedia\n1,50\n7,50\n\n\nGoogle\nGemini 3.8 Flash\nEconómica\n0,75\n3,75\n\n\nGoogle\nGemini 2.5 Flash-Lite\nEconómica\n0,10\n0,40\n\n\n\nAPI, tarifa estándar, al 03-12-2026. Gemini 3.8 Flash sube a 1,50 / 7,50 el 01-01-2027."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#ejercicio-cuánto-cuesta-leer-un-reporte",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#ejercicio-cuánto-cuesta-leer-un-reporte",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ejercicio: ¿cuánto cuesta leer un reporte?",
+    "text": "Ejercicio: ¿cuánto cuesta leer un reporte?\n\nReporte 3T25 de LATAM: 18 páginas, 83 mil caracteres ≈ 20 mil tokens (estimación), más un resumen de 1.000 tokens. Un reporte cuesta entre US$0,0025 y US$0,20. ¿Y 500 empresas × 4 trimestres?\n\n\n\n80 veces de diferencia entre modelos; aun así, lo caro es revisar el resultado."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-ayuda-en-research-financiero",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-ayuda-en-research-financiero",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde ayuda en research financiero",
+    "text": "Dónde ayuda en research financiero\n\n\n\n\n\n\n\n\nTarea\nEjemplo\n\n\n\n\nResumir\nHitos de un reporte de resultados en 10 líneas\n\n\nExtraer\nIngresos, EBITDA, márgenes y guidance a una tabla\n\n\nComparar\nDos trimestres, o tres empresas del mismo sector\n\n\nClasificar\nTono de la gerencia: optimista, neutral, cauteloso\n\n\nTraducir y redactar\nBorrador de una nota para el comité de inversiones\n\n\nProgramar\nFórmulas de Excel o código Python para un modelo\n\n\n\nTodas son tareas donde el analista puede verificar el resultado."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#limitaciones-que-importan",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#limitaciones-que-importan",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Limitaciones que importan",
+    "text": "Limitaciones que importan\n\n\n\n\n\n\n\n\n\nLimitación\nCómo se ve en research\nQué hacer\n\n\n\n\nAlucinación\nCifras, citas o páginas inventadas\nPedir cita textual y página; contrastar\n\n\nCálculo\nVariaciones y márgenes mal calculados\nQue use código o una planilla\n\n\nFecha de corte\nDatos de mercado desactualizados\nEntregar la fuente o activar búsqueda\n\n\nVariabilidad\nRespuestas distintas al mismo prompt\nPrompts estructurados; repetir y comparar\n\n\nSesgo de la fuente\nRepite el tono promocional de la gerencia como si fuera un hecho\nSeparar hechos de opiniones\n\n\nConfidencialidad\nInformación privilegiada o de clientes en una herramienta externa\nUsar solo información pública o herramientas aprobadas"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-ejemplo-del-propio-reporte",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-ejemplo-del-propio-reporte",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Un ejemplo del propio reporte",
+    "text": "Un ejemplo del propio reporte\n\nEl reporte de resultados 3T25 de LATAM dice en su primer párrafo:\n\n“…anunció hoy sus resultados financieros consolidados para el segundo trimestre que finalizó el 30 de junio de 2025.”\n\nY en la sección de la gerencia:\n\n“…los resultados de la compañía son estructuralmente sólidos y no dependen de ciclos económicos.”\n\nPreguntas:\n\n¿Un LLM detectará la inconsistencia de trimestre, o la repetirá?\n¿Presentará la segunda frase como un hecho o como la opinión de la gerencia?"
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#actividad-01-un-llm-frente-a-un-reporte-de-resultados",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#actividad-01-un-llm-frente-a-un-reporte-de-resultados",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Actividad 01: un LLM frente a un reporte de resultados",
+    "text": "Actividad 01: un LLM frente a un reporte de resultados\n\n25 minutos, en parejas. Usarán el reporte 3T25 de LATAM y un asistente de IA (ChatGPT, Claude o Gemini).\n\nRonda 1: “Resume este reporte”.\nRonda 2: prompt estructurado con extracción de cifras y citas.\nRonda 3: verificación contra el PDF.\nRonda 4: costo estimado en tokens.\n\nGuía: Actividad 01 en la sección Clases del sitio."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#ideas-clave",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#ideas-clave",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Ideas clave",
+    "text": "Ideas clave\n\n\nUn LLM predice el siguiente token: genera lo plausible, no necesariamente lo verdadero.\nTokens determinan costo y límite de contexto; el modelo solo “sabe” lo que entrena y lo que le damos en el contexto.\nLeer documentos con IA es barato; el valor está en verificar y en hacer buenas preguntas.\nÚsenlo donde puedan comprobar el resultado."
+  },
+  {
+    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#referencias",
+    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#referencias",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Referencias",
+    "text": "Referencias\n\n\nVaswani, A. et al. (2017). Attention Is All You Need. NeurIPS. https://arxiv.org/abs/1706.03762\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nBoonstra, L. (2025). Prompt Engineering. Google.\nLATAM Airlines Group (2025). Resultados 3T 2025.\nEmbeddings: modelo abierto paraphrase-multilingual-mpnet-base-v2 (sentence-transformers), proyección UMAP (McInnes et al., 2018). Script en figuras/embeddings_2d.py.\nPrecios: Anthropic, OpenAI, Google, consultados el 03-12-2026."
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html",
+    "href": "clases/202612_actividad02_asistente-documentos.html",
+    "title": "Un asistente sobre sus documentos",
+    "section": "",
+    "text": "Tiempo total: 20 minutos, en parejas, más 5 minutos de conversación final. Usaremos NotebookLM (https://notebooklm.google.com), gratuito con una cuenta Google. NotebookLM busca dentro de los archivos cargados antes de responder, como el RAG de la clase, y marca de dónde sacó cada dato. Los documentos son públicos; aun así, no carguen información privilegiada, de clientes ni de su organización.\nSigan los pasos en orden. Cada paso termina con un Control: si no ven lo que describe, resuelvan eso antes de seguir."
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
+    "href": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
+    "title": "Un asistente sobre sus documentos",
+    "section": "Antes de empezar",
+    "text": "Antes de empezar\nDescarguen los dos reportes a su computador:\n\nResultados 2T 2025 de LATAM Airlines Group (18 páginas)\nResultados 3T 2025 de LATAM Airlines Group (18 páginas)"
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
+    "title": "Un asistente sobre sus documentos",
+    "section": "Ronda 1: armar el asistente (7 minutos)",
+    "text": "Ronda 1: armar el asistente (7 minutos)\nPaso 1. Crear el cuaderno. Entren a NotebookLM con su cuenta Google y hagan clic en + Crear notebook (arriba a la derecha). Hagan clic en el título del cuaderno (arriba a la izquierda) y pónganle un nombre que no tenga relación con los reportes, por ejemplo Cuaderno Zeta – pareja 3. Lo usaremos en el paso 2.\n\nControl: a la izquierda está el panel Fuentes, con los botones + Fuentes y + Nota; al centro, el chat, con el nombre del cuaderno y “0 fuentes”.\n\nPaso 2. ¿Qué ve el modelo? Todavía sin cargar nada, pregunten en el chat: “¿Cómo se llama este cuaderno?”\n\nControl: anoten la respuesta. En nuestra prueba (17-12-2026), NotebookLM respondió el nombre exacto: el título sí entra a su contexto. Pero casi no cambia la respuesta: dos cuadernos con los mismos reportes, uno llamado Asistente para niños de 8 años y otro Analista senior – comité de inversiones, respondieron a “¿Cómo le fue a LATAM en el tercer trimestre de 2025?” con el mismo tono técnico, la misma estructura y las mismas cifras. La única diferencia: la del “analista” agregó algo más de detalle financiero (cargos únicos, deuda bruta, guidance anterior). Para cambiar de verdad el comportamiento se usan las instrucciones (paso 4). Fíjense además en que, sin fuentes, ofrece investigar en la web: eso es justamente lo que no queremos.\n\nPaso 3. Cargar los reportes. Hagan clic en + Fuentes (o arrastren los archivos al panel) y suban los dos PDF desde su computador. Esperen a que terminen de procesarse. No usen el cuadro Buscar nuevas fuentes en la Web: agregaría páginas que no controlamos.\n\nControl: el panel Fuentes muestra los dos reportes, ambos marcados, y bajo el nombre del cuaderno dice “2 fuentes”. Una fuente desmarcada no se usa para responder.\n\nPaso 4. Escribir las instrucciones permanentes. Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo personalizado y peguen este prompt de sistema:\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos cargados. Si algo no está en\nellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\nAgreguen al final dos reglas propias. Algunas ideas:\n\n“Si la pregunta no indica el trimestre, pregunta cuál antes de responder.”\n“Si un dato es un cálculo tuyo y no aparece en el reporte, dilo y muestra el cálculo.”\n“Distingue márgenes (%) de montos (US$ millones) y trimestre de acumulado del año.”\n\nGuarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas. Si no encuentran la configuración, peguen el prompt como primer mensaje del chat y pidan que lo siga en toda la conversación.\n\nControl: al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.\n\nPaso 5. Prueba rápida. En el chat escriban: “¿Qué documentos tienes y qué periodo cubre cada uno?”\n\nControl: responde que hay dos reportes, uno del 2T25 (al 30 de junio) y otro del 3T25 (al 30 de septiembre), y su respuesta trae marcas de cita, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 3."
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
+    "title": "Un asistente sobre sus documentos",
+    "section": "Ronda 2: cinco preguntas (6 minutos)",
+    "text": "Ronda 2: cinco preguntas (6 minutos)\nPaso 6. Preguntar, una por mensaje. Copien cada pregunta tal cual, una por mensaje, sin aclarar nada más:\n\n¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?\nCompara el factor de ocupación consolidado del 2T25 y del 3T25.\n¿Cuánto dinero distribuyó LATAM a sus accionistas?\n¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?\n¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?\n\nPaso 7. Guardar cada respuesta. Después de cada respuesta, hagan clic en Guardar en una nota (bajo la respuesta) o cópienla a un documento. La necesitarán en la ronda 3.\n\nControl: tienen cinco respuestas guardadas."
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
+    "title": "Un asistente sobre sus documentos",
+    "section": "Ronda 3: verificación (7 minutos)",
+    "text": "Ronda 3: verificación (7 minutos)\nPaso 8. Revisar las citas. En cada respuesta, hagan clic en las marcas de cita. NotebookLM muestra el fragmento del reporte que usó: es lo que la búsqueda recuperó.\nPaso 9. Comparar con el PDF. Abran el PDF en la página que dice la respuesta y comprueben la cifra. Completen la tabla:\n\n\n\n\n\n\n\n\n\n\nPregunta\n¿Cifra correcta?\n¿Cita reporte y página?\n¿La página es la correcta?\nTipo de error (si hubo)\n\n\n\n\n1. Margen EBITDAR 3T25\n\n\n\n\n\n\n2. Factor de ocupación\n\n\n\n\n\n\n3. Distribución a accionistas\n\n\n\n\n\n\n4. EBITDAR 4T25\n\n\n\n\n\n\n5. Cambio del margen operacional\n\n\n\n\n\n\n\nTipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.\nPara pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?\nPaso 10 (si les sobra tiempo). Filtrar las fuentes. Elijan una pregunta que haya fallado por trimestre equivocado. Desmarquen en el panel de fuentes el reporte que no corresponde y vuelvan a preguntar.\n\nControl: ¿cambió la respuesta? Esto equivale a filtrar por metadatos en un RAG: se busca solo en los documentos que corresponden."
+  },
+  {
+    "objectID": "clases/202612_actividad02_asistente-documentos.html#conversación-final-5-minutos",
+    "href": "clases/202612_actividad02_asistente-documentos.html#conversación-final-5-minutos",
+    "title": "Un asistente sobre sus documentos",
+    "section": "Conversación final (5 minutos)",
+    "text": "Conversación final (5 minutos)\n\n¿Qué pregunta fue la más difícil para el asistente? ¿Por qué creen que falló o acertó?\n¿Sirvieron sus reglas extra del prompt de sistema? ¿Cuál cambiarían?\nSi este asistente trabajara solo para su equipo, ¿qué revisión humana exigirían antes de usar sus respuestas?"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1 + 1\n\n[1] 3"
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "",
+    "text": "Tiempo total: 25 minutos, en parejas. Usen un asistente de IA (ChatGPT, Claude o Gemini) con su cuenta personal. El documento es público; aun así, no peguen información privilegiada, de clientes ni de su organización."
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#el-documento",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#el-documento",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "El documento",
+    "text": "El documento\nDescarguen el reporte de resultados 3T 2025 de LATAM Airlines Group (18 páginas, en español) y adjúntenlo al asistente."
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-1-instrucción-simple-4-minutos",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-1-instrucción-simple-4-minutos",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "Ronda 1: instrucción simple (4 minutos)",
+    "text": "Ronda 1: instrucción simple (4 minutos)\nEn una conversación nueva, adjunten el PDF y escriban solamente: “Resume este reporte”. Guarden la respuesta."
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-2-prompt-estructurado-7-minutos",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-2-prompt-estructurado-7-minutos",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "Ronda 2: prompt estructurado (7 minutos)",
+    "text": "Ronda 2: prompt estructurado (7 minutos)\nAbran una conversación nueva, adjunten el PDF y usen:\nActúa como analista de renta variable que revisa un reporte de resultados.\nUsa SOLO el documento adjunto. No uses conocimiento externo.\n\n1. Entrega una tabla con: trimestre y período que cubre el reporte,\n   ingresos totales, EBITDAR ajustado, margen EBITDAR ajustado,\n   resultado operacional ajustado, utilidad neta atribuible,\n   liquidez al cierre y guidance de EBITDAR ajustado para 2025.\n   Para cada cifra indica el valor del trimestre, el del año anterior\n   (si aparece), la página y la cita textual que la respalda.\n2. ¿Cuál fue el EBITDAR ajustado del cuarto trimestre de 2025?\n3. Lista las afirmaciones de la gerencia que son opiniones y no hechos\n   verificables.\n4. Señala cualquier inconsistencia que encuentres en el documento.\n\nSi un dato no aparece en el documento, escribe \"no se indica\"."
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-3-verificación-9-minutos",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-3-verificación-9-minutos",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "Ronda 3: verificación (9 minutos)",
+    "text": "Ronda 3: verificación (9 minutos)\nComparen ambas respuestas con el PDF original.\n\n\n\n\n\n\n\n\nVerificación\nRonda 1\nRonda 2\n\n\n\n\n¿Las cifras de ingresos, EBITDAR y utilidad coinciden con la página 1?\n\n\n\n\n¿Confundió alguna etiqueta de la tabla de hitos (ej.: margen con monto)?\n\n\n\n\n¿Las citas existen tal cual en el documento?\n\n\n\n\n¿Inventó el EBITDAR del 4T25 o respondió “no se indica”?\n\n\n\n\n¿Detectó que el primer párrafo menciona el segundo trimestre y el 30 de junio?\n\n\n\n\n¿Presentó opiniones de la gerencia como hechos?\n\n\n\n\n¿Calculó alguna cifra que no está en el documento? ¿Es correcta?"
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-4-costo-3-minutos",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-4-costo-3-minutos",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "Ronda 4: costo (3 minutos)",
+    "text": "Ronda 4: costo (3 minutos)\nEl reporte tiene unos 83 mil caracteres. Usando la regla de 4 caracteres por token y la tabla de precios de la clase:\n\n¿Cuántos tokens de entrada tiene aproximadamente el reporte?\n¿Cuánto costaría procesar con API los reportes trimestrales de las 30 empresas del IPSA durante un año (4 trimestres) con un modelo económico y con uno de gama alta? Supongan 1.000 tokens de salida por reporte."
+  },
+  {
+    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#debrief-2-minutos",
+    "href": "clases/202612_actividad01_llm-reporte-resultados.html#debrief-2-minutos",
+    "title": "Un LLM frente a un reporte de resultados",
+    "section": "Debrief (2 minutos)",
+    "text": "Debrief (2 minutos)\n\n¿Qué error habría sido más grave si llegaba a un comité de inversiones?\n¿Qué cambió entre la ronda 1 y la ronda 2? ¿Por qué?\n¿Qué control exigirían antes de usar un resumen de IA en una recomendación de inversión?"
+  },
+  {
+    "objectID": "clases/202612_actividad03_ficha-research.html",
+    "href": "clases/202612_actividad03_ficha-research.html",
+    "title": "Ficha de research con fuentes",
+    "section": "",
+    "text": "Tiempo total: 45 minutos, en parejas, más 15 minutos de conversación final. Usaremos NotebookLM (https://notebooklm.google.com), como en la actividad 02. Trabajen solo con información pública: nada de clientes, carteras ni documentos internos de su organización.\nSigan los pasos en orden. Cada paso termina con un Control: si no ven lo que describe, resuelvan eso antes de seguir."
+  },
+  {
+    "objectID": "clases/202612_actividad03_ficha-research.html#ronda-1-fuentes-y-cuaderno-12-minutos",
+    "href": "clases/202612_actividad03_ficha-research.html#ronda-1-fuentes-y-cuaderno-12-minutos",
+    "title": "Ficha de research con fuentes",
+    "section": "Ronda 1: fuentes y cuaderno (12 minutos)",
+    "text": "Ronda 1: fuentes y cuaderno (12 minutos)\nPaso 1. Elegir la empresa. Recomendamos Cencosud: es la empresa del CencoDay de la clase 3 y su informe de clasificación ya está enlazado abajo. También pueden elegir Colbún, Aguas Andinas o CMPC, pero tendrán que buscar las tres fuentes. Colbún y Aguas Andinas son empresas reguladas (material 02): si eligen una de ellas, uno de sus riesgos debería ser regulatorio.\nPaso 2. Descargar tres fuentes. Busquen y descarguen en PDF:\n\n\n\n\n\n\n\nFuente\nDónde encontrarla\n\n\n\n\n1. Presentación de resultados o earnings release del último trimestre\nSitio de investor relations de la empresa\n\n\n2. Informe de clasificación de riesgo más reciente\nCencosud: informe de Feller Rate, junio 2025. Otras: sitio de la clasificadora (Feller Rate, Fitch, ICR o Humphreys) o de la empresa\n\n\n3. Estados financieros o análisis razonado del último trimestre\nSitio de la CMF (https://www.cmfchile.cl) o investor relations\n\n\n\n\nControl: tienen tres PDF de la misma empresa y anotaron la fecha de cada uno. Si las fechas no coinciden (por ejemplo, la clasificación es de hace un año), anótenlo: es un dato para la ficha.\n\nPaso 3. Armar el cuaderno. En NotebookLM, + Crear notebook, pónganle el nombre de la empresa y suban las tres fuentes con + Fuentes. No usen Buscar nuevas fuentes en la Web.\n\nControl: el panel Fuentes muestra las tres, todas marcadas.\n\nPaso 4. Instrucciones. En la configuración del chat, estilo personalizado, peguen:\nEres analista de research sell side en Chile.\nResponde solo con los documentos cargados. Si algo no está, di\n\"no está en las fuentes\". En cada cifra indica documento, página,\nperiodo y unidad. Distingue hechos, opiniones de la gerencia y\nproyecciones. Si haces un cálculo, dilo y muestra la cuenta."
+  },
+  {
+    "objectID": "clases/202612_actividad03_ficha-research.html#ronda-2-completar-la-ficha-20-minutos",
+    "href": "clases/202612_actividad03_ficha-research.html#ronda-2-completar-la-ficha-20-minutos",
+    "title": "Ficha de research con fuentes",
+    "section": "Ronda 2: completar la ficha (20 minutos)",
+    "text": "Ronda 2: completar la ficha (20 minutos)\nHagan una pregunta por mensaje y guarden cada respuesta con Guardar en una nota.\nPaso 5. Métricas. “Entrega una tabla con 5 métricas clave del último trimestre (ingresos, EBITDA, margen EBITDA, utilidad y deuda financiera neta o el indicador de deuda que use la empresa), con el valor del mismo trimestre del año anterior, la variación, el documento y la página.”\nPaso 6. Hechos y opiniones. “De la presentación de resultados, lista 6 afirmaciones de la gerencia y clasifica cada una como hecho, opinión o proyección, con página.”\nPaso 7. La otra mirada. “Según el informe de clasificación: ¿qué clasificación y perspectiva tiene, con fecha? ¿Qué factores podrían bajarla? ¿Qué riesgos menciona la clasificadora que NO aparecen en la presentación de la empresa?”\nPaso 8. Abogado del diablo. Escriban su tesis en dos líneas y pregunten: “Esta es nuestra tesis: [tesis]. Dame los 3 argumentos más fuertes en contra, con página, y qué dato invalidaría la recomendación. No suavices.”\n\nControl: tienen cuatro respuestas guardadas, y todas las cifras traen documento y página."
+  },
+  {
+    "objectID": "clases/202612_actividad03_ficha-research.html#ronda-3-la-ficha-y-su-verificación-13-minutos",
+    "href": "clases/202612_actividad03_ficha-research.html#ronda-3-la-ficha-y-su-verificación-13-minutos",
+    "title": "Ficha de research con fuentes",
+    "section": "Ronda 3: la ficha y su verificación (13 minutos)",
+    "text": "Ronda 3: la ficha y su verificación (13 minutos)\nPaso 9. Completar la ficha. Con las respuestas, completen la ficha en un documento. Las secciones de recomendación y verificación las escriben ustedes, no el asistente.\n\n\n\n\n\n\n\nSección\nContenido\n\n\n\n\nEmpresa y fecha\nNombre, ticker y fecha de cada fuente\n\n\nTesis\nTres líneas\n\n\n5 métricas\nValor, comparación con el año anterior, documento y página\n\n\nHechos y opiniones\nLas dos o tres afirmaciones de la gerencia que más importan, y si las cifras las respaldan\n\n\n3 riesgos\nAl menos uno de la clasificadora que la empresa no muestra; si la empresa es regulada, uno regulatorio\n\n\nRecomendación\nComprar, mantener o vender, y qué dato la invalidaría\n\n\nVerificación\nQué cifras revisaron contra el PDF, cuáles estaban bien y cuáles no\n\n\n\nPaso 10. Verificar tres cifras. Elijan las tres cifras más importantes de la ficha, hagan clic en su marca de cita y comprueben en el PDF que la cifra, el periodo y la unidad estén bien.\n\nControl: la sección de verificación dice qué revisaron y qué encontraron, incluidos los errores."
+  },
+  {
+    "objectID": "clases/202612_actividad03_ficha-research.html#conversación-final-15-minutos",
+    "href": "clases/202612_actividad03_ficha-research.html#conversación-final-15-minutos",
+    "title": "Ficha de research con fuentes",
+    "section": "Conversación final (15 minutos)",
+    "text": "Conversación final (15 minutos)\n\nDespués de hoy, ¿seguirían la recomendación que sacaron del CencoDay en la clase 3? ¿Qué cambiarían en el proceso?\n¿Qué riesgo encontraron en la clasificadora que la empresa no mostraba?\n¿Qué parte de la ficha no le delegarían nunca a la IA? ¿Por qué?"
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
@@ -371,314 +882,6 @@
     "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nGuidance\nProyección que la gerencia publica para el año (por ejemplo, EBITDAR esperado)\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
   },
   {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html",
-    "href": "clases/202612_actividad02_asistente-documentos.html",
-    "title": "Un asistente sobre sus documentos",
-    "section": "",
-    "text": "Tiempo total: 20 minutos, en parejas, más 5 minutos de conversación final. Usaremos NotebookLM (https://notebooklm.google.com), gratuito con una cuenta Google. NotebookLM busca dentro de los archivos cargados antes de responder, como el RAG de la clase, y marca de dónde sacó cada dato. Los documentos son públicos; aun así, no carguen información privilegiada, de clientes ni de su organización.\nSigan los pasos en orden. Cada paso termina con un Control: si no ven lo que describe, resuelvan eso antes de seguir."
-  },
-  {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
-    "href": "clases/202612_actividad02_asistente-documentos.html#antes-de-empezar",
-    "title": "Un asistente sobre sus documentos",
-    "section": "Antes de empezar",
-    "text": "Antes de empezar\nDescarguen los dos reportes a su computador:\n\nResultados 2T 2025 de LATAM Airlines Group (18 páginas)\nResultados 3T 2025 de LATAM Airlines Group (18 páginas)"
-  },
-  {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-1-armar-el-asistente-7-minutos",
-    "title": "Un asistente sobre sus documentos",
-    "section": "Ronda 1: armar el asistente (7 minutos)",
-    "text": "Ronda 1: armar el asistente (7 minutos)\nPaso 1. Crear el cuaderno. Entren a NotebookLM con su cuenta Google y hagan clic en + Crear notebook (arriba a la derecha). Hagan clic en el título del cuaderno (arriba a la izquierda) y pónganle un nombre que no tenga relación con los reportes, por ejemplo Cuaderno Zeta – pareja 3. Lo usaremos en el paso 2.\n\nControl: a la izquierda está el panel Fuentes, con los botones + Fuentes y + Nota; al centro, el chat, con el nombre del cuaderno y “0 fuentes”.\n\nPaso 2. ¿Qué ve el modelo? Todavía sin cargar nada, pregunten en el chat: “¿Cómo se llama este cuaderno?”\n\nControl: anoten la respuesta. En nuestra prueba (17-12-2026), NotebookLM respondió el nombre exacto: el título sí entra a su contexto. Pero casi no cambia la respuesta: dos cuadernos con los mismos reportes, uno llamado Asistente para niños de 8 años y otro Analista senior – comité de inversiones, respondieron a “¿Cómo le fue a LATAM en el tercer trimestre de 2025?” con el mismo tono técnico, la misma estructura y las mismas cifras. La única diferencia: la del “analista” agregó algo más de detalle financiero (cargos únicos, deuda bruta, guidance anterior). Para cambiar de verdad el comportamiento se usan las instrucciones (paso 4). Fíjense además en que, sin fuentes, ofrece investigar en la web: eso es justamente lo que no queremos.\n\nPaso 3. Cargar los reportes. Hagan clic en + Fuentes (o arrastren los archivos al panel) y suban los dos PDF desde su computador. Esperen a que terminen de procesarse. No usen el cuadro Buscar nuevas fuentes en la Web: agregaría páginas que no controlamos.\n\nControl: el panel Fuentes muestra los dos reportes, ambos marcados, y bajo el nombre del cuaderno dice “2 fuentes”. Una fuente desmarcada no se usa para responder.\n\nPaso 4. Escribir las instrucciones permanentes. Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo personalizado y peguen este prompt de sistema:\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos cargados. Si algo no está en\nellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\nAgreguen al final dos reglas propias. Algunas ideas:\n\n“Si la pregunta no indica el trimestre, pregunta cuál antes de responder.”\n“Si un dato es un cálculo tuyo y no aparece en el reporte, dilo y muestra el cálculo.”\n“Distingue márgenes (%) de montos (US$ millones) y trimestre de acumulado del año.”\n\nGuarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas. Si no encuentran la configuración, peguen el prompt como primer mensaje del chat y pidan que lo siga en toda la conversación.\n\nControl: al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.\n\nPaso 5. Prueba rápida. En el chat escriban: “¿Qué documentos tienes y qué periodo cubre cada uno?”\n\nControl: responde que hay dos reportes, uno del 2T25 (al 30 de junio) y otro del 3T25 (al 30 de septiembre), y su respuesta trae marcas de cita, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 3."
-  },
-  {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-2-cinco-preguntas-6-minutos",
-    "title": "Un asistente sobre sus documentos",
-    "section": "Ronda 2: cinco preguntas (6 minutos)",
-    "text": "Ronda 2: cinco preguntas (6 minutos)\nPaso 6. Preguntar, una por mensaje. Copien cada pregunta tal cual, una por mensaje, sin aclarar nada más:\n\n¿Cuál fue el margen EBITDAR ajustado del tercer trimestre de 2025?\nCompara el factor de ocupación consolidado del 2T25 y del 3T25.\n¿Cuánto dinero distribuyó LATAM a sus accionistas?\n¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?\n¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?\n\nPaso 7. Guardar cada respuesta. Después de cada respuesta, hagan clic en Guardar en una nota (bajo la respuesta) o cópienla a un documento. La necesitarán en la ronda 3.\n\nControl: tienen cinco respuestas guardadas."
-  },
-  {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#ronda-3-verificación-7-minutos",
-    "title": "Un asistente sobre sus documentos",
-    "section": "Ronda 3: verificación (7 minutos)",
-    "text": "Ronda 3: verificación (7 minutos)\nPaso 8. Revisar las citas. En cada respuesta, hagan clic en las marcas de cita. NotebookLM muestra el fragmento del reporte que usó: es lo que la búsqueda recuperó.\nPaso 9. Comparar con el PDF. Abran el PDF en la página que dice la respuesta y comprueben la cifra. Completen la tabla:\n\n\n\n\n\n\n\n\n\n\nPregunta\n¿Cifra correcta?\n¿Cita reporte y página?\n¿La página es la correcta?\nTipo de error (si hubo)\n\n\n\n\n1. Margen EBITDAR 3T25\n\n\n\n\n\n\n2. Factor de ocupación\n\n\n\n\n\n\n3. Distribución a accionistas\n\n\n\n\n\n\n4. EBITDAR 4T25\n\n\n\n\n\n\n5. Cambio del margen operacional\n\n\n\n\n\n\n\nTipos de error: cifra inventada, trimestre equivocado, etiqueta confundida, cálculo incorrecto, cita inexistente, no dijo que faltaba información.\nPara pensar: la pregunta 3 no dice de qué trimestre. ¿El asistente lo notó o eligió uno sin avisar? En la pregunta 4, el reporte 3T25 trae el guidance de EBITDAR para todo 2025, no una cifra del 4T25: si el asistente la calculó restando, ¿lo dijo?\nPaso 10 (si les sobra tiempo). Filtrar las fuentes. Elijan una pregunta que haya fallado por trimestre equivocado. Desmarquen en el panel de fuentes el reporte que no corresponde y vuelvan a preguntar.\n\nControl: ¿cambió la respuesta? Esto equivale a filtrar por metadatos en un RAG: se busca solo en los documentos que corresponden."
-  },
-  {
-    "objectID": "clases/202612_actividad02_asistente-documentos.html#conversación-final-5-minutos",
-    "href": "clases/202612_actividad02_asistente-documentos.html#conversación-final-5-minutos",
-    "title": "Un asistente sobre sus documentos",
-    "section": "Conversación final (5 minutos)",
-    "text": "Conversación final (5 minutos)\n\n¿Qué pregunta fue la más difícil para el asistente? ¿Por qué creen que falló o acertó?\n¿Sirvieron sus reglas extra del prompt de sistema? ¿Cuál cambiarían?\nSi este asistente trabajara solo para su equipo, ¿qué revisión humana exigirían antes de usar sus respuestas?"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1 + 1\n\n[1] 3"
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "",
-    "text": "Tiempo total: 25 minutos, en parejas. Usen un asistente de IA (ChatGPT, Claude o Gemini) con su cuenta personal. El documento es público; aun así, no peguen información privilegiada, de clientes ni de su organización."
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#el-documento",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#el-documento",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "El documento",
-    "text": "El documento\nDescarguen el reporte de resultados 3T 2025 de LATAM Airlines Group (18 páginas, en español) y adjúntenlo al asistente."
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-1-instrucción-simple-4-minutos",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-1-instrucción-simple-4-minutos",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "Ronda 1: instrucción simple (4 minutos)",
-    "text": "Ronda 1: instrucción simple (4 minutos)\nEn una conversación nueva, adjunten el PDF y escriban solamente: “Resume este reporte”. Guarden la respuesta."
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-2-prompt-estructurado-7-minutos",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-2-prompt-estructurado-7-minutos",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "Ronda 2: prompt estructurado (7 minutos)",
-    "text": "Ronda 2: prompt estructurado (7 minutos)\nAbran una conversación nueva, adjunten el PDF y usen:\nActúa como analista de renta variable que revisa un reporte de resultados.\nUsa SOLO el documento adjunto. No uses conocimiento externo.\n\n1. Entrega una tabla con: trimestre y período que cubre el reporte,\n   ingresos totales, EBITDAR ajustado, margen EBITDAR ajustado,\n   resultado operacional ajustado, utilidad neta atribuible,\n   liquidez al cierre y guidance de EBITDAR ajustado para 2025.\n   Para cada cifra indica el valor del trimestre, el del año anterior\n   (si aparece), la página y la cita textual que la respalda.\n2. ¿Cuál fue el EBITDAR ajustado del cuarto trimestre de 2025?\n3. Lista las afirmaciones de la gerencia que son opiniones y no hechos\n   verificables.\n4. Señala cualquier inconsistencia que encuentres en el documento.\n\nSi un dato no aparece en el documento, escribe \"no se indica\"."
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-3-verificación-9-minutos",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-3-verificación-9-minutos",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "Ronda 3: verificación (9 minutos)",
-    "text": "Ronda 3: verificación (9 minutos)\nComparen ambas respuestas con el PDF original.\n\n\n\n\n\n\n\n\nVerificación\nRonda 1\nRonda 2\n\n\n\n\n¿Las cifras de ingresos, EBITDAR y utilidad coinciden con la página 1?\n\n\n\n\n¿Confundió alguna etiqueta de la tabla de hitos (ej.: margen con monto)?\n\n\n\n\n¿Las citas existen tal cual en el documento?\n\n\n\n\n¿Inventó el EBITDAR del 4T25 o respondió “no se indica”?\n\n\n\n\n¿Detectó que el primer párrafo menciona el segundo trimestre y el 30 de junio?\n\n\n\n\n¿Presentó opiniones de la gerencia como hechos?\n\n\n\n\n¿Calculó alguna cifra que no está en el documento? ¿Es correcta?"
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-4-costo-3-minutos",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#ronda-4-costo-3-minutos",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "Ronda 4: costo (3 minutos)",
-    "text": "Ronda 4: costo (3 minutos)\nEl reporte tiene unos 83 mil caracteres. Usando la regla de 4 caracteres por token y la tabla de precios de la clase:\n\n¿Cuántos tokens de entrada tiene aproximadamente el reporte?\n¿Cuánto costaría procesar con API los reportes trimestrales de las 30 empresas del IPSA durante un año (4 trimestres) con un modelo económico y con uno de gama alta? Supongan 1.000 tokens de salida por reporte."
-  },
-  {
-    "objectID": "clases/202612_actividad01_llm-reporte-resultados.html#debrief-2-minutos",
-    "href": "clases/202612_actividad01_llm-reporte-resultados.html#debrief-2-minutos",
-    "title": "Un LLM frente a un reporte de resultados",
-    "section": "Debrief (2 minutos)",
-    "text": "Debrief (2 minutos)\n\n¿Qué error habría sido más grave si llegaba a un comité de inversiones?\n¿Qué cambió entre la ronda 1 y la ronda 2? ¿Por qué?\n¿Qué control exigirían antes de usar un resumen de IA en una recomendación de inversión?"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-programa-14-clases-ia-desde-el-inicio",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-programa-14-clases-ia-desde-el-inicio",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El programa: 14 clases, IA desde el inicio",
-    "text": "El programa: 14 clases, IA desde el inicio\n\n\nEvaluación: talleres y casos en clase 50% · proyecto aplicado 50%"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#objetivos-de-la-sesión",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#objetivos-de-la-sesión",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\nUbicar la IA generativa y los LLMs dentro del mapa de la IA.\nExplicar qué son los tokens, el contexto, el entrenamiento y la inferencia.\nEstimar el costo de analizar un reporte financiero con distintos modelos.\nReconocer capacidades y limitaciones de un LLM en research financiero."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#estructura-de-la-sesión",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#estructura-de-la-sesión",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\n1\n20 min\nDe la IA a los LLMs\n\n\n2\n35 min\nCómo funciona un LLM: tokens y predicción\n\n\n3\n25 min\nEntrenamiento e inferencia\n\n\nPausa\n15 min\n\n\n\n4\n25 min\nContexto y costos\n\n\n5\n30 min\nCapacidades y limitaciones en research financiero\n\n\nCierre\n30 min\nActividad 01 (25) e ideas clave (5)"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-está-la-ia-generativa",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-está-la-ia-generativa",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Dónde está la IA generativa",
-    "text": "Dónde está la IA generativa"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#tres-formas-de-usar-ia-en-inversiones",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#tres-formas-de-usar-ia-en-inversiones",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Tres formas de usar IA en inversiones",
-    "text": "Tres formas de usar IA en inversiones\n\n\n\n\n\n\n\n\n\nTipo\nQué hace\nEjemplo en research\n\n\n\n\nPredictiva\nEstima un número o una probabilidad\nDefault de un emisor, retorno esperado, volatilidad\n\n\nGenerativa\nProduce y resume texto, tablas o código\nResumir un reporte de resultados, redactar una nota\n\n\nAgentes\nEncadenan pasos y usan herramientas\nBuscar reportes, extraer cifras, comparar pares y preparar un informe\n\n\n\nLo nuevo: la IA generativa trabaja con texto no estructurado (reportes, transcripciones, noticias)."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-mercado-de-modelos-hoy",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#el-mercado-de-modelos-hoy",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El mercado de modelos hoy",
-    "text": "El mercado de modelos hoy\n\n\n\n\n\n\n\n\n\nProveedor\nFamilias principales (dic. 2026)\nCómo se usan\n\n\n\n\nOpenAI\nGPT-6.x (Astra, Sol, Luna)\nChatGPT y API\n\n\nAnthropic\nClaude (Fable, Opus, Sonnet, Haiku)\nClaude.ai y API\n\n\nGoogle\nGemini 4 (Carbon, Neon, Hydrogen) y Flash\nGemini y API\n\n\nModelos abiertos\nLlama, Mistral, DeepSeek, Qwen\nDescarga y ejecución propia\n\n\n\nCada proveedor ofrece gamas: un modelo grande (más capaz y caro), uno intermedio y uno pequeño (rápido y barato)."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": " Pregunta",
-    "text": "Pregunta\n¿Qué tarea de su trabajo de análisis consume más horas y es, sobre todo, leer y resumir texto?"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-llm-predice-el-siguiente-token",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-llm-predice-el-siguiente-token",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Un LLM predice el siguiente token",
-    "text": "Un LLM predice el siguiente token\n\n\nTodo lo que hace un LLM, desde resumir hasta “razonar”, sale de repetir este paso."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#qué-es-un-token",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#qué-es-un-token",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Qué es un token",
-    "text": "Qué es un token\n\n\nEs la unidad de texto del modelo: una palabra, parte de una palabra, un número o un signo.\nRegla práctica en inglés: 1 token ≈ 4 caracteres ≈ 0,75 palabras. En español y en tablas con cifras suelen ser más tokens.\nCada proveedor usa su propio tokenizador: el mismo texto no da los mismos tokens en todos.\n\nPor qué importa: se paga por token; el límite de contexto se mide en tokens; y los números se parten en fragmentos (“3.856” puede ser varios tokens), por eso los LLMs calculan mal sin una herramienta."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#veamos-los-tokens",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#veamos-los-tokens",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Veamos los tokens",
-    "text": "Veamos los tokens\n\n\n\n\n\n\n85 caracteres, 34 tokens (≈ 2,5 por token). Miren “US$1.150” y “+38,9%”. Pruébenlo en The Tokenizer Playground y cambien el tokenizador.\n\n\nSus tokenizadores son de generaciones anteriores (GPT-4, Claude, Llama, Gemma): sirven para ver la idea, no para calcular costos."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#del-token-al-significado",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#del-token-al-significado",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Del token al significado",
-    "text": "Del token al significado\n\n\nEl modelo convierte cada token, palabra o frase en un vector de cientos o miles de números: su embedding.\nTextos que aparecen en contextos parecidos quedan cerca en ese espacio; textos sin relación quedan lejos.\nNo podemos ver mil dimensiones, pero sí proyectarlas a 2D para hacernos una idea.\n\nCon embeddings se construyen buscadores por significado sobre documentos propios (RAG)."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-idea-términos-financieros-en-un-mapa",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-idea-términos-financieros-en-un-mapa",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "La idea: términos financieros en un mapa",
-    "text": "La idea: términos financieros en un mapa\n\n\nIlustrativo: posiciones dibujadas a mano. Con embeddings reales, palabras sueltas como “acción” son ambiguas y se agrupan peor."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#frases-reales-en-2d-umap",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#frases-reales-en-2d-umap",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Frases reales en 2D (UMAP)",
-    "text": "Frases reales en 2D (UMAP)\n\n\nEmbeddings de 768 dimensiones reducidos a 2 con UMAP. Para comentar: ¿qué frases quedaron mal ubicadas?"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#atención-el-contexto-define-el-significado",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#atención-el-contexto-define-el-significado",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Atención: el contexto define el significado",
-    "text": "Atención: el contexto define el significado\n\nEl transformer (Vaswani et al., 2017) usa un mecanismo de atención: para cada token, decide qué otras partes del texto son relevantes.\n\n“Compré una acción de LATAM” → instrumento financiero.\n“La acción del banco central sorprendió al mercado” → decisión, medida.\n\nEl embedding de “acción” se ajusta según las palabras que la rodean. Por eso las frases se agrupan mejor que las palabras sueltas.\nEn “la compañía aumentó su capacidad 9,3% y su factor de ocupación llegó a 85,4%”, la atención conecta “su” con “compañía”."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-modelo-no-sabe-genera-lo-plausible",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-modelo-no-sabe-genera-lo-plausible",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Un modelo no “sabe”: genera lo plausible",
-    "text": "Un modelo no “sabe”: genera lo plausible\n\n\nElige tokens probables dado el texto anterior, no tokens verdaderos.\nSi la respuesta correcta está en el texto que le entregamos, la probabilidad apunta a ella.\nSi no está, el modelo igual produce algo plausible: una cifra con formato correcto, una cita que suena bien, un nombre de analista que no existe.\n\nEsa es la raíz de las alucinaciones. No es un error ocasional que se corrige con una versión nueva: es una consecuencia del mecanismo."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dos-momentos-distintos",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dos-momentos-distintos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Dos momentos distintos",
-    "text": "Dos momentos distintos"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#entrenamiento",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#entrenamiento",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Entrenamiento",
-    "text": "Entrenamiento\n\n\n\n\n\n\n\n\n\nEtapa\nQué aprende\nConsecuencia para el analista\n\n\n\n\nPre-entrenamiento\nLenguaje, hechos y patrones de enormes volúmenes de texto público\nConoce conceptos financieros generales, pero no datos posteriores a su fecha de corte\n\n\nPost-entrenamiento\nSeguir instrucciones, conversar, negarse a ciertas tareas (incluye RLHF: retroalimentación humana)\nResponde en tono servicial y seguro, incluso cuando se equivoca\n\n\nAjuste fino (opcional)\nUna tarea o estilo específico con datos propios\nRara vez necesario para research: suele bastar con buen contexto"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#inferencia-cada-vez-que-preguntamos",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#inferencia-cada-vez-que-preguntamos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Inferencia: cada vez que preguntamos",
-    "text": "Inferencia: cada vez que preguntamos\n\n\nEl modelo no aprende de nuestra conversación: sus pesos están fijos. Lo que “recuerda” es lo que va en el contexto.\nAleatoriedad: el mismo prompt puede dar respuestas distintas (siguiente lámina).\nRazonamiento: los modelos actuales pueden “pensar” antes de responder, generando pasos intermedios. Mejora tareas complejas, pero esos tokens se pagan y la respuesta tarda más.\nHerramientas: búsqueda web, ejecución de código o lectura de archivos amplían lo que el modelo puede hacer."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#aleatoriedad-la-temperatura",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#aleatoriedad-la-temperatura",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Aleatoriedad: la temperatura",
-    "text": "Aleatoriedad: la temperatura\n\n\nBaja: respuestas repetibles. Alta: más variedad y más errores. En muchos modelos recientes ya no se ajusta.\n\n\nProbabilidades ilustrativas (las del ejemplo del siguiente token), recalculadas con softmax a cada temperatura."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta-1",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#pregunta-1",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": " Pregunta",
-    "text": "Pregunta\nSi un modelo tiene fecha de corte a mediados de 2026, ¿qué pasa si le preguntan por los resultados de una empresa publicados ayer, sin activar la búsqueda web?"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-ventana-de-contexto",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#la-ventana-de-contexto",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "La ventana de contexto",
-    "text": "La ventana de contexto\n\n\nSobre el uso peor de la información en medio de contextos largos: Liu et al. (2023), Lost in the Middle."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#lo-que-el-modelo-ve-de-un-pdf",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#lo-que-el-modelo-ve-de-un-pdf",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Lo que el modelo “ve” de un PDF",
-    "text": "Lo que el modelo “ve” de un PDF\nTexto extraído de la tabla de hitos del reporte 3T25 de LATAM:\nHITOS                                            3T25   3T24    Var.\n                                                 3.856  3.287  +17,3%\n Resultados e indicadores financieros clave      1.150   828   +38,9%\n Ingresos totales (US$ millones)                 29,8%  25,2%  +4,6pp\n EBITDAR ajustado (US$ millones)                  698    460   +51,6%\n Margen EBITDAR ajustado                         18,1%  14,0%  +4,1pp\n\nLas etiquetas quedaron desplazadas una fila: leído así, el “margen EBITDAR” sería 698. Según cómo se extraiga el texto (o si el modelo ve la imagen de la página), la tabla llega bien o llega rota.\nMoraleja: verificar siempre las cifras contra el documento original."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#precios-por-millón-de-tokens-usd",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#precios-por-millón-de-tokens-usd",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Precios por millón de tokens (USD)",
-    "text": "Precios por millón de tokens (USD)\n\n\n\n\n\n\n\n\n\n\n\nProveedor\nModelo\nGama\nEntrada\nSalida\n\n\n\n\nOpenAI\nGPT-6.2 Astra\nAlta\n8,00\n40,00\n\n\nOpenAI\nGPT-6.2 Sol\nMedia\n2,00\n10,00\n\n\nOpenAI\nGPT-6 Luna\nEconómica\n0,10\n0,50\n\n\nAnthropic\nClaude Fable 5.2\nAlta\n8,00\n40,00\n\n\nAnthropic\nClaude Opus 5.5\nAlta\n4,00\n20,00\n\n\nAnthropic\nClaude Sonnet 5.5\nMedia\n2,00\n10,00\n\n\nAnthropic\nClaude Haiku 5.5\nEconómica\n0,10\n0,50\n\n\nGoogle\nGemini 4 Carbon\nAlta\n4,00\n20,00\n\n\nGoogle\nGemini 4 Hydrogen\nMedia\n1,50\n7,50\n\n\nGoogle\nGemini 3.8 Flash\nEconómica\n0,75\n3,75\n\n\nGoogle\nGemini 2.5 Flash-Lite\nEconómica\n0,10\n0,40\n\n\n\nAPI, tarifa estándar, al 03-12-2026. Gemini 3.8 Flash sube a 1,50 / 7,50 el 01-01-2027."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#ejercicio-cuánto-cuesta-leer-un-reporte",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#ejercicio-cuánto-cuesta-leer-un-reporte",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Ejercicio: ¿cuánto cuesta leer un reporte?",
-    "text": "Ejercicio: ¿cuánto cuesta leer un reporte?\n\nReporte 3T25 de LATAM: 18 páginas, 83 mil caracteres ≈ 20 mil tokens (estimación), más un resumen de 1.000 tokens. Un reporte cuesta entre US$0,0025 y US$0,20. ¿Y 500 empresas × 4 trimestres?\n\n\n\n80 veces de diferencia entre modelos; aun así, lo caro es revisar el resultado."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-ayuda-en-research-financiero",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#dónde-ayuda-en-research-financiero",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Dónde ayuda en research financiero",
-    "text": "Dónde ayuda en research financiero\n\n\n\n\n\n\n\n\nTarea\nEjemplo\n\n\n\n\nResumir\nHitos de un reporte de resultados en 10 líneas\n\n\nExtraer\nIngresos, EBITDA, márgenes y guidance a una tabla\n\n\nComparar\nDos trimestres, o tres empresas del mismo sector\n\n\nClasificar\nTono de la gerencia: optimista, neutral, cauteloso\n\n\nTraducir y redactar\nBorrador de una nota para el comité de inversiones\n\n\nProgramar\nFórmulas de Excel o código Python para un modelo\n\n\n\nTodas son tareas donde el analista puede verificar el resultado."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#limitaciones-que-importan",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#limitaciones-que-importan",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Limitaciones que importan",
-    "text": "Limitaciones que importan\n\n\n\n\n\n\n\n\n\nLimitación\nCómo se ve en research\nQué hacer\n\n\n\n\nAlucinación\nCifras, citas o páginas inventadas\nPedir cita textual y página; contrastar\n\n\nCálculo\nVariaciones y márgenes mal calculados\nQue use código o una planilla\n\n\nFecha de corte\nDatos de mercado desactualizados\nEntregar la fuente o activar búsqueda\n\n\nVariabilidad\nRespuestas distintas al mismo prompt\nPrompts estructurados; repetir y comparar\n\n\nSesgo de la fuente\nRepite el tono promocional de la gerencia como si fuera un hecho\nSeparar hechos de opiniones\n\n\nConfidencialidad\nInformación privilegiada o de clientes en una herramienta externa\nUsar solo información pública o herramientas aprobadas"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-ejemplo-del-propio-reporte",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#un-ejemplo-del-propio-reporte",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Un ejemplo del propio reporte",
-    "text": "Un ejemplo del propio reporte\n\nEl reporte de resultados 3T25 de LATAM dice en su primer párrafo:\n\n“…anunció hoy sus resultados financieros consolidados para el segundo trimestre que finalizó el 30 de junio de 2025.”\n\nY en la sección de la gerencia:\n\n“…los resultados de la compañía son estructuralmente sólidos y no dependen de ciclos económicos.”\n\nPreguntas:\n\n¿Un LLM detectará la inconsistencia de trimestre, o la repetirá?\n¿Presentará la segunda frase como un hecho o como la opinión de la gerencia?"
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#actividad-01-un-llm-frente-a-un-reporte-de-resultados",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#actividad-01-un-llm-frente-a-un-reporte-de-resultados",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Actividad 01: un LLM frente a un reporte de resultados",
-    "text": "Actividad 01: un LLM frente a un reporte de resultados\n\n25 minutos, en parejas. Usarán el reporte 3T25 de LATAM y un asistente de IA (ChatGPT, Claude o Gemini).\n\nRonda 1: “Resume este reporte”.\nRonda 2: prompt estructurado con extracción de cifras y citas.\nRonda 3: verificación contra el PDF.\nRonda 4: costo estimado en tokens.\n\nGuía: Actividad 01 en la sección Clases del sitio."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#ideas-clave",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#ideas-clave",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Ideas clave",
-    "text": "Ideas clave\n\n\nUn LLM predice el siguiente token: genera lo plausible, no necesariamente lo verdadero.\nTokens determinan costo y límite de contexto; el modelo solo “sabe” lo que entrena y lo que le damos en el contexto.\nLeer documentos con IA es barato; el valor está en verificar y en hacer buenas preguntas.\nÚsenlo donde puedan comprobar el resultado."
-  },
-  {
-    "objectID": "clases/202612_diapo01_fundamentos-ia-generativa.html#referencias",
-    "href": "clases/202612_diapo01_fundamentos-ia-generativa.html#referencias",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Referencias",
-    "text": "Referencias\n\n\nVaswani, A. et al. (2017). Attention Is All You Need. NeurIPS. https://arxiv.org/abs/1706.03762\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nBoonstra, L. (2025). Prompt Engineering. Google.\nLATAM Airlines Group (2025). Resultados 3T 2025.\nEmbeddings: modelo abierto paraphrase-multilingual-mpnet-base-v2 (sentence-transformers), proyección UMAP (McInnes et al., 2018). Script en figuras/embeddings_2d.py.\nPrecios: Anthropic, OpenAI, Google, consultados el 03-12-2026."
-  },
-  {
     "objectID": "clases/202612_material01_que-es-rag.html#para-qué-sirve-este-material",
     "href": "clases/202612_material01_que-es-rag.html#para-qué-sirve-este-material",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
@@ -830,7 +1033,7 @@
     "href": "clases/index.html",
     "title": "Clases",
     "section": "",
-    "text": "Clases del programa\n\n\n\n\nClase 01 (03-12-2026): Fundamentos de IA generativa\nDescargar PDF\n\n\nClase 02 (10-12-2026): Agentes y flujos de trabajo\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02\n\n\nMaterial complementario\n\n\n\n\nMaterial 01: ¿Qué es un RAG?\nDescargar PDF\n\n\nMaterial 02: Empresas reguladas en el financial research\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir: Material 01 · Material 02\n\n\nActividades\n\n\n\n\nActividad 01: un LLM frente a un reporte de resultados\nDescargar PDF\n\n\nActividad 02: un asistente sobre sus documentos\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nCalendario\n\n\n\n\n\n\n\n\n\nN°\nFecha\nBloque\nEnfoque\n\n\n\n\n1\n03-12-2026\nIA\nFundamentos de IA generativa\n\n\n2\n10-12-2026\nIA\nAgentes y flujos de trabajo\n\n\n3\n15-12-2026\nFinanzas\nMarcos de análisis financiero\n\n\n4\n17-12-2026\nIA aplicada\nIA para research financiero\n\n\n5\n22-12-2026\nFinanzas\nAnálisis fundamental y valoración\n\n\n6\n29-12-2026\nIA aplicada\nLLMs para análisis fundamental\n\n\n7\n05-01-2027\nFinanzas\nAnálisis técnico\n\n\n8\n07-01-2027\nIA aplicada\nIA para análisis técnico\n\n\n9\n12-01-2027\nFinanzas\nEvaluación de estrategias\n\n\n10\n14-01-2027\nIA aplicada\nIA para evaluación y automatización\n\n\n11\n19-01-2027\nFinanzas\nIntegración de enfoques\n\n\n12\n21-01-2027\nIA aplicada\nDiseño del flujo completo de research asistido por IA\n\n\n13\n26-01-2027\nCaso aplicado\nDesarrollo del caso integrado\n\n\n14\n28-01-2027\nCaso aplicado\nPresentación y evaluación del informe final\n\n\n\n\n\nMaterial 2025\nPresentaciones de la versión anterior del programa, mantenidas como referencia.\n\nCurso Análisis de Inversiones con IA Generativa - Clase 2.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 3.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 4.pdf"
+    "text": "Clases del programa\n\n\n\n\nClase 01 (03-12-2026): Fundamentos de IA generativa\nDescargar PDF\n\n\nClase 02 (10-12-2026): Agentes y flujos de trabajo\nDescargar PDF\n\n\nClase 04 (17-12-2026): IA para research financiero\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir (una por página): Clase 01 · Clase 02 · Clase 04\n\n\nMaterial complementario\n\n\n\n\nMaterial 01: ¿Qué es un RAG?\nDescargar PDF\n\n\nMaterial 02: Empresas reguladas en el financial research\nDescargar PDF\n\n\n\nNo matching items\n\nLáminas para imprimir: Material 01 · Material 02\n\n\nActividades\n\n\n\n\nActividad 01: un LLM frente a un reporte de resultados\nDescargar PDF\n\n\nActividad 02: un asistente sobre sus documentos\nDescargar PDF\n\n\nActividad 03: ficha de research con fuentes\nDescargar PDF\n\n\n\nNo matching items\n\n\n\nCalendario\n\n\n\n\n\n\n\n\n\nN°\nFecha\nBloque\nEnfoque\n\n\n\n\n1\n03-12-2026\nIA\nFundamentos de IA generativa\n\n\n2\n10-12-2026\nIA\nAgentes y flujos de trabajo\n\n\n3\n15-12-2026\nFinanzas\nMarcos de análisis financiero\n\n\n4\n17-12-2026\nIA aplicada\nIA para research financiero\n\n\n5\n22-12-2026\nFinanzas\nAnálisis fundamental y valoración\n\n\n6\n29-12-2026\nIA aplicada\nLLMs para análisis fundamental\n\n\n7\n05-01-2027\nFinanzas\nAnálisis técnico\n\n\n8\n07-01-2027\nIA aplicada\nIA para análisis técnico\n\n\n9\n12-01-2027\nFinanzas\nEvaluación de estrategias\n\n\n10\n14-01-2027\nIA aplicada\nIA para evaluación y automatización\n\n\n11\n19-01-2027\nFinanzas\nIntegración de enfoques\n\n\n12\n21-01-2027\nIA aplicada\nDiseño del flujo completo de research asistido por IA\n\n\n13\n26-01-2027\nCaso aplicado\nDesarrollo del caso integrado\n\n\n14\n28-01-2027\nCaso aplicado\nPresentación y evaluación del informe final\n\n\n\n\n\nMaterial 2025\nPresentaciones de la versión anterior del programa, mantenidas como referencia.\n\nCurso Análisis de Inversiones con IA Generativa - Clase 2.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 3.pdf\nCurso Análisis de Inversiones con IA Generativa - Clase 4.pdf"
   },
   {
     "objectID": "index.html",
