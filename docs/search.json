@@ -35,11 +35,25 @@
     "text": "Contacto\nSebastián Egaña Santibáñez Profesor del programa\n\n📧 segana@fen.uchile.cl\n💼 LinkedIn\n💻 Página Web\n🐈 Github\n\nFelipe Torres Fernández Profesor del programa\n\n📧 ftorres@fen.uchile.cl"
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Dónde estamos",
+    "text": "Dónde estamos"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Objetivos de la sesión",
+    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nReconocer las partes de un agente, sus riesgos y sus costos."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#estructura-de-la-sesión",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#estructura-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\n1\n15 min\nDe chatbot a agente\n\n\n2\n30 min\nPrompting para research\n\n\n3\n20 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n40 min\nConocimiento y RAG\n\n\n5\n25 min\nAgentes: anatomía, costos y riesgos\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nAl final hay un anexo con material complementario, temas para profundizar y las siglas usadas."
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nEstructura de la sesión\n\n\n1\n15 min\nDe chatbot a agente\n\n\n2\n30 min\nPrompting para research\n\n\n3\n20 min\nAPIs y herramientas\n\n\nPausa\n15 min\n\n\n\n4\n40 min\nMemoria y RAG\n\n\n5\n25 min\nAgentes y flujos en n8n\n\n\nCierre\n30 min\nActividad 02 (20), conversación (5) e ideas clave (5)\n\n\n\nAl final hay un anexo con temas para profundizar y las siglas usadas."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuatro-niveles-de-autonomía",
@@ -47,6 +61,13 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Cuatro niveles de autonomía",
     "text": "Cuatro niveles de autonomía\n\n\nLa pregunta clave no es “¿usa IA?”, sino ¿quién decide el siguiente paso? (LLM: modelo de lenguaje, como ChatGPT, Claude o Gemini.)"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "La diferencia en una tabla",
+    "text": "La diferencia en una tabla\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\nHerramientas\nDecide pasos\nEjemplo en research\n\n\n\n\nAutomatización\nNo\nFijas\nNo\nGuardar cada reporte nuevo en una carpeta\n\n\nAutomatización con IA\nSí\nFijas\nNo\nReporte nuevo → LLM extrae 8 cifras → planilla\n\n\nAsistente\nSí\nPocas\nEn parte\nChat que responde sobre los reportes de LATAM\n\n\nAgente\nSí\nSí\nSí\n“Compara LATAM con sus pares y prepara un informe”\n\n\n\n\n\nEn finanzas, hoy la mayor parte del valor está en el segundo nivel: flujos predecibles, auditables y baratos."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-buen-prompt",
@@ -63,6 +84,34 @@
     "text": "Antes y después\n\n\nAntes\nAnaliza el reporte de LATAM.\n\nRespuesta larga, genérica y sin fuentes. Imposible de verificar.\n\n\nDespués\nEres analista de renta variable.\nCon el reporte 3T25 adjunto:\n1. Extrae ingresos, EBITDAR ajustado,\n   margen y utilidad neta, con su\n   variación interanual.\n2. Para cada cifra, cita la página.\n3. Separa hechos de opiniones de la\n   gerencia.\nEntrega una tabla. Si un dato no está,\nescribe \"no informado\". No calcules\nnada que el reporte no muestre."
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Técnicas que sirven en finanzas",
+    "text": "Técnicas que sirven en finanzas\n\n\nEjemplos (few-shot): muestre una o dos filas de la tabla que espera; el modelo copia el formato.\nPasos explícitos: “primero extrae, después compara, al final concluye”.\nSalida estructurada: JSON o tabla con columnas fijas si el resultado va a otra herramienta.\nCitas obligatorias: página o frase textual por cifra. Sin cita, no se usa.\nPermiso para decir “no sé”: reduce las cifras inventadas.\nIterar: probar con varios reportes y guardar las versiones que funcionan."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Salida estructurada: del texto a los datos",
+    "text": "Salida estructurada: del texto a los datos\n\n\n\nPedimos al modelo que responda solo con este formato:\n\nSe puede cargar directo en una planilla o en Python.\nSe puede validar: si falta un campo, se rechaza.\nnull en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.\n\n\n\n{\n  \"empresa\": \"LATAM Airlines Group\",\n  \"periodo\": \"3T25\",\n  \"moneda\": \"USD millones\",\n  \"ingresos\": 3856,\n  \"ebitdar_ajustado\": 1150,\n  \"margen_ebitdar\": 0.298,\n  \"utilidad_neta\": 379,\n  \"guidance_ebitdar_2025\": [4000, 4100],\n  \"ebitdar_4t25\": null,\n  \"paginas\": [1, 2, 7]\n}"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El prompt de sistema",
+    "text": "El prompt de sistema\n\nEs la instrucción permanente que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:\n\n\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos entregados. Si algo no está\nen ellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\n\nObjetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,\nsin detalles innecesarios.\n\n\nLo usaremos en la Actividad 02."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Por qué importan las herramientas",
+    "text": "Por qué importan las herramientas\n\n\n\n\n\n\n\n\nEl LLM solo…\nCon una herramienta…\n\n\n\n\nCalcula mal márgenes y variaciones\nUsa una calculadora o ejecuta código\n\n\nNo conoce precios de hoy\nConsulta una API de mercado\n\n\nNo ve sus planillas\nLee y escribe en Google Sheets o Excel\n\n\nNo sabe lo que pasó ayer\nHace una búsqueda web\n\n\nNo conoce sus documentos internos\nBusca en ellos (RAG, bloque 4)\n\n\n\n\n\nEstándares como el Model Context Protocol (MCP) permiten escribir una herramienta una vez y usarla en varios asistentes."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#qué-es-una-api",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
@@ -77,11 +126,25 @@
     "text": "Cómo un modelo usa herramientas"
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo se describe una herramienta",
+    "text": "Cómo se describe una herramienta\n\n\n\n{\n  \"name\": \"precio_accion\",\n  \"description\": \"Entrega el último precio y la\n    variación en el año de una acción chilena.\n    Úsala cuando pregunten por cotizaciones.\",\n  \"input_schema\": {\n    \"type\": \"object\",\n    \"properties\": {\n      \"ticker\": {\n        \"type\": \"string\",\n        \"description\": \"Nemotécnico en la Bolsa\n          de Santiago, por ejemplo LTM\"\n      }\n    },\n    \"required\": [\"ticker\"]\n  }\n}\n\n\n\n\nNombre y descripción: el modelo decide cuándo usarla leyendo esto.\nParámetros: qué datos debe entregar el modelo.\nLa aplicación ejecuta y devuelve el resultado.\nEstándares como MCP permiten usar una herramienta en varios asistentes."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Memoria: lo que el modelo recuerda",
+    "text": "Memoria: lo que el modelo recuerda\n\n\nEl modelo no recuerda nada entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).\nMemoria de corto plazo: los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.\nMemoria de largo plazo: notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.\nResumen: cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.\n\nToda “memoria” es, al final, texto que vuelve a entrar en el contexto."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#tres-formas-de-darle-conocimiento",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#tres-formas-de-darle-conocimiento",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Tres formas de darle conocimiento",
-    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG (búsqueda + generación)\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG. La “memoria” de un asistente funciona igual: es texto que vuelve a entrar en el contexto."
+    "text": "Tres formas de darle conocimiento\n\n\n\n\n\n\n\n\n\n\n\nCómo funciona\nBueno para\nLímite\n\n\n\n\nPegar en el contexto\nSe adjunta el documento completo\nUno o pocos reportes\nCosto y tamaño de la ventana; se pierde lo del medio\n\n\nRAG (búsqueda + generación)\nSe buscan solo los fragmentos relevantes y se adjuntan\nMuchos documentos que cambian\nSi la búsqueda falla, la respuesta falla\n\n\nAjuste fino\nSe reentrena el modelo con ejemplos\nEstilo o formato muy específico\nCaro, lento y no sirve para datos que cambian\n\n\n\n\n\nPara reportes que llegan cada trimestre, la respuesta habitual es RAG."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-buscar-antes-de-responder",
@@ -89,6 +152,13 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "RAG: buscar antes de responder",
     "text": "RAG: buscar antes de responder\n\n\nRetrieval-Augmented Generation: generación aumentada con recuperación. Usa los embeddings de la clase 01."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Fragmentos: tamaño y traslape",
+    "text": "Fragmentos: tamaño y traslape\n\n\nLos documentos se cortan en fragmentos (chunks), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…\nMás grandes: más contexto, pero más tokens y búsquedas menos precisas. Más chicos: búsqueda precisa, pero las ideas quedan partidas.\nEl traslape evita cortar una frase justo en la cifra importante.\nMetadatos: empresa, trimestre y página junto a cada fragmento, para filtrar (“solo 3T25”) y citar.\nTablas: al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros."
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#rag-real-con-los-reportes-de-latam",
@@ -105,11 +175,32 @@
     "text": "Qué encontró la búsqueda\n\n\n\n\n\n\n\n\n\n\n\n\n\nPregunta\n1.°\n2.°\n3.°\n4.°\n5.°\nQué pasó\n\n\n\n\nP1. ¿Margen EBITDAR ajustado del 3T25?\n3T25 p.10 0,68\n2T25 p.15 0,64\n3T25 p.11 0,63\n2T25 p.10 0,63\n3T25 p.2 0,61\nEl 29,8% solo está en el 1.°, perdido en el estado de resultados. El 2.° y el 4.° son otro trimestre. La tabla de hitos (3T25 p.1), donde se lee fácil, no aparece\n\n\nP2. ¿Cuánto distribuyó LATAM a sus accionistas?\n2T25 p.1 0,66\n3T25 p.5 0,62\n2T25 p.5 0,59\n2T25 p.2 0,58\n3T25 p.1 0,58\nEl 1.° y el 3.° dan US$445 millones del 2T25; el 3T25 aparece mezclado. La pregunta no dijo qué trimestre\n\n\nP3. ¿Cuál será el EBITDAR del 4T25?\n3T25 p.10 0,63\n2T25 p.15 0,62\n2T25 p.10 0,61\n3T25 p.2 0,61\n3T25 p.15 0,60\nNo hay respuesta. Lo más cercano es el guidance anual 2025 (4.°). Puntajes casi iguales a los de P1\n\n\n\nReporte, página y similitud coseno de los 5 fragmentos más parecidos. En negrita, los que traen información útil para responder.\n\n\nLa búsqueda siempre devuelve algo: el prompt debe permitir decir “no está”."
   },
   {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Cómo mejorar un RAG financiero",
+    "text": "Cómo mejorar un RAG financiero\n\n\nFiltrar por metadatos antes de buscar: empresa, trimestre, tipo de documento.\nTratar las tablas aparte: extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.\nBúsqueda híbrida: similitud semántica + palabras exactas (“EBITDAR”, “3T25”).\nMás fragmentos y reordenar: traer 20, pedirle a un modelo que elija los 5 mejores.\nExigir citas y permitir “no tengo información suficiente”.\nEvaluar: una lista de 20 preguntas con su respuesta correcta, para medir cada cambio."
+  },
+  {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-agente",
     "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#anatomía-de-un-agente",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Anatomía de un agente",
     "text": "Anatomía de un agente"
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "n8n: flujos sin programar (casi)",
+    "text": "n8n: flujos sin programar (casi)\n\n\n\n\n\n\nAutomatización visual: cada caja es un paso (nodo).\nEste flujo indexa cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).\nUn segundo flujo, el agente, responde preguntas usando esa base."
+  },
+  {
+    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
+    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "El agente RAG en n8n, paso a paso",
+    "text": "El agente RAG en n8n, paso a paso\n\n\n\n\n\n\n\n\n\nNodo\nQué se configura\nLo que vimos hoy\n\n\n\n\nDisparador\nChat, correo, horario\nBloque 1\n\n\nAI Agent\nPrompt de sistema\nBloque 2\n\n\nModelo\nProveedor y modelo (por API)\nBloque 3 y clase 01\n\n\nMemoria\nÚltimos n mensajes\nBloque 4\n\n\nHerramienta: buscar en la base vectorial\nDescripción: “reportes trimestrales de LATAM…”\nBloque 4 (RAG)\n\n\nHerramienta: calculadora\nPara márgenes y variaciones\nBloque 3"
   },
   {
     "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cuánto-cuesta-un-agente",
@@ -159,97 +250,6 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Siglas y términos",
     "text": "Siglas y términos\n\n\n\n\n\n\n\n\nSigla\nSignificado\n\n\n\n\n2T25, 3T25, 4T25\nSegundo, tercer y cuarto trimestre de 2025\n\n\nAPI\nApplication programming interface: interfaz para que un programa use otro\n\n\nCLP\nPeso chileno\n\n\nCMF\nComisión para el Mercado Financiero\n\n\nEBITDAR\nResultado antes de intereses, impuestos, depreciación, amortización y arriendos\n\n\nGuidance\nProyección que la gerencia publica para el año (por ejemplo, EBITDAR esperado)\n\n\nJSON\nJavaScript Object Notation: formato de texto para datos estructurados\n\n\nLLM\nLarge language model: modelo de lenguaje\n\n\nLTM\nNemotécnico de LATAM Airlines Group en la Bolsa de Santiago\n\n\nMCP\nModel Context Protocol: estándar para conectar asistentes con herramientas y datos\n\n\nRAG\nRetrieval-augmented generation: generación aumentada con recuperación\n\n\nUMAP\nUniform Manifold Approximation and Projection: técnica de reducción de dimensiones"
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#dónde-estamos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Dónde estamos",
-    "text": "Dónde estamos"
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#objetivos-de-la-sesión",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Objetivos de la sesión",
-    "text": "Objetivos de la sesión\nAl terminar, podrán:\n\n\nDistinguir una automatización, un asistente y un agente.\nEscribir prompts estructurados y verificables para research.\nExplicar cómo un modelo usa herramientas a través de una API.\nDescribir cómo funciona RAG y dónde falla.\nReconocer las partes de un agente, sus riesgos y sus costos."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#la-diferencia-en-una-tabla",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "La diferencia en una tabla",
-    "text": "La diferencia en una tabla\n\n\n\n\n\n\n\n\n\n\n\n\nLLM\nHerramientas\nDecide pasos\nEjemplo en research\n\n\n\n\nAutomatización\nNo\nFijas\nNo\nGuardar cada reporte nuevo en una carpeta\n\n\nAutomatización con IA\nSí\nFijas\nNo\nReporte nuevo → LLM extrae 8 cifras → planilla\n\n\nAsistente\nSí\nPocas\nEn parte\nChat que responde sobre los reportes de LATAM\n\n\nAgente\nSí\nSí\nSí\n“Compara LATAM con sus pares y prepara un informe”\n\n\n\n\n\nEn finanzas, hoy la mayor parte del valor está en el segundo nivel: flujos predecibles, auditables y baratos."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#técnicas-que-sirven-en-finanzas",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Técnicas que sirven en finanzas",
-    "text": "Técnicas que sirven en finanzas\n\n\nEjemplos (few-shot): muestre una o dos filas de la tabla que espera; el modelo copia el formato.\nPasos explícitos: “primero extrae, después compara, al final concluye”.\nSalida estructurada: JSON o tabla con columnas fijas si el resultado va a otra herramienta.\nCitas obligatorias: página o frase textual por cifra. Sin cita, no se usa.\nPermiso para decir “no sé”: reduce las cifras inventadas.\nIterar: probar con varios reportes y guardar las versiones que funcionan."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#salida-estructurada-del-texto-a-los-datos",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Salida estructurada: del texto a los datos",
-    "text": "Salida estructurada: del texto a los datos\n\n\n\nPedimos al modelo que responda solo con este formato:\n\nSe puede cargar directo en una planilla o en Python.\nSe puede validar: si falta un campo, se rechaza.\nnull en vez de inventar: el reporte trae el guidance anual, pero no el 4T25.\n\n\n\n{\n  \"empresa\": \"LATAM Airlines Group\",\n  \"periodo\": \"3T25\",\n  \"moneda\": \"USD millones\",\n  \"ingresos\": 3856,\n  \"ebitdar_ajustado\": 1150,\n  \"margen_ebitdar\": 0.298,\n  \"utilidad_neta\": 379,\n  \"guidance_ebitdar_2025\": [4000, 4100],\n  \"ebitdar_4t25\": null,\n  \"paginas\": [1, 2, 7]\n}"
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-prompt-de-sistema",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El prompt de sistema",
-    "text": "El prompt de sistema\n\nEs la instrucción permanente que va antes de cada conversación: define quién es el asistente y sus reglas. Ejemplo para un asistente de reportes:\n\n\nEres un asistente especializado en los reportes trimestrales de LATAM Airlines.\nResponde solo con información de los documentos entregados. Si algo no está\nen ellos, o no es claro, dilo explícitamente: \"no tengo información suficiente\".\n\nFormato de respuesta:\n- Breve y directa.\n- Cifras específicas cuando existan, con unidad y periodo.\n- Indica siempre de qué reporte trimestral y de qué página viene cada dato.\n\nObjetivo: dar respuestas rápidas y confiables sobre los resultados trimestrales,\nsin detalles innecesarios.\n\n\nLo usaremos en la Actividad 02."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-se-describe-una-herramienta",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Cómo se describe una herramienta",
-    "text": "Cómo se describe una herramienta\n\n\n\n{\n  \"name\": \"precio_accion\",\n  \"description\": \"Entrega el último precio y la\n    variación en el año de una acción chilena.\n    Úsala cuando pregunten por cotizaciones.\",\n  \"input_schema\": {\n    \"type\": \"object\",\n    \"properties\": {\n      \"ticker\": {\n        \"type\": \"string\",\n        \"description\": \"Nemotécnico en la Bolsa\n          de Santiago, por ejemplo LTM\"\n      }\n    },\n    \"required\": [\"ticker\"]\n  }\n}\n\n\n\n\nNombre y descripción: el modelo decide cuándo usarla leyendo esto.\nParámetros: qué datos debe entregar el modelo.\nLa aplicación ejecuta y devuelve el resultado.\nEstándares como MCP permiten usar una herramienta en varios asistentes."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#memoria-lo-que-el-modelo-recuerda",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Memoria: lo que el modelo recuerda",
-    "text": "Memoria: lo que el modelo recuerda\n\n\nEl modelo no recuerda nada entre llamadas: cada vez se le reenvía la conversación completa (clase 01: contexto).\nMemoria de corto plazo: los últimos mensajes de la conversación. Se pierde al cerrar o al superar la ventana.\nMemoria de largo plazo: notas que la aplicación guarda (preferencias, decisiones) y vuelve a poner en el contexto cuando sirven.\nResumen: cuando la conversación crece, se reemplazan los mensajes antiguos por un resumen. Más barato, pero se pierden detalles.\n\nToda “memoria” es, al final, texto que vuelve a entrar en el contexto."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#fragmentos-tamaño-y-traslape",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Fragmentos: tamaño y traslape",
-    "text": "Fragmentos: tamaño y traslape\n\n\nLos documentos se cortan en fragmentos (chunks), por ejemplo de 800 caracteres con 100 de traslape: 0–800, 700–1.500, 1.400–2.200…\nMás grandes: más contexto, pero más tokens y búsquedas menos precisas. Más chicos: búsqueda precisa, pero las ideas quedan partidas.\nEl traslape evita cortar una frase justo en la cifra importante.\nMetadatos: empresa, trimestre y página junto a cada fragmento, para filtrar (“solo 3T25”) y citar.\nTablas: al cortarlas, los títulos quedan lejos de las cifras. Es la debilidad típica con reportes financieros."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#cómo-mejorar-un-rag-financiero",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Cómo mejorar un RAG financiero",
-    "text": "Cómo mejorar un RAG financiero\n\n\nFiltrar por metadatos antes de buscar: empresa, trimestre, tipo de documento.\nTratar las tablas aparte: extraerlas como tablas (o con un modelo que lea la página como imagen) en vez de cortarlas como texto.\nBúsqueda híbrida: similitud semántica + palabras exactas (“EBITDAR”, “3T25”).\nMás fragmentos y reordenar: traer 20, pedirle a un modelo que elija los 5 mejores.\nExigir citas y permitir “no tengo información suficiente”.\nEvaluar: una lista de 20 preguntas con su respuesta correcta, para medir cada cambio."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#n8n-flujos-sin-programar-casi",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "n8n: flujos sin programar (casi)",
-    "text": "n8n: flujos sin programar (casi)\n\n\n\n\n\n\nAutomatización visual: cada caja es un paso (nodo).\nEste flujo indexa cada reporte que se sube a Google Drive: lo corta, calcula embeddings y lo guarda en una base vectorial (Pinecone).\nUn segundo flujo, el agente, responde preguntas usando esa base."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#por-qué-importan-las-herramientas",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Por qué importan las herramientas",
-    "text": "Por qué importan las herramientas\n\n\n\n\n\n\n\n\nEl LLM solo…\nCon una herramienta…\n\n\n\n\nCalcula mal márgenes y variaciones\nUsa una calculadora o ejecuta código\n\n\nNo conoce precios de hoy\nConsulta una API de mercado\n\n\nNo ve sus planillas\nLee y escribe en Google Sheets o Excel\n\n\nNo sabe lo que pasó ayer\nHace una búsqueda web\n\n\nNo conoce sus documentos internos\nBusca en ellos (RAG, bloque 4)\n\n\n\n\n\nEstándares como el Model Context Protocol (MCP) permiten escribir una herramienta una vez y usarla en varios asistentes."
-  },
-  {
-    "objectID": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
-    "href": "clases/202612_diapo02_agentes-flujos-trabajo.html#el-agente-rag-en-n8n-paso-a-paso",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "El agente RAG en n8n, paso a paso",
-    "text": "El agente RAG en n8n, paso a paso\n\n\n\n\n\n\n\n\n\nNodo\nQué se configura\nLo que vimos hoy\n\n\n\n\nDisparador\nChat, correo, horario\nBloque 1\n\n\nAI Agent\nPrompt de sistema\nBloque 2\n\n\nModelo\nProveedor y modelo (por API)\nBloque 3 y clase 01\n\n\nMemoria\nÚltimos n mensajes\nBloque 4\n\n\nHerramienta: buscar en la base vectorial\nDescripción: “reportes trimestrales de LATAM…”\nBloque 4 (RAG)\n\n\nHerramienta: calculadora\nPara márgenes y variaciones\nBloque 3"
   },
   {
     "objectID": "clases/202612_actividad02_asistente-documentos.html",
