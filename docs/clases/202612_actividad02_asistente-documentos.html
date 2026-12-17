@@ -168,17 +168,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="ronda-1-armar-el-asistente-7-minutos" class="level2">
 <h2 class="anchored" data-anchor-id="ronda-1-armar-el-asistente-7-minutos">Ronda 1: armar el asistente (7 minutos)</h2>
-<p><strong>Paso 1. Crear el cuaderno.</strong> Entren a NotebookLM con su cuenta Google y creen un cuaderno nuevo. Pónganle un nombre que <strong>no tenga relación con los reportes</strong>, por ejemplo <em>Cuaderno Zeta – pareja 3</em>. Lo usaremos en el paso 3.</p>
+<p><strong>Paso 1. Crear el cuaderno.</strong> Entren a NotebookLM con su cuenta Google y hagan clic en <strong>+ Crear notebook</strong> (arriba a la derecha). Hagan clic en el título del cuaderno (arriba a la izquierda) y pónganle un nombre que <strong>no tenga relación con los reportes</strong>, por ejemplo <em>Cuaderno Zeta – pareja 3</em>. Lo usaremos en el paso 2.</p>
 <blockquote class="blockquote">
-<p><strong>Control:</strong> ven un cuaderno vacío, con un panel de <strong>fuentes</strong> y un panel de <strong>chat</strong>.</p>
+<p><strong>Control:</strong> a la izquierda está el panel <strong>Fuentes</strong>, con los botones <strong>+ Fuentes</strong> y <strong>+ Nota</strong>; al centro, el chat, con el nombre del cuaderno y “0 fuentes”.</p>
 </blockquote>
-<p><strong>Paso 2. Cargar los reportes.</strong> Usen la opción para agregar fuentes y suban los <strong>dos PDF</strong> desde su computador. Esperen a que terminen de procesarse.</p>
+<p><strong>Paso 2. ¿Qué ve el modelo?</strong> Todavía sin cargar nada, pregunten en el chat: <em>“¿Cómo se llama este cuaderno?”</em></p>
 <blockquote class="blockquote">
-<p><strong>Control:</strong> el panel de fuentes muestra los dos reportes, <strong>ambos marcados</strong>. Una fuente desmarcada no se usa para responder.</p>
+<p><strong>Control:</strong> anoten la respuesta. En nuestra prueba (17-12-2026), NotebookLM respondió el nombre exacto: el título <strong>sí entra</strong> a su contexto, junto con las fuentes marcadas, las instrucciones y la conversación. Todo lo que entra al contexto puede influir en la respuesta: un título engañoso (por ejemplo, <em>LATAM 2T25</em> en un cuaderno con el reporte 3T25) también. Fíjense además en que, sin fuentes, ofrece <strong>investigar en la web</strong>: eso es justamente lo que no queremos.</p>
 </blockquote>
-<p><strong>Paso 3. ¿Qué ve el modelo?</strong> Antes de darle instrucciones, pregunten en el chat: <em>“¿Cómo se llama este cuaderno?”</em></p>
+<p><strong>Paso 3. Cargar los reportes.</strong> Hagan clic en <strong>+ Fuentes</strong> (o arrastren los archivos al panel) y suban los <strong>dos PDF</strong> desde su computador. Esperen a que terminen de procesarse. <strong>No usen</strong> el cuadro <em>Buscar nuevas fuentes en la Web</em>: agregaría páginas que no controlamos.</p>
 <blockquote class="blockquote">
-<p><strong>Control:</strong> anoten la respuesta. Si dice el nombre exacto que pusieron, el título <strong>entra</strong> a su contexto. Si dice que no sabe, o inventa un nombre a partir de los reportes (por ejemplo, “Resultados de LATAM 2025”), el título <strong>no entra</strong>: el modelo solo sabe lo que está en su contexto, que son las fuentes marcadas, las instrucciones y la conversación. Por eso las reglas van en las instrucciones del paso 4, no en el nombre del cuaderno.</p>
+<p><strong>Control:</strong> el panel Fuentes muestra los dos reportes, <strong>ambos marcados</strong>, y bajo el nombre del cuaderno dice “2 fuentes”. Una fuente desmarcada no se usa para responder.</p>
 </blockquote>
 <p><strong>Paso 4. Escribir las instrucciones permanentes.</strong> Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo <strong>personalizado</strong> y peguen este prompt de sistema:</p>
 <pre class="text"><code>Eres un asistente especializado en los reportes trimestrales de LATAM Airlines.
@@ -195,13 +195,13 @@ Formato de respuesta:
 <li><em>“Si un dato es un cálculo tuyo y no aparece en el reporte, dilo y muestra el cálculo.”</em></li>
 <li><em>“Distingue márgenes (%) de montos (US$ millones) y trimestre de acumulado del año.”</em></li>
 </ul>
-<p>Guarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas.</p>
+<p>Guarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas. Si no encuentran la configuración, peguen el prompt como <strong>primer mensaje</strong> del chat y pidan que lo siga en toda la conversación.</p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.</p>
 </blockquote>
 <p><strong>Paso 5. Prueba rápida.</strong> En el chat escriban: <em>“¿Qué documentos tienes y qué periodo cubre cada uno?”</em></p>
 <blockquote class="blockquote">
-<p><strong>Control:</strong> responde que hay <strong>dos</strong> reportes, uno del <strong>2T25</strong> (al 30 de junio) y otro del <strong>3T25</strong> (al 30 de septiembre), y su respuesta trae <strong>marcas de cita</strong>, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 2.</p>
+<p><strong>Control:</strong> responde que hay <strong>dos</strong> reportes, uno del <strong>2T25</strong> (al 30 de junio) y otro del <strong>3T25</strong> (al 30 de septiembre), y su respuesta trae <strong>marcas de cita</strong>, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 3.</p>
 </blockquote>
 </section>
 <section id="ronda-2-cinco-preguntas-6-minutos" class="level2">
@@ -214,7 +214,7 @@ Formato de respuesta:
 <li>¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?</li>
 <li>¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?</li>
 </ol>
-<p><strong>Paso 7. Guardar cada respuesta.</strong> Después de cada respuesta, guárdenla como <strong>nota</strong> del cuaderno (o cópienla a un documento). La necesitarán en la ronda 3.</p>
+<p><strong>Paso 7. Guardar cada respuesta.</strong> Después de cada respuesta, hagan clic en <strong>Guardar en una nota</strong> (bajo la respuesta) o cópienla a un documento. La necesitarán en la ronda 3.</p>
 <blockquote class="blockquote">
 <p><strong>Control:</strong> tienen cinco respuestas guardadas.</p>
 </blockquote>

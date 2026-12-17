@@ -30,17 +30,17 @@ Descarguen los dos reportes a su computador:
 
 ## Ronda 1: armar el asistente (7 minutos)
 
-**Paso 1. Crear el cuaderno.** Entren a NotebookLM con su cuenta Google y creen un cuaderno nuevo. Pónganle un nombre que **no tenga relación con los reportes**, por ejemplo *Cuaderno Zeta – pareja 3*. Lo usaremos en el paso 3.
+**Paso 1. Crear el cuaderno.** Entren a NotebookLM con su cuenta Google y hagan clic en **+ Crear notebook** (arriba a la derecha). Hagan clic en el título del cuaderno (arriba a la izquierda) y pónganle un nombre que **no tenga relación con los reportes**, por ejemplo *Cuaderno Zeta – pareja 3*. Lo usaremos en el paso 2.
 
-> **Control:** ven un cuaderno vacío, con un panel de **fuentes** y un panel de **chat**.
+> **Control:** a la izquierda está el panel **Fuentes**, con los botones **+ Fuentes** y **+ Nota**; al centro, el chat, con el nombre del cuaderno y "0 fuentes".
 
-**Paso 2. Cargar los reportes.** Usen la opción para agregar fuentes y suban los **dos PDF** desde su computador. Esperen a que terminen de procesarse.
+**Paso 2. ¿Qué ve el modelo?** Todavía sin cargar nada, pregunten en el chat: *"¿Cómo se llama este cuaderno?"*
 
-> **Control:** el panel de fuentes muestra los dos reportes, **ambos marcados**. Una fuente desmarcada no se usa para responder.
+> **Control:** anoten la respuesta. En nuestra prueba (17-12-2026), NotebookLM respondió el nombre exacto: el título **sí entra** a su contexto, junto con las fuentes marcadas, las instrucciones y la conversación. Todo lo que entra al contexto puede influir en la respuesta: un título engañoso (por ejemplo, *LATAM 2T25* en un cuaderno con el reporte 3T25) también. Fíjense además en que, sin fuentes, ofrece **investigar en la web**: eso es justamente lo que no queremos.
 
-**Paso 3. ¿Qué ve el modelo?** Antes de darle instrucciones, pregunten en el chat: *"¿Cómo se llama este cuaderno?"*
+**Paso 3. Cargar los reportes.** Hagan clic en **+ Fuentes** (o arrastren los archivos al panel) y suban los **dos PDF** desde su computador. Esperen a que terminen de procesarse. **No usen** el cuadro *Buscar nuevas fuentes en la Web*: agregaría páginas que no controlamos.
 
-> **Control:** anoten la respuesta. Si dice el nombre exacto que pusieron, el título **entra** a su contexto. Si dice que no sabe, o inventa un nombre a partir de los reportes (por ejemplo, "Resultados de LATAM 2025"), el título **no entra**: el modelo solo sabe lo que está en su contexto, que son las fuentes marcadas, las instrucciones y la conversación. Por eso las reglas van en las instrucciones del paso 4, no en el nombre del cuaderno.
+> **Control:** el panel Fuentes muestra los dos reportes, **ambos marcados**, y bajo el nombre del cuaderno dice "2 fuentes". Una fuente desmarcada no se usa para responder.
 
 **Paso 4. Escribir las instrucciones permanentes.** Abran la configuración del chat (el ícono de ajustes del panel de chat), elijan el estilo **personalizado** y peguen este prompt de sistema:
 
@@ -61,13 +61,13 @@ Agreguen al final **dos reglas propias**. Algunas ideas:
 - *"Si un dato es un cálculo tuyo y no aparece en el reporte, dilo y muestra el cálculo."*
 - *"Distingue márgenes (%) de montos (US\$ millones) y trimestre de acumulado del año."*
 
-Guarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas.
+Guarden la configuración. Si el campo tiene un límite de caracteres, acorten el prompt sin perder las reglas. Si no encuentran la configuración, peguen el prompt como **primer mensaje** del chat y pidan que lo siga en toda la conversación.
 
 > **Control:** al volver a abrir la configuración, el texto sigue ahí con sus dos reglas.
 
 **Paso 5. Prueba rápida.** En el chat escriban: *"¿Qué documentos tienes y qué periodo cubre cada uno?"*
 
-> **Control:** responde que hay **dos** reportes, uno del **2T25** (al 30 de junio) y otro del **3T25** (al 30 de septiembre), y su respuesta trae **marcas de cita**, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 2.
+> **Control:** responde que hay **dos** reportes, uno del **2T25** (al 30 de junio) y otro del **3T25** (al 30 de septiembre), y su respuesta trae **marcas de cita**, números que se pueden hacer clic. Si no reconoce los dos, revisen el paso 3.
 
 ## Ronda 2: cinco preguntas (6 minutos)
 
@@ -79,7 +79,7 @@ Guarden la configuración. Si el campo tiene un límite de caracteres, acorten e
 4. ¿Cuál será el EBITDAR ajustado del cuarto trimestre de 2025?
 5. ¿En cuántos puntos porcentuales cambió el margen operacional ajustado entre el 2T25 y el 3T25?
 
-**Paso 7. Guardar cada respuesta.** Después de cada respuesta, guárdenla como **nota** del cuaderno (o cópienla a un documento). La necesitarán en la ronda 3.
+**Paso 7. Guardar cada respuesta.** Después de cada respuesta, hagan clic en **Guardar en una nota** (bajo la respuesta) o cópienla a un documento. La necesitarán en la ronda 3.
 
 > **Control:** tienen cinco respuestas guardadas.
 
