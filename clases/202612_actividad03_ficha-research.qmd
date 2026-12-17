@@ -1,0 +1,92 @@
+---
+listing_title: "Actividad 03: ficha de research con fuentes"
+pdf: "202612_actividad03_ficha-research.pdf"
+title: "Ficha de research con fuentes"
+subtitle: "Actividad 03 — Programa de Formación Profesional en Inversiones con IA Generativa"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-17"
+format:
+  html:
+    toc: false
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=2.5cm
+    fontsize: 11pt
+    linestretch: 1.2
+---
+
+**Tiempo total:** 45 minutos, en parejas, más 15 minutos de conversación final. Usaremos **NotebookLM** (<https://notebooklm.google.com>), como en la actividad 02. Trabajen solo con **información pública**: nada de clientes, carteras ni documentos internos de su organización.
+
+Sigan los pasos en orden. Cada paso termina con un **Control**: si no ven lo que describe, resuelvan eso antes de seguir.
+
+## Ronda 1: fuentes y cuaderno (12 minutos)
+
+**Paso 1. Elegir la empresa.** Recomendamos **Cencosud**: es la empresa del CencoDay de la clase 3 y su informe de clasificación ya está enlazado abajo. También pueden elegir **Colbún**, **Aguas Andinas** o **CMPC**, pero tendrán que buscar las tres fuentes. Colbún y Aguas Andinas son empresas **reguladas** (material 02): si eligen una de ellas, uno de sus riesgos debería ser regulatorio.
+
+**Paso 2. Descargar tres fuentes.** Busquen y descarguen en PDF:
+
+| Fuente | Dónde encontrarla |
+|:---|:---|
+| 1. Presentación de resultados o *earnings release* del último trimestre | Sitio de *investor relations* de la empresa |
+| 2. Informe de clasificación de riesgo más reciente | **Cencosud:** [informe de Feller Rate, junio 2025](https://www.cencosud.com/cencosud/site/docs/20250609/20250609131314/informe__cencosud_2025_05_vf.pdf). Otras: sitio de la clasificadora (Feller Rate, Fitch, ICR o Humphreys) o de la empresa |
+| 3. Estados financieros o análisis razonado del último trimestre | Sitio de la CMF (<https://www.cmfchile.cl>) o *investor relations* |
+
+: {tbl-colwidths="[52,48]"}
+
+> **Control:** tienen tres PDF de la **misma empresa** y anotaron la **fecha** de cada uno. Si las fechas no coinciden (por ejemplo, la clasificación es de hace un año), anótenlo: es un dato para la ficha.
+
+**Paso 3. Armar el cuaderno.** En NotebookLM, **+ Crear notebook**, pónganle el nombre de la empresa y suban las tres fuentes con **+ Fuentes**. No usen *Buscar nuevas fuentes en la Web*.
+
+> **Control:** el panel Fuentes muestra las tres, todas marcadas.
+
+**Paso 4. Instrucciones.** En la configuración del chat, estilo **personalizado**, peguen:
+
+```text
+Eres analista de research sell side en Chile.
+Responde solo con los documentos cargados. Si algo no está, di
+"no está en las fuentes". En cada cifra indica documento, página,
+periodo y unidad. Distingue hechos, opiniones de la gerencia y
+proyecciones. Si haces un cálculo, dilo y muestra la cuenta.
+```
+
+## Ronda 2: completar la ficha (20 minutos)
+
+Hagan **una pregunta por mensaje** y guarden cada respuesta con **Guardar en una nota**.
+
+**Paso 5. Métricas.** *"Entrega una tabla con 5 métricas clave del último trimestre (ingresos, EBITDA, margen EBITDA, utilidad y deuda financiera neta o el indicador de deuda que use la empresa), con el valor del mismo trimestre del año anterior, la variación, el documento y la página."*
+
+**Paso 6. Hechos y opiniones.** *"De la presentación de resultados, lista 6 afirmaciones de la gerencia y clasifica cada una como hecho, opinión o proyección, con página."*
+
+**Paso 7. La otra mirada.** *"Según el informe de clasificación: ¿qué clasificación y perspectiva tiene, con fecha? ¿Qué factores podrían bajarla? ¿Qué riesgos menciona la clasificadora que NO aparecen en la presentación de la empresa?"*
+
+**Paso 8. Abogado del diablo.** Escriban su tesis en dos líneas y pregunten: *"Esta es nuestra tesis: [tesis]. Dame los 3 argumentos más fuertes en contra, con página, y qué dato invalidaría la recomendación. No suavices."*
+
+> **Control:** tienen cuatro respuestas guardadas, y todas las cifras traen documento y página.
+
+## Ronda 3: la ficha y su verificación (13 minutos)
+
+**Paso 9. Completar la ficha.** Con las respuestas, completen la ficha en un documento. Las secciones de **recomendación** y **verificación** las escriben ustedes, no el asistente.
+
+| Sección | Contenido |
+|:---|:---|
+| **Empresa y fecha** | Nombre, ticker y fecha de cada fuente |
+| **Tesis** | Tres líneas |
+| **5 métricas** | Valor, comparación con el año anterior, documento y página |
+| **Hechos y opiniones** | Las dos o tres afirmaciones de la gerencia que más importan, y si las cifras las respaldan |
+| **3 riesgos** | Al menos uno de la clasificadora que la empresa no muestra; si la empresa es regulada, uno regulatorio |
+| **Recomendación** | Comprar, mantener o vender, y qué dato la invalidaría |
+| **Verificación** | Qué cifras revisaron contra el PDF, cuáles estaban bien y cuáles no |
+
+: {tbl-colwidths="[24,76]"}
+
+**Paso 10. Verificar tres cifras.** Elijan las **tres cifras más importantes** de la ficha, hagan clic en su marca de cita y comprueben en el PDF que la cifra, el periodo y la unidad estén bien.
+
+> **Control:** la sección de verificación dice qué revisaron y qué encontraron, incluidos los errores.
+
+## Conversación final (15 minutos)
+
+1. Después de hoy, ¿seguirían la recomendación que sacaron del CencoDay en la clase 3? ¿Qué cambiarían en el proceso?
+2. ¿Qué riesgo encontraron en la clasificadora que la empresa no mostraba?
+3. ¿Qué parte de la ficha **no** le delegarían nunca a la IA? ¿Por qué?

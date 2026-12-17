@@ -1,0 +1,28 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=2.6cm, minimum height=1.2cm, font=\small},
+           fallas/.style={rojo, text width=3.3cm, font=\scriptsize, align=left, inner sep=4pt}}
+  % Arriba: todo de una vez
+  \node[font=\bfseries, color=rojo, anchor=west] at (-1.4,1.5) {A. Todo de una vez};
+  \node[gris, p] (a1) at (0,0) {5 presentaciones\\$\approx$150 láminas};
+  \node[fuerte, p] (a2) at (3.6,0) {LLM:\\``resume y\\recomienda''};
+  \node[gris, p] (a3) at (7.2,0) {Resumen y\\recomendación};
+  \draw[flecha] (a1) -- (a2); \draw[flecha] (a2) -- (a3);
+  \node[fallas, anchor=west] at (9.0,0) {$\bullet$ se pierde lo del medio\\$\bullet$ opiniones como hechos\\$\bullet$ cifras sin cita\\$\bullet$ mezcla presentaciones};
+  % Abajo: por partes
+  \node[font=\bfseries, color=verde, anchor=west] at (-1.4,-1.7) {B. Por partes, con citas};
+  \foreach \i/\y in {1/-2.6,2/-3.25,3/-3.9,4/-4.55,5/-5.2}
+    \node[gris, text width=2.6cm, minimum height=0.5cm, font=\scriptsize, inner sep=2pt] (p\i) at (0,\y) {Presentación \i};
+  \foreach \i/\y in {1/-2.6,2/-3.25,3/-3.9,4/-4.55,5/-5.2}
+    {\node[caja, text width=2.6cm, minimum height=0.5cm, font=\scriptsize, inner sep=2pt] (e\i) at (3.6,\y) {extraer con página};
+     \draw[flecha] (p\i) -- (e\i);}
+  \node[caja, p, fill=azul!22, minimum height=3.2cm] (t) at (7.2,-3.9) {\textbf{Tabla única}\\cifras, hechos\\y opiniones\\separados};
+  \foreach \i in {1,...,5} \draw[flecha] (e\i.east) -- (t.west |- e\i.east);
+  \node[fuerte, p] (s) at (10.6,-3.9) {Síntesis y\\recomendación};
+  \node[verde, p] (h) at (14.0,-3.9) {\textbf{Analista}\\verifica y\\firma};
+  \draw[flecha] (t) -- (s); \draw[flecha] (s) -- (h);
+\end{tikzpicture}
+\end{document}

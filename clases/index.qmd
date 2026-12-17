@@ -5,6 +5,7 @@ listing:
     contents:
       - "202612_diapo01_fundamentos-ia-generativa.qmd"
       - "202612_diapo02_agentes-flujos-trabajo.qmd"
+      - "202612_diapo04_ia-research-financiero.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
@@ -19,6 +20,7 @@ listing:
     contents:
       - "202612_actividad01_llm-reporte-resultados.qmd"
       - "202612_actividad02_asistente-documentos.qmd"
+      - "202612_actividad03_ficha-research.qmd"
     template: "_listado-clases.ejs.md"
     sort: "listing_title"
     fields: [listing_title, pdf]
@@ -29,7 +31,7 @@ listing:
 ::: {#clases-actuales}
 :::
 
-Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf) · [Clase 02](202612_diapo02_agentes-flujos-trabajo_laminas.pdf)
+Láminas para imprimir (una por página): [Clase 01](202612_diapo01_fundamentos-ia-generativa_laminas.pdf) · [Clase 02](202612_diapo02_agentes-flujos-trabajo_laminas.pdf) · [Clase 04](202612_diapo04_ia-research-financiero_laminas.pdf)
 
 # Material complementario
 
