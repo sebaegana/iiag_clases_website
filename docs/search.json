@@ -242,7 +242,7 @@
     "href": "clases/202612_diapo04_ia-research-financiero.html#paso-4-pedir-los-argumentos-en-contra",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Paso 4: pedir los argumentos en contra",
-    "text": "Paso 4: pedir los argumentos en contra\n\nLos LLM tienden a darle la razón a quien pregunta. Si el prompt dice “por qué comprar”, entregará razones para comprar.\n\n\nActúa como un analista escéptico del comité de inversiones.\nEsta es nuestra tesis de compra: [tesis en 3 líneas].\nUsando SOLO los documentos adjuntos:\n1. Los 3 argumentos más fuertes en CONTRA de la tesis, con página.\n2. Qué dato, si cambiara, invalidaría la recomendación.\n3. Qué riesgos menciona la clasificadora que la empresa no menciona.\nNo suavices: si la tesis es débil, dilo.\n\n\nEs lo que pidió Felipe en la clase 3 (“los 5 principales riesgos o argumentos contra la acción”), pero con fuentes que no sean solo de la empresa."
+    "text": "Paso 4: pedir los argumentos en contra\n\nLos LLM tienden a darle la razón a quien pregunta. Si el prompt dice “por qué comprar”, entregará razones para comprar.\n\n\nActúa como un analista escéptico del comité de inversiones.\nEsta es nuestra tesis de compra: [tesis en 3 líneas].\nUsando SOLO los documentos adjuntos:\n1. Los 3 argumentos más fuertes en CONTRA de la tesis, con página.\n2. Qué dato, si cambiara, invalidaría la recomendación.\n3. Qué riesgos menciona la clasificadora que la empresa no menciona.\nNo suavices: si la tesis es débil, dilo.\n\n\nEs lo que se pidió en la clase pasada (“los 5 principales riesgos o argumentos contra la acción”), pero con fuentes que no sean solo de la empresa."
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#demo-en-vivo-cencosud-en-notebooklm",
@@ -298,7 +298,7 @@
     "href": "clases/202612_diapo04_ia-research-financiero.html#referencias",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Referencias",
-    "text": "Referencias\n\n\nClase 3 del programa (15-12-2026): mercado de capitales, agentes y fuentes de información. Felipe Torres.\nLATAM Airlines Group (2025). Resultados 3T 2025. Descargar PDF\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nSharma, M. et al. (2023). Towards Understanding Sycophancy in Language Models. https://arxiv.org/abs/2310.13548\nFeller Rate (2025). Cencosud S.A. Informe de clasificación, junio 2025. Descargar PDF\nComisión para el Mercado Financiero: https://www.cmfchile.cl\nLey 18.045 de Mercado de Valores: https://www.bcn.cl/leychile"
+    "text": "Referencias\n\n\nClase 3 del programa (15-12-2026): mercado de capitales, agentes y fuentes de información.\nLATAM Airlines Group (2025). Resultados 3T 2025. Descargar PDF\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nSharma, M. et al. (2023). Towards Understanding Sycophancy in Language Models. https://arxiv.org/abs/2310.13548\nFeller Rate (2025). Cencosud S.A. Informe de clasificación, junio 2025. Descargar PDF\nComisión para el Mercado Financiero: https://www.cmfchile.cl\nLey 18.045 de Mercado de Valores: https://www.bcn.cl/leychile"
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
