@@ -71,8 +71,8 @@ Al terminar, podrán:
 | Bloque | Duración | Contenido |
 |---|---|---|
 | **Inicio** | 5 min | Dónde estamos |
-| **1** | 20 min | Lo que dejó el CencoDay: 150 láminas y un LLM |
-| **2** | 15 min | Las fuentes de la clase 3, con lentes de IA |
+| **1** | 25 min | Lo que dejó el CencoDay: 150 láminas y un LLM |
+| **2** | 20 min | Las fuentes de la clase 3, con lentes de IA |
 | **3** | 20 min | Un flujo de research asistido por IA |
 | **Pausa** | 20 min | |
 | **4** | 15 min | Riesgos y reglas del research con IA |
@@ -80,7 +80,6 @@ Al terminar, podrán:
 
 : {tbl-colwidths="[20,20,60]"}
 
-Al final hay un **anexo** con los prompts y el detalle de técnicas por fuente.
 :::
 
 # Bloque 1: Lo que dejó el CencoDay
@@ -132,7 +131,7 @@ Lo más grave: **la fuente es la propia empresa**, y ningún LLM corrige eso.
 :::
 
 ::: tiny
-Más llamadas al modelo, pero cada una **corta, verificable y comparable**: el mismo principio del RAG. Prompt de extracción en el **anexo**.
+Más llamadas al modelo, pero cada una **corta, verificable y comparable**: el mismo principio del RAG.
 :::
 
 ---
@@ -157,6 +156,30 @@ Frases reales del reporte 3T25 de LATAM (clases 01 y 02):
 Pedirle al LLM esta **clasificación por frase** es una de las tareas donde más ayuda, y una de las más fáciles de revisar.
 :::
 
+---
+
+## Prompt: extraer una presentación
+
+::: tiny
+```text
+Eres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).
+
+Entrega una tabla con una fila por afirmación relevante:
+| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión
+  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,
+  inversión, riesgo, otro |
+
+Reglas:
+- No resumas ni recomiendes todavía.
+- No mezcles con otras presentaciones ni con conocimiento externo.
+- Si una cifra no tiene periodo o unidad, márcala como "incompleta".
+```
+:::
+
+::: smaller
+Se repite para cada presentación. Las 5 tablas se juntan y **recién ahí** se pide la síntesis.
+:::
+
 # Bloque 2: Las fuentes, con lentes de IA
 
 ---
@@ -169,6 +192,23 @@ Pedirle al LLM esta **clasificación por frase** es una de las tareas donde más
 
 ::: {.content-visible when-format="pdf"}
 ![](figuras/fig_fuentes-ia.pdf){fig-alt="El emisor, por ejemplo Cencosud, Colbún o Aguas Andinas, publica en cuatro fuentes: la CMF con estados financieros en XBRL, investor relations con presentaciones y releases, las clasificadoras con informes de riesgo, y las noticias. A cada fuente le corresponde una técnica de IA: código o API para la CMF, RAG con citas para investor relations, extracción de riesgos para las clasificadoras y clasificación de tema y sentimiento para noticias. Todo alimenta al sell side, que también usa terminales como Bloomberg, y su informe llega al buy side" width=90%}
+:::
+
+---
+
+## Qué técnica para qué fuente
+
+::: micro
+| Fuente | Tipo de dato | Técnica | Por qué |
+|---|---|---|---|
+| **Estados financieros CMF** (XBRL) | Estructurado, exacto | **Código o planilla**, no un LLM | El dato ya está ordenado: un LLM solo agrega riesgo de error |
+| **Presentaciones e informes IR** | PDF no estructurado | **RAG con citas**, extracción por documento | Mucho texto, cifras en tablas y gráficos |
+| **Informes de clasificación** | Texto analítico | **Extracción** de fundamentos y riesgos | Es una segunda opinión independiente de la empresa |
+| **Noticias** | Flujo continuo | **Clasificación** por tema y sentimiento | Volumen alto; importa detectar cambios |
+| **Terminales** (Bloomberg, LSEG) | Estructurado, con consenso | Exportar y analizar con **código** | Consenso de analistas y estimaciones |
+| **Informes sell side** | Opinión con datos | Separar **hechos de recomendación** | El incentivo de quien escribe importa (clase 3) |
+
+: {tbl-colwidths="[22,16,26,36]"}
 :::
 
 ---
@@ -405,51 +445,6 @@ Guía paso a paso: **Actividad 03** en la sección Clases del sitio.
 - Feller Rate (2025). *Cencosud S.A. Informe de clasificación, junio 2025*. [Descargar PDF](https://www.cencosud.com/cencosud/site/docs/20250609/20250609131314/informe__cencosud_2025_05_vf.pdf)
 - Comisión para el Mercado Financiero: <https://www.cmfchile.cl>
 - Ley 18.045 de Mercado de Valores: <https://www.bcn.cl/leychile>
-:::
-
----
-
-# Anexo
-
----
-
-## Prompt: extraer una presentación
-
-::: tiny
-```text
-Eres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).
-
-Entrega una tabla con una fila por afirmación relevante:
-| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión
-  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,
-  inversión, riesgo, otro |
-
-Reglas:
-- No resumas ni recomiendes todavía.
-- No mezcles con otras presentaciones ni con conocimiento externo.
-- Si una cifra no tiene periodo o unidad, márcala como "incompleta".
-```
-:::
-
-::: smaller
-Se repite para cada presentación. Las 5 tablas se juntan y **recién ahí** se pide la síntesis.
-:::
-
----
-
-## Qué técnica para qué fuente
-
-::: micro
-| Fuente | Tipo de dato | Técnica | Por qué |
-|---|---|---|---|
-| **Estados financieros CMF** (XBRL) | Estructurado, exacto | **Código o planilla**, no un LLM | El dato ya está ordenado: un LLM solo agrega riesgo de error |
-| **Presentaciones e informes IR** | PDF no estructurado | **RAG con citas**, extracción por documento | Mucho texto, cifras en tablas y gráficos |
-| **Informes de clasificación** | Texto analítico | **Extracción** de fundamentos y riesgos | Es una segunda opinión independiente de la empresa |
-| **Noticias** | Flujo continuo | **Clasificación** por tema y sentimiento | Volumen alto; importa detectar cambios |
-| **Terminales** (Bloomberg, LSEG) | Estructurado, con consenso | Exportar y analizar con **código** | Consenso de analistas y estimaciones |
-| **Informes sell side** | Opinión con datos | Separar **hechos de recomendación** | El incentivo de quien escribe importa (clase 3) |
-
-: {tbl-colwidths="[22,16,26,36]"}
 :::
 
 ---

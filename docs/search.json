@@ -172,7 +172,7 @@
     "href": "clases/202612_diapo04_ia-research-financiero.html#estructura-de-la-sesión",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Estructura de la sesión",
-    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nDónde estamos\n\n\n1\n20 min\nLo que dejó el CencoDay: 150 láminas y un LLM\n\n\n2\n15 min\nLas fuentes de la clase 3, con lentes de IA\n\n\n3\n20 min\nUn flujo de research asistido por IA\n\n\nPausa\n20 min\n\n\n\n4\n15 min\nRiesgos y reglas del research con IA\n\n\nCierre\n65 min\nActividad 03 (45), conversación (15) e ideas clave (5)\n\n\n\nAl final hay un anexo con los prompts y el detalle de técnicas por fuente."
+    "text": "Estructura de la sesión\n\n\n\n\n\n\n\n\n\nBloque\nDuración\nContenido\n\n\n\n\nInicio\n5 min\nDónde estamos\n\n\n1\n25 min\nLo que dejó el CencoDay: 150 láminas y un LLM\n\n\n2\n20 min\nLas fuentes de la clase 3, con lentes de IA\n\n\n3\n20 min\nUn flujo de research asistido por IA\n\n\nPausa\n20 min\n\n\n\n4\n15 min\nRiesgos y reglas del research con IA\n\n\nCierre\n65 min\nActividad 03 (45), conversación (15) e ideas clave (5)"
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#la-pregunta-de-la-clase-3",
@@ -193,7 +193,7 @@
     "href": "clases/202612_diapo04_ia-research-financiero.html#mejor-por-partes-y-con-citas",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Mejor: por partes y con citas",
-    "text": "Mejor: por partes y con citas\n\n\nMás llamadas al modelo, pero cada una corta, verificable y comparable: el mismo principio del RAG. Prompt de extracción en el anexo."
+    "text": "Mejor: por partes y con citas\n\n\nMás llamadas al modelo, pero cada una corta, verificable y comparable: el mismo principio del RAG."
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#hechos-opiniones-y-proyecciones",
@@ -203,11 +203,25 @@
     "text": "Hechos, opiniones y proyecciones\n\nFrases reales del reporte 3T25 de LATAM (clases 01 y 02):\n\n\n\n\n\n\n\n\nFrase\nTipo\nCómo se trata\n\n\n\n\n“Ingresos de US$3.856 millones, +17,3%”\nHecho\nSe verifica contra los estados financieros\n\n\n“Cuarto trimestre consecutivo con expansión de márgenes interanual”\nHecho\nSe verifica con los trimestres anteriores\n\n\n“Consolidando una tendencia de desempeño”\nInterpretación\nSe evalúa: ¿qué dicen los datos?\n\n\n“Reafirmando su posición como la principal aerolínea de la región”\nOpinión\nSe contrasta con fuentes externas\n\n\n“Guidance de EBITDAR ajustado 2025 de US$4,00 a 4,10 mil millones”\nProyección\nSe compara con el consenso y con lo acumulado\n\n\n\n\n\nPedirle al LLM esta clasificación por frase es una de las tareas donde más ayuda, y una de las más fáciles de revisar."
   },
   {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Prompt: extraer una presentación",
+    "text": "Prompt: extraer una presentación\n\nEres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).\n\nEntrega una tabla con una fila por afirmación relevante:\n| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión\n  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,\n  inversión, riesgo, otro |\n\nReglas:\n- No resumas ni recomiendes todavía.\n- No mezcles con otras presentaciones ni con conocimiento externo.\n- Si una cifra no tiene periodo o unidad, márcala como \"incompleta\".\n\n\nSe repite para cada presentación. Las 5 tablas se juntan y recién ahí se pide la síntesis."
+  },
+  {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#el-mapa-de-fuentes-de-la-clase-3",
     "href": "clases/202612_diapo04_ia-research-financiero.html#el-mapa-de-fuentes-de-la-clase-3",
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "El mapa de fuentes de la clase 3",
     "text": "El mapa de fuentes de la clase 3"
+  },
+  {
+    "objectID": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
+    "href": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
+    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
+    "section": "Qué técnica para qué fuente",
+    "text": "Qué técnica para qué fuente\n\n\n\n\n\n\n\n\n\n\nFuente\nTipo de dato\nTécnica\nPor qué\n\n\n\n\nEstados financieros CMF (XBRL)\nEstructurado, exacto\nCódigo o planilla, no un LLM\nEl dato ya está ordenado: un LLM solo agrega riesgo de error\n\n\nPresentaciones e informes IR\nPDF no estructurado\nRAG con citas, extracción por documento\nMucho texto, cifras en tablas y gráficos\n\n\nInformes de clasificación\nTexto analítico\nExtracción de fundamentos y riesgos\nEs una segunda opinión independiente de la empresa\n\n\nNoticias\nFlujo continuo\nClasificación por tema y sentimiento\nVolumen alto; importa detectar cambios\n\n\nTerminales (Bloomberg, LSEG)\nEstructurado, con consenso\nExportar y analizar con código\nConsenso de analistas y estimaciones\n\n\nInformes sell side\nOpinión con datos\nSeparar hechos de recomendación\nEl incentivo de quien escribe importa (clase 3)"
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#regla-no-usar-un-llm-para-lo-que-una-planilla-hace-exacto",
@@ -292,20 +306,6 @@
     "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
     "section": "Referencias",
     "text": "Referencias\n\n\nClase 3 del programa (15-12-2026): mercado de capitales, agentes y fuentes de información.\nLATAM Airlines Group (2025). Resultados 3T 2025. Descargar PDF\nLiu, N. F. et al. (2023). Lost in the Middle: How Language Models Use Long Contexts. https://arxiv.org/abs/2307.03172\nSharma, M. et al. (2023). Towards Understanding Sycophancy in Language Models. https://arxiv.org/abs/2310.13548\nFeller Rate (2025). Cencosud S.A. Informe de clasificación, junio 2025. Descargar PDF\nComisión para el Mercado Financiero: https://www.cmfchile.cl\nLey 18.045 de Mercado de Valores: https://www.bcn.cl/leychile"
-  },
-  {
-    "objectID": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
-    "href": "clases/202612_diapo04_ia-research-financiero.html#prompt-extraer-una-presentación",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Prompt: extraer una presentación",
-    "text": "Prompt: extraer una presentación\n\nEres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).\n\nEntrega una tabla con una fila por afirmación relevante:\n| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión\n  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,\n  inversión, riesgo, otro |\n\nReglas:\n- No resumas ni recomiendes todavía.\n- No mezcles con otras presentaciones ni con conocimiento externo.\n- Si una cifra no tiene periodo o unidad, márcala como \"incompleta\".\n\n\nSe repite para cada presentación. Las 5 tablas se juntan y recién ahí se pide la síntesis."
-  },
-  {
-    "objectID": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
-    "href": "clases/202612_diapo04_ia-research-financiero.html#qué-técnica-para-qué-fuente",
-    "title": "Programa de Formación Profesional en Inversiones con IA Generativa",
-    "section": "Qué técnica para qué fuente",
-    "text": "Qué técnica para qué fuente\n\n\n\n\n\n\n\n\n\n\nFuente\nTipo de dato\nTécnica\nPor qué\n\n\n\n\nEstados financieros CMF (XBRL)\nEstructurado, exacto\nCódigo o planilla, no un LLM\nEl dato ya está ordenado: un LLM solo agrega riesgo de error\n\n\nPresentaciones e informes IR\nPDF no estructurado\nRAG con citas, extracción por documento\nMucho texto, cifras en tablas y gráficos\n\n\nInformes de clasificación\nTexto analítico\nExtracción de fundamentos y riesgos\nEs una segunda opinión independiente de la empresa\n\n\nNoticias\nFlujo continuo\nClasificación por tema y sentimiento\nVolumen alto; importa detectar cambios\n\n\nTerminales (Bloomberg, LSEG)\nEstructurado, con consenso\nExportar y analizar con código\nConsenso de analistas y estimaciones\n\n\nInformes sell side\nOpinión con datos\nSeparar hechos de recomendación\nEl incentivo de quien escribe importa (clase 3)"
   },
   {
     "objectID": "clases/202612_diapo04_ia-research-financiero.html#siglas-y-términos",
