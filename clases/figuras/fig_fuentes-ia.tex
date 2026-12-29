@@ -1,0 +1,32 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{f/.style={caja, text width=3.0cm, minimum height=1.25cm, font=\small},
+           t/.style={verde, text width=3.0cm, minimum height=1.0cm, font=\scriptsize},
+           a/.style={gris, text width=2.6cm, minimum height=1.25cm, font=\small}}
+  \node[fuerte, text width=2.2cm, minimum height=4.0cm, font=\small] (em) at (0,-3.0) {\textbf{Emisor}\\Cencosud,\\Colbún,\\Aguas Andinas};
+  % Fuentes
+  \node[f] (cmf) at (4.2,0)    {\textbf{CMF}\\estados financieros (XBRL)};
+  \node[f] (ir)  at (4.2,-2.0) {\textbf{Investor relations}\\presentaciones, releases};
+  \node[f] (cla) at (4.2,-4.0) {\textbf{Clasificadoras}\\informes de riesgo};
+  \node[f] (not) at (4.2,-6.0) {\textbf{Noticias}\\DF, El Mercurio Inv.};
+  % Técnica IA
+  \node[t] (t1) at (8.0,0)    {\textbf{Código o API}\\no un LLM: cifras exactas};
+  \node[t] (t2) at (8.0,-2.0) {\textbf{RAG con citas}\\extraer por documento};
+  \node[t] (t3) at (8.0,-4.0) {\textbf{Extracción}\\riesgos y fundamentos};
+  \node[t] (t4) at (8.0,-6.0) {\textbf{Clasificación}\\tema y sentimiento};
+  % Terminal y analistas
+  \node[a] (bb) at (11.8,-1.0) {\textbf{Terminales}\\Bloomberg, LSEG,\\CapitalIQ};
+  \node[a] (ss) at (11.8,-3.0) {\textbf{Sell side}\\informe y\\recomendación};
+  \node[a] (bs) at (11.8,-5.0) {\textbf{Buy side}\\AGF, AFP,\\family offices};
+  \foreach \n in {cmf,ir,cla,not} \draw[flecha] (em.east) -- (\n.west);
+  \draw[flecha] (cmf) -- (t1); \draw[flecha] (ir) -- (t2); \draw[flecha] (cla) -- (t3); \draw[flecha] (not) -- (t4);
+  \foreach \n in {t1,t2,t3,t4} \draw[flecha] (\n.east) -- (ss.west);
+  \draw[flecha] (bb) -- (ss); \draw[flecha] (ss) -- (bs);
+  \node[font=\small\bfseries, color=gris] at (4.2,1.1) {Fuente (clase 3)};
+  \node[font=\small\bfseries, color=verde] at (8.0,1.1) {Técnica de IA};
+  \node[font=\small\bfseries, color=gris] at (11.8,0.35) {Quién la usa};
+\end{tikzpicture}
+\end{document}

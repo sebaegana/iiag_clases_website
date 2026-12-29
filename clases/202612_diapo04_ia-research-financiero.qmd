@@ -1,0 +1,468 @@
+---
+listing_title: "Clase 04 (17-12-2026): IA para research financiero"
+pdf: "202612_diapo04_ia-research-financiero.pdf"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "Clase 04 – IA para research financiero"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-17"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_fen.jpg"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Dónde estamos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_programa-c04.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_programa-c04.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 4 del 17-12, IA para research, marcada como hoy. Las sesiones 1, 2 y 3 están marcadas como dictadas; la 3, Marcos de análisis, aparece en otro color" width=100%}
+:::
+
+::: smaller
+**Clase 3:** el mercado, sus agentes y sus fuentes. **Hoy:** cómo procesar esas fuentes con IA. **Clase 5:** valorar con cifras ya verificadas.
+:::
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+::: smaller
+1. Explicar por qué **resumir 150 láminas de una vez** no sirve para recomendar.
+2. Elegir la **técnica de IA** adecuada para cada fuente de información financiera.
+3. Diseñar un **flujo de research** donde la IA prepara y el analista decide.
+4. Separar **hechos, opiniones y proyecciones** en un documento de la empresa.
+5. Reconocer los **riesgos regulatorios y éticos** de usar IA en research.
+:::
+
+---
+
+## Estructura de la sesión
+
+::: tiny
+| Bloque | Duración | Contenido |
+|---|---|---|
+| **Inicio** | 5 min | Dónde estamos |
+| **1** | 25 min | Lo que dejó el CencoDay: 150 láminas y un LLM |
+| **2** | 20 min | Las fuentes de la clase 3, con lentes de IA |
+| **3** | 20 min | Un flujo de research asistido por IA |
+| **Pausa** | 20 min | |
+| **4** | 15 min | Riesgos y reglas del research con IA |
+| **Cierre** | 65 min | Actividad 03 (45), conversación (15) e ideas clave (5) |
+
+: {tbl-colwidths="[20,20,60]"}
+
+:::
+
+# Bloque 1: Lo que dejó el CencoDay
+
+---
+
+## La pregunta de la clase 3
+
+::: smaller
+En la actividad de la clase 3 fueron analistas sell side en el **CencoDay 2025**: 5 presentaciones de la gerencia de Cencosud, 5 insights, 5 riesgos y una recomendación.
+
+La reflexión final era:
+
+> "Luego hacer al LLM sintetizar alrededor de **150 láminas** de presentaciones de la alta gerencia de Cencosud, **¿seguirían la recomendación?**"
+
+Hoy respondemos esa pregunta con lo que vimos en las clases 1 y 2.
+:::
+
+---
+
+## Por qué 150 láminas de una vez no bastan
+
+::: tiny
+| Problema | De dónde viene | Qué se ve en la respuesta |
+|---|---|---|
+| **Se pierde lo del medio** | Contextos largos: el modelo atiende mejor el inicio y el final (clase 01) | La presentación 3 casi no aparece en el resumen |
+| **Opiniones como hechos** | Las presentaciones las escribe la gerencia para convencer | "Liderazgo indiscutido en la región" pasa como dato |
+| **Cifras sin cita** | No se pidió página ni lámina | No se puede verificar ni corregir |
+| **Mezcla de fuentes** | Varias presentaciones con métricas parecidas | Un margen de un negocio asignado a otro |
+| **Sesgo del material** | Todo viene de la empresa; no hay contraparte | Los riesgos son los que la empresa quiso mostrar |
+
+: {tbl-colwidths="[22,40,38]"}
+:::
+
+::: smaller
+Lo más grave: **la fuente es la propia empresa**, y ningún LLM corrige eso.
+:::
+
+---
+
+## Mejor: por partes y con citas
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_cencoday.svg){.nostretch fig-alt="Dos caminos. A, todo de una vez: las 5 presentaciones de unas 150 láminas van a un LLM que resume y recomienda; se pierde lo del medio, las opiniones pasan como hechos, las cifras no tienen cita y se mezclan presentaciones. B, por partes: cada presentación se extrae por separado con su página, todo se junta en una tabla única que separa cifras, hechos y opiniones, luego se sintetiza y recomienda, y el analista verifica y firma" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_cencoday.pdf){fig-alt="Dos caminos. A, todo de una vez: las 5 presentaciones de unas 150 láminas van a un LLM que resume y recomienda; se pierde lo del medio, las opiniones pasan como hechos, las cifras no tienen cita y se mezclan presentaciones. B, por partes: cada presentación se extrae por separado con su página, todo se junta en una tabla única que separa cifras, hechos y opiniones, luego se sintetiza y recomienda, y el analista verifica y firma" width=100%}
+:::
+
+::: tiny
+Más llamadas al modelo, pero cada una **corta, verificable y comparable**: el mismo principio del RAG.
+:::
+
+---
+
+## Hechos, opiniones y proyecciones
+
+::: tiny
+Frases reales del reporte 3T25 de LATAM (clases 01 y 02):
+
+| Frase | Tipo | Cómo se trata |
+|---|---|---|
+| "Ingresos de US\$3.856 millones, +17,3%" | **Hecho** | Se verifica contra los estados financieros |
+| "Cuarto trimestre consecutivo con expansión de márgenes interanual" | **Hecho** | Se verifica con los trimestres anteriores |
+| "Consolidando una tendencia de desempeño" | **Interpretación** | Se evalúa: ¿qué dicen los datos? |
+| "Reafirmando su posición como la principal aerolínea de la región" | **Opinión** | Se contrasta con fuentes externas |
+| "Guidance de EBITDAR ajustado 2025 de US\$4,00 a 4,10 mil millones" | **Proyección** | Se compara con el consenso y con lo acumulado |
+
+: {tbl-colwidths="[41,22,37]"}
+:::
+
+::: tiny
+Pedirle al LLM esta **clasificación por frase** es una de las tareas donde más ayuda, y una de las más fáciles de revisar.
+:::
+
+---
+
+## Prompt: extraer una presentación
+
+::: tiny
+```text
+Eres analista sell side. Analiza SOLO la presentación adjunta (presentación 2 de 5).
+
+Entrega una tabla con una fila por afirmación relevante:
+| N° lámina | Afirmación (textual o casi textual) | Tipo: hecho, opinión
+  o proyección | Cifra y unidad (si hay) | Tema: crecimiento, márgenes, deuda,
+  inversión, riesgo, otro |
+
+Reglas:
+- No resumas ni recomiendes todavía.
+- No mezcles con otras presentaciones ni con conocimiento externo.
+- Si una cifra no tiene periodo o unidad, márcala como "incompleta".
+```
+:::
+
+::: smaller
+Se repite para cada presentación. Las 5 tablas se juntan y **recién ahí** se pide la síntesis.
+:::
+
+# Bloque 2: Las fuentes, con lentes de IA
+
+---
+
+## El mapa de fuentes de la clase 3
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_fuentes-ia.svg){.nostretch fig-alt="El emisor, por ejemplo Cencosud, Colbún o Aguas Andinas, publica en cuatro fuentes: la CMF con estados financieros en XBRL, investor relations con presentaciones y releases, las clasificadoras con informes de riesgo, y las noticias. A cada fuente le corresponde una técnica de IA: código o API para la CMF, RAG con citas para investor relations, extracción de riesgos para las clasificadoras y clasificación de tema y sentimiento para noticias. Todo alimenta al sell side, que también usa terminales como Bloomberg, y su informe llega al buy side" width="900px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_fuentes-ia.pdf){fig-alt="El emisor, por ejemplo Cencosud, Colbún o Aguas Andinas, publica en cuatro fuentes: la CMF con estados financieros en XBRL, investor relations con presentaciones y releases, las clasificadoras con informes de riesgo, y las noticias. A cada fuente le corresponde una técnica de IA: código o API para la CMF, RAG con citas para investor relations, extracción de riesgos para las clasificadoras y clasificación de tema y sentimiento para noticias. Todo alimenta al sell side, que también usa terminales como Bloomberg, y su informe llega al buy side" width=90%}
+:::
+
+---
+
+## Qué técnica para qué fuente
+
+::: micro
+| Fuente | Tipo de dato | Técnica | Por qué |
+|---|---|---|---|
+| **Estados financieros CMF** (XBRL) | Estructurado, exacto | **Código o planilla**, no un LLM | El dato ya está ordenado: un LLM solo agrega riesgo de error |
+| **Presentaciones e informes IR** | PDF no estructurado | **RAG con citas**, extracción por documento | Mucho texto, cifras en tablas y gráficos |
+| **Informes de clasificación** | Texto analítico | **Extracción** de fundamentos y riesgos | Es una segunda opinión independiente de la empresa |
+| **Noticias** | Flujo continuo | **Clasificación** por tema y sentimiento | Volumen alto; importa detectar cambios |
+| **Terminales** (Bloomberg, LSEG) | Estructurado, con consenso | Exportar y analizar con **código** | Consenso de analistas y estimaciones |
+| **Informes sell side** | Opinión con datos | Separar **hechos de recomendación** | El incentivo de quien escribe importa (clase 3) |
+
+: {tbl-colwidths="[22,16,26,36]"}
+:::
+
+---
+
+## Regla: no usar un LLM para lo que una planilla hace exacto
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**Mal uso**
+
+"Lee estos estados financieros y calcula el margen EBITDA de los últimos 8 trimestres."
+
+El modelo **lee** números de un PDF y **calcula** de memoria: dos fuentes de error.
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Buen uso**
+
+Descargar los datos estructurados (CMF, terminal) a una **planilla** y calcular ahí. Usar el LLM para **escribir la fórmula o el código**, y para **explicar** los cambios.
+:::
+:::
+:::
+
+::: smaller
+Los LLM son buenos con **lenguaje**; las cifras exactas van por **código y planillas**. Lo veremos en detalle en las clases 6 y 8.
+:::
+
+---
+
+## La clasificadora como contraparte
+
+::: smaller
+El informe de una clasificadora es la **otra mirada** que le faltaba al CencoDay: lo escribe un tercero, con método propio.
+:::
+
+::: tiny
+**Feller Rate sobre Cencosud** (junio 2025): solvencia "AA", perspectivas "Estables". Riesgos que una presentación a inversionistas difícilmente destaca:
+
+- Exposición a **países de mayor riesgo relativo** a Chile.
+- **Tipo de cambio** en la operación y en la deuda.
+- Margen Ebitda ajustado de **8,2% (2023) a 7,2% (marzo 2025)**.
+
+```text
+Del informe de clasificación adjunto, extrae:
+1. Clasificación y perspectiva, con fecha.
+2. Fundamentos que la sostienen (máx. 5), con página.
+3. Factores que podrían bajarla, con página.
+4. Riesgos que NO aparecen en la presentación de la empresa (adjunta).
+```
+:::
+
+::: smaller
+El punto 4 es el valioso: **cruzar fuentes** para encontrar lo que la empresa no mostró.
+:::
+
+# Bloque 3: Un flujo de research asistido
+
+---
+
+## La IA prepara, el analista decide
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_flujo-research.svg){.nostretch fig-alt="Seis pasos de un flujo de research: recolectar, extraer, comparar, tesis y riesgos, recomendar, y verificar y publicar. En cada paso, la IA prepara: descarga y ordena documentos, arma la tabla de cifras con página, compara contra el trimestre anterior, el guidance y el consenso, escribe un borrador de tesis con argumentos en contra, propone escenarios pero no decide, y revisa formato. El analista decide: elige fuentes, revisa cifras clave contra el PDF, elige qué comparar, juzga qué importa, decide y firma la recomendación, y vela por el cumplimiento" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_flujo-research.pdf){fig-alt="Seis pasos de un flujo de research: recolectar, extraer, comparar, tesis y riesgos, recomendar, y verificar y publicar. En cada paso, la IA prepara: descarga y ordena documentos, arma la tabla de cifras con página, compara contra el trimestre anterior, el guidance y el consenso, escribe un borrador de tesis con argumentos en contra, propone escenarios pero no decide, y revisa formato. El analista decide: elige fuentes, revisa cifras clave contra el PDF, elige qué comparar, juzga qué importa, decide y firma la recomendación, y vela por el cumplimiento" width=100%}
+:::
+
+::: smaller
+Es el nivel 2 de la clase 02, **automatización con IA**: pasos fijos, el modelo no decide el camino.
+:::
+
+---
+
+## Comparar: donde nace el insight
+
+::: smaller
+Una cifra sola no dice nada. El insight aparece al compararla:
+
+- Contra el **mismo trimestre del año anterior**: ¿crece?
+- Contra el **guidance** de la empresa: ¿va a cumplir?
+- Contra el **consenso** de analistas (terminal, clase 3): ¿sorprende?
+- Contra los **pares**: ¿es la industria o es la empresa?
+:::
+
+
+::: tiny
+Ejemplo con LATAM: EBITDAR ajustado de **US\$2.962 millones** en nueve meses de 2025 y guidance anual de **US\$4.000 a 4.100 millones**. Para cumplirlo, el 4T25 debería aportar entre **US\$1.038 y 1.138 millones**; el 3T25 fue US\$1.150 millones. *Cálculo propio, no aparece en el reporte*.
+:::
+
+::: tiny
+La IA puede **proponer** las comparaciones y hacer las cuentas en código; el analista decide **cuál importa**.
+:::
+
+---
+
+## Paso 4: pedir los argumentos en contra
+
+::: smaller
+Los LLM tienden a **darle la razón** a quien pregunta. Si el prompt dice "por qué comprar", entregará razones para comprar.
+:::
+
+::: tiny
+```text
+Actúa como un analista escéptico del comité de inversiones.
+Esta es nuestra tesis de compra: [tesis en 3 líneas].
+Usando SOLO los documentos adjuntos:
+1. Los 3 argumentos más fuertes en CONTRA de la tesis, con página.
+2. Qué dato, si cambiara, invalidaría la recomendación.
+3. Qué riesgos menciona la clasificadora que la empresa no menciona.
+No suavices: si la tesis es débil, dilo.
+```
+:::
+
+::: smaller
+Es lo que se pidió en la clase pasada ("los 5 principales riesgos o argumentos contra la acción"), pero **con fuentes que no sean solo de la empresa**.
+:::
+
+---
+
+## La ficha de research
+
+::: tiny
+| Sección | Contenido | Quién |
+|---|---|---|
+| **Empresa y fecha** | Nombre, ticker, fecha de las fuentes | Analista |
+| **Tesis** | 3 líneas: por qué la acción vale más (o menos) que su precio | IA propone, analista decide |
+| **5 métricas** | Valor, periodo, comparación y página de la fuente | IA extrae, analista verifica |
+| **Hechos vs. opiniones** | Lo que dice la gerencia y lo que muestran las cifras | IA clasifica, analista revisa |
+| **3 riesgos** | Al menos uno regulatorio y uno de una fuente externa | IA propone, analista prioriza |
+| **Recomendación** | Comprar, mantener o vender, y qué la invalidaría | **Analista** |
+| **Verificación** | Qué se revisó contra el PDF y qué quedó pendiente | **Analista** |
+
+: {tbl-colwidths="[23,49,28]"}
+:::
+
+::: smaller
+Es la estructura de la **actividad 03** y la base para la valoración de la clase 5.
+:::
+
+# Pausa (20 min)
+
+# Bloque 4: Riesgos y reglas
+
+---
+
+## Riesgos de usar IA en research
+
+::: tiny
+| Riesgo | Ejemplo | Cómo se controla |
+|---|---|---|
+| **Información privilegiada** | Cargar en un chat un borrador no público de resultados o de una operación | Solo información **pública**; la Ley 18.045 de Mercado de Valores regula su uso |
+| **Confidencialidad** | Datos de clientes o carteras en una herramienta externa | Herramientas aprobadas por la organización |
+| **Cifras inventadas** | Un margen que no está en el reporte | Cita obligatoria y verificación contra el PDF |
+| **Información desactualizada** | El modelo responde con datos de su entrenamiento | Fuentes cargadas, con fecha |
+| **Complacencia** | El modelo confirma la tesis que se le sugiere | Pedir argumentos en contra |
+| **Fuente única** | Todo viene de la empresa | Cruzar con clasificadoras, CMF y pares |
+| **No reproducible** | Nadie sabe qué prompt produjo la recomendación | Guardar prompts, fuentes y versiones |
+
+: {tbl-colwidths="[22,40,38]"}
+:::
+
+---
+
+## La asimetría de información, otra vez
+
+::: smaller
+En la clase 3 vimos que el research sell side no llega igual a todos: el retail tiene menos acceso que el institucional.
+
+La IA **cambia** esa asimetría, pero no la elimina:
+
+- **Reduce** el costo de procesar información pública: un inversionista retail puede leer 5 presentaciones en minutos.
+- **No reemplaza** el acceso: reuniones con la gerencia, conversaciones con la industria, terminales.
+- **Crea una nueva**: quien sabe **verificar** lo que produce la IA saca ventaja sobre quien no.
+:::
+
+::: smaller
+Por eso este curso insiste en las citas y la verificación: es la habilidad que diferencia.
+:::
+
+# Cierre
+
+---
+
+## Actividad 03: ficha de research con fuentes
+
+::: smaller
+**45 minutos, en parejas.** Elijan una empresa de la clase 3 (Cencosud, Colbún, Aguas Andinas o CMPC) y armen en **NotebookLM** un cuaderno con tres fuentes:
+
+1. **Presentación de resultados** o *earnings release* (IR).
+2. **Informe de clasificación** más reciente.
+3. **Estados financieros** o análisis razonado (CMF o IR).
+
+Completen la **ficha de research**: cita en cada cifra y un riesgo que **no** muestre la empresa.
+
+Guía paso a paso: **Actividad 03** en la sección Clases del sitio.
+:::
+
+---
+
+## Para conversar
+
+::: smaller
+1. Después de hoy, ¿seguirían la recomendación que sacaron del CencoDay? ¿Qué cambiarían en el proceso?
+2. ¿Qué riesgo encontraron en la clasificadora que la empresa no mostraba?
+3. ¿Qué parte de la ficha **no** le delegarían nunca a la IA?
+:::
+
+---
+
+## Ideas clave
+
+::: smaller
+1. Resumir todo de una vez **pierde información y mezcla opiniones con hechos**: mejor por partes y con citas.
+2. Cada fuente pide su técnica: **código para datos estructurados**, LLM para lenguaje.
+3. El insight nace al **comparar**: año anterior, guidance, consenso y pares.
+4. Pida al modelo los **argumentos en contra**: tiende a darle la razón.
+5. La IA **prepara**; el analista **decide, verifica y firma**, solo con información pública.
+:::
+
+---
+
+## Referencias
+
+::: tiny
+- Clase 3 del programa (15-12-2026): mercado de capitales, agentes y fuentes de información.
+- LATAM Airlines Group (2025). *Resultados 3T 2025*. [Descargar PDF](materials/Earning-Release-Q325-SPA.pdf)
+- Liu, N. F. et al. (2023). *Lost in the Middle: How Language Models Use Long Contexts*. <https://arxiv.org/abs/2307.03172>
+- Sharma, M. et al. (2023). *Towards Understanding Sycophancy in Language Models*. <https://arxiv.org/abs/2310.13548>
+- Feller Rate (2025). *Cencosud S.A. Informe de clasificación, junio 2025*. [Descargar PDF](https://www.cencosud.com/cencosud/site/docs/20250609/20250609131314/informe__cencosud_2025_05_vf.pdf)
+- Comisión para el Mercado Financiero: <https://www.cmfchile.cl>
+- Ley 18.045 de Mercado de Valores: <https://www.bcn.cl/leychile>
+:::
+
+---
+
+## Siglas y términos
+
+::: micro
+| Término | Significado |
+|---|---|
+| **CMF** | Comisión para el Mercado Financiero |
+| **XBRL** | *eXtensible Business Reporting Language*: formato estructurado de estados financieros |
+| **IR** | *Investor relations*: relación con inversionistas |
+| **Sell side / buy side** | Quien produce research para clientes (corredoras) / quien invierte (AGF, AFP) |
+| **Guidance** | Proyección que la empresa publica sobre sus propios resultados |
+| **Consenso** | Promedio de las estimaciones de los analistas que cubren la acción |
+| **EBITDAR** | Resultado antes de intereses, impuestos, depreciación, amortización y arriendos |
+| **4T25** | Cuarto trimestre de 2025 |
+| **RAG** | Generación aumentada con recuperación (material 01) |
+
+: {tbl-colwidths="[24,76]"}
+:::
