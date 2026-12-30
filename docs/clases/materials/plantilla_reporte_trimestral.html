@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reporte trimestral — {{EMPRESA}} {{TRIMESTRE}}</title>
+<!--
+  PLANTILLA DE REPORTE TRIMESTRAL — Actividad 04
+  Reglas para quien llene la plantilla:
+  - Reemplazar SOLO los textos entre {{ }}. No cambiar etiquetas, estilos ni el orden de las secciones.
+  - Cada cifra sale del reporte adjunto, con su página en la columna "Pág.".
+  - Las cifras van en la misma unidad del reporte (por ejemplo, miles de US$), sin convertir.
+  - Si un dato no está en el reporte, escribir: NO ENCONTRADO.
+  - Los campos {{ANALISTA_...}} NO se llenan: quedan tal cual.
+-->
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; max-width: 820px; margin: 2rem auto; color: #222; line-height: 1.45; }
+  header { border-bottom: 3px solid #2F6DA3; padding-bottom: .6rem; margin-bottom: 1.2rem; }
+  h1 { margin: 0; font-size: 1.6rem; color: #2F6DA3; }
+  .meta { color: #5F6B76; font-size: .9rem; }
+  h2 { font-size: 1.1rem; color: #2F6DA3; border-left: 4px solid #2F6DA3; padding-left: .5rem; margin-top: 1.6rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { border-bottom: 1px solid #ddd; padding: .35rem .5rem; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #EEF3F8; }
+  .nota { font-size: .8rem; color: #5F6B76; }
+  .cita { border-left: 3px solid #ccc; padding-left: .6rem; margin: .5rem 0; }
+  .tipo { font-size: .75rem; font-weight: bold; text-transform: uppercase; color: #C0392B; }
+  .analista { background: #F3FAF5; border: 1px dashed #2E8B57; padding: .6rem .8rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>{{EMPRESA}} — Resultados {{TRIMESTRE}}</h1>
+  <div class="meta">
+    Fecha de publicación del reporte: {{FECHA_PUBLICACION}} ·
+    Unidad de las cifras: {{UNIDAD}} ·
+    Fuente: {{NOMBRE_DOCUMENTO}}
+  </div>
+</header>
+
+<h2>1. Métricas del trimestre</h2>
+<!-- Usar el estado de resultados del TRIMESTRE (no el acumulado del año). Cifras AJUSTADAS donde se indica, en la unidad del reporte, sin convertir ni redondear. -->
+<table>
+  <tr><th>Métrica</th><th>{{TRIMESTRE}}</th><th>Mismo trimestre año anterior</th><th>Variación</th><th>Pág.</th></tr>
+  <tr><td>Ingresos operacionales totales</td><td>{{ING_ACTUAL}}</td><td>{{ING_ANTERIOR}}</td><td>{{ING_VAR}}</td><td>{{ING_PAG}}</td></tr>
+  <tr><td>Resultado operacional ajustado</td><td>{{RO_ACTUAL}}</td><td>{{RO_ANTERIOR}}</td><td>{{RO_VAR}}</td><td>{{RO_PAG}}</td></tr>
+  <tr><td>Margen operacional ajustado</td><td>{{MO_ACTUAL}}</td><td>{{MO_ANTERIOR}}</td><td>{{MO_VAR}}</td><td>{{MO_PAG}}</td></tr>
+  <tr><td>EBITDAR ajustado</td><td>{{EBITDAR_ACTUAL}}</td><td>{{EBITDAR_ANTERIOR}}</td><td>{{EBITDAR_VAR}}</td><td>{{EBITDAR_PAG}}</td></tr>
+  <tr><td>Utilidad neta atribuible a la controladora (ajustada)</td><td>{{UN_ACTUAL}}</td><td>{{UN_ANTERIOR}}</td><td>{{UN_VAR}}</td><td>{{UN_PAG}}</td></tr>
+</table>
+<p class="nota">Variaciones en % para montos y en puntos porcentuales (pp) para márgenes.</p>
+
+<h2>2. Resumen del trimestre</h2>
+<!-- Tres frases. Solo hechos que estén en la tabla de arriba o en el reporte, sin adjetivos de la gerencia. -->
+<p>{{RESUMEN}}</p>
+
+<h2>3. Lo que dice la gerencia</h2>
+<!-- Tres frases textuales del reporte que NO sean hechos verificables. Clasificar cada una como OPINIÓN o PROYECCIÓN. -->
+<div class="cita"><span class="tipo">{{GERENCIA_1_TIPO}}</span><br>"{{GERENCIA_1_FRASE}}" (pág. {{GERENCIA_1_PAG}})</div>
+<div class="cita"><span class="tipo">{{GERENCIA_2_TIPO}}</span><br>"{{GERENCIA_2_FRASE}}" (pág. {{GERENCIA_2_PAG}})</div>
+<div class="cita"><span class="tipo">{{GERENCIA_3_TIPO}}</span><br>"{{GERENCIA_3_FRASE}}" (pág. {{GERENCIA_3_PAG}})</div>
+
+<h2>4. Guidance del año</h2>
+<!-- Rango de EBITDAR ajustado para el año completo que publica la empresa, y si cambió respecto del guidance anterior. -->
+<table>
+  <tr><th>Indicador</th><th>Guidance vigente</th><th>Fecha del guidance</th><th>Cambio vs. anterior</th><th>Pág.</th></tr>
+  <tr><td>EBITDAR ajustado del año</td><td>{{GUIDANCE_EBITDAR}}</td><td>{{GUIDANCE_FECHA}}</td><td>{{GUIDANCE_CAMBIO}}</td><td>{{GUIDANCE_PAG}}</td></tr>
+</table>
+
+<h2>5. Puntos a vigilar</h2>
+<!-- Dos puntos concretos, cada uno apoyado en una cifra del reporte con su página. -->
+<ul>
+  <li>{{VIGILAR_1}}</li>
+  <li>{{VIGILAR_2}}</li>
+</ul>
+
+<h2>6. Verificación del analista</h2>
+<div class="analista">
+  <p><strong>Cifras revisadas contra el PDF:</strong> {{ANALISTA_CIFRAS_REVISADAS}}</p>
+  <p><strong>Errores encontrados:</strong> {{ANALISTA_ERRORES}}</p>
+  <p><strong>Revisado por:</strong> {{ANALISTA_NOMBRE}}</p>
+</div>
+
+<p class="nota">Borrador generado con IA a partir de información pública. No constituye recomendación de inversión.</p>
+</body>
+</html>

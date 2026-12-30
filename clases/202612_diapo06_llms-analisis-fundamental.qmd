@@ -1,0 +1,1321 @@
+---
+listing_title: "Clase 06 (29-12-2026): LLMs y análisis fundamental"
+pdf: "202612_diapo06_llms-analisis-fundamental.pdf"
+title: "Programa de Formación Profesional en Inversiones con IA Generativa"
+subtitle: "Clase 06 – LLMs y análisis fundamental"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-29"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    self-contained: true
+    incremental: false
+    transition: fade
+    logo: "imagenes/logo_fen.jpg"
+    footer: "© Sebastián Egaña Santibáñez"
+    include-in-header: styles.html
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=1in
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE}
+library(fontawesome)
+```
+
+# Enlaces
+
+-   `r fa("message", fill = "steelblue")` segana\@fen.uchile.cl
+-   `r fa("computer", fill = "steelblue")` <https://segana.netlify.app>
+-   `r fa("linkedin", fill = "steelblue")` <https://www.linkedin.com/in/sebastian-egana-santibanez/>
+-   `r fa("github", fill = "steelblue")` <https://github.com/sebaegana>
+
+---
+
+## Dónde estamos
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_programa-c06.svg){.nostretch fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 6 del 29-12, LLMs y análisis fundamental, marcada como hoy. Las sesiones 1 a 5 están marcadas como dictadas; la 3, Marcos de análisis, y la 5, Fundamental y valoración, aparecen en otro color" width="880px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_programa-c06.pdf){fig-alt="Línea de tiempo de las 14 clases del programa, con la clase 6 del 29-12, LLMs y análisis fundamental, marcada como hoy. Las sesiones 1 a 5 están marcadas como dictadas; la 3, Marcos de análisis, y la 5, Fundamental y valoración, aparecen en otro color" width=100%}
+:::
+
+::: smaller
+**Clase 5:** valor, precio, eficiencia e introducción al análisis técnico. **Hoy:** del estado financiero a una tabla auditada y un reporte, con IA. **Clase 7:** análisis técnico.
+:::
+
+---
+
+## Objetivos de la sesión
+
+Al terminar, podrán:
+
+::: smaller
+1. Explicar por qué las cifras de un estado financiero se extraen **con código** y no copiándolas desde un chat.
+2. Usar **Google Colab** y leer código **Python** básico sin ser programadores.
+3. Construir **paso a paso**, con un LLM, el código que extrae una tabla de un PDF.
+4. **Auditar** ese código con cuadraturas, identidades contables y recálculos.
+5. Generar reportes con una **plantilla HTML** que la IA llena **por secciones**, y comparar dos trimestres.
+:::
+
+---
+
+## Estructura de la sesión
+
+::: tiny
+| Bloque | Duración | Contenido |
+|---|---|---|
+| **Inicio** | 5 min | Dónde estamos |
+| **1** | 10 min | Lo que dejó la clase 5 |
+| **2** | 20 min | Python y Colab, desde cero (paso 0) |
+| **3** | 25 min | Construir el extractor (pasos 1 a 6, guiado) |
+| **Pausa** | 20 min | |
+| **4** | 25 min | Auditar y corregir (pasos 7 a 11, guiado) |
+| **5** | 25 min | El reporte con plantilla (pasos R1 a R6, guiado) |
+| **Cierre** | 40 min | Actividad 04 (25), conversación (10) e ideas clave (5) |
+
+: {tbl-colwidths="[20,20,60]"}
+
+:::
+
+## Prerrequisitos
+
+::: smaller
+Para el ejercicio de hoy necesitan:
+
+- Un **computador** (no tablet ni celular) con Chrome o Edge.
+- Una **cuenta de Google**, para usar Google Colab.
+- Acceso a **ChatGPT o Claude** que permita adjuntar archivos, y el **Bloc de notas** (en Mac, TextEdit).
+- Descargados desde la guía de la **Actividad 04** (sección Clases del sitio): los **reportes 2T25 y 3T25 de LATAM** y la **plantilla HTML**.
+:::
+
+::: smaller
+**No** necesitan saber programar ni instalar nada: Python corre en Colab, dentro del navegador. Si alcanzan, abran <https://colab.research.google.com> antes de empezar.
+:::
+
+# Bloque 1: Lo que dejó la clase 5
+
+---
+
+## El LLM como auditor
+
+::: smaller
+En la clase 5 se revisaron los trabajos del CencoDay: los que **le pidieron explícitamente al LLM verificar la coherencia de las cifras** reportaron inconsistencias en el material de la empresa; los que no lo pidieron, no.
+
+Como se concluyó ahí: *"el sesgo está en la fuente, y el resultado depende de **qué le pedimos al modelo**"*.
+
+**Hoy damos un paso más:** la verificación no queda a criterio del chat. Se escribe como **código**, que se repite igual cada trimestre.
+:::
+
+---
+
+## Valor y precio: qué cambia con la IA
+
+::: micro
+| Idea de la clase 5 | Consecuencia para el research con IA |
+|---|---|
+| El valor depende de los **flujos futuros**; el precio, del consenso | La IA no estima el valor: ordena la información que lo sustenta |
+| En un mercado **semi-fuerte**, la información pública ya está en el precio | Leer más rápido un reporte público **no** da ventaja por sí solo |
+| Mueve el precio la **sorpresa** frente al consenso, no la cifra | Hay que comparar contra el trimestre anterior, el guidance y el consenso |
+| **Teoría del mosaico**: con información pública se puede crear información privada propietaria | La ventaja está en **cruzar fuentes** de forma sistemática y sin errores |
+| Small caps chilenas **sin sell side** relevante: menos eficientes, con espacio para el análisis fundamental | Con IA, cubrir una empresa más cuesta menos |
+| La IA **acerca** los mercados a la forma semi-fuerte, pero genera conductas en manada y *flash crashes* | La ventaja no dura: lo que todos automatizan deja de ser ventaja |
+
+: {tbl-colwidths="[48,52]"}
+:::
+
+::: smaller
+La ventaja no está en leer más rápido, sino en procesar **sin errores y de forma comparable**.
+:::
+
+---
+
+## Qué dice la evidencia
+
+::: tiny
+| Estudio | Qué encontró | Lectura para hoy |
+|---|---|---|
+| **FinanceBench** (Islam et al., 2023): preguntas sobre reportes de empresas | GPT-4 Turbo con búsqueda en documentos respondió mal o no respondió el **81%** de las preguntas | Pedirle cifras a un chat sobre un reporte largo **no es confiable** |
+| **Kim, Muhn y Nikolaev** (2024): estados financieros estandarizados y anónimos | GPT-4 habría predicho la **dirección** de las utilidades mejor que los analistas | **Retirado** temporalmente por sus autores en 2025: un coautor encontró inconsistencias en los datos y los análisis |
+
+: {tbl-colwidths="[30,40,30]"}
+:::
+
+::: smaller
+El primero muestra que el LLM **falla al buscar cifras** en un reporte largo. El segundo fue muy citado y después se retiró: **también la evidencia se verifica**.
+
+De ahí el flujo de hoy: primero una **tabla auditada**, después el texto.
+:::
+
+---
+
+## Cómo llegan las cifras del PDF a la planilla
+
+::: tiny
+| Camino | Ventaja | Problema |
+|---|---|---|
+| **Copiar a mano** | Control total | Lento; errores de tipeo; no escala |
+| **Pedirle la tabla al chat** | Rápido | No es verificable; puede mezclar columnas o inventar |
+| **Código escrito por un LLM** | Repetible, auditable y reutilizable el próximo trimestre | Hay que revisarlo: puede fallar en silencio |
+| **Datos estructurados** (XBRL de la CMF, terminal) | Exacto | No siempre existe ni trae todo (clase 4) |
+
+: {tbl-colwidths="[28,36,36]"}
+:::
+
+::: smaller
+La regla de la clase 4 era **no usar un LLM para lo que una planilla hace exacto**. Hoy, el LLM **escribe el código** que lleva el PDF a la planilla.
+:::
+
+# Bloque 2: Python y Colab, desde cero
+
+---
+
+## Por qué Python, si no somos programadores
+
+::: smaller
+- Hoy **no vamos a aprender a programar**. Vamos a aprender a **pedir, leer, correr y revisar** código que escribe un LLM.
+- **Python** es el lenguaje más usado para datos y finanzas: el LLM lo escribe bien y hay librerías para casi todo, incluido leer PDF.
+- **Google Colab** corre Python en el navegador: no hay que instalar nada y el código queda guardado en Google Drive.
+:::
+
+::: smaller
+La pregunta de hoy no es "¿sé escribir este código?", sino **"¿sé verificar que hace lo que dice?"**: la misma pregunta que nos hacemos frente a un informe sell side.
+:::
+
+---
+
+## Colab en cuatro movimientos
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+1. [colab.research.google.com](https://colab.research.google.com) → **Nuevo notebook**.
+2. Un notebook es una lista de **celdas** con código.
+3. Se corre con **▶** o **Shift + Enter**; el resultado aparece **debajo**.
+4. La **carpeta** (izquierda) abre **Archivos**: ahí se suben los PDF.
+:::
+:::
+
+::: {.column width="50%"}
+::: tiny
+**Prueben ahora**, una celda por bloque:
+
+```python
+print("Hola desde Python")
+```
+
+```text
+Hola desde Python
+```
+
+```python
+2 + 2
+```
+
+```text
+4
+```
+
+```python
+empresa = "LATAM"
+ingresos = [3394451, 404496, 57352]
+print(empresa, "ingresos totales:", sum(ingresos))
+```
+
+```text
+LATAM ingresos totales: 3856299
+```
+:::
+:::
+:::
+
+::: tiny
+**Ojo:** las celdas se corren **en orden**. Si Colab se cierra o queda inactivo, se pierden la memoria y los archivos: hay que subirlos de nuevo y correr desde arriba.
+:::
+
+---
+
+## Leer código sin saber programar
+
+::: tiny
+| Pieza | Ejemplo de hoy | Qué hace |
+|---|---|---|
+| **Variable** | `PDF = "Earning-Release-Q325-SPA.pdf"` | Guarda un valor con un nombre, para usarlo después |
+| **Lista** | `INGRESOS = ["Pasajeros", "Carga"]` | Varios valores en orden, entre corchetes |
+| **Repetir** | `for linea in lineas:` | Hace lo mismo con cada elemento de la lista |
+| **Decidir** | `if m:` | Hace algo solo si se cumple la condición |
+| **Sangría** | 4 espacios al inicio de la línea | Marca qué está **dentro** del `for` o del `if`: en Python, importa |
+| **Comentario** | `# esto no se ejecuta` | Nota para personas; el programa la ignora |
+| **Mostrar** | `print(...)` | Escribe el resultado debajo de la celda |
+
+: {tbl-colwidths="[20,42,38]"}
+:::
+
+## Funciones, librerías y errores
+
+::: columns
+::: {.column width="50%"}
+::: tiny
+**Función:** una receta con nombre. Recibe algo, lo procesa y **devuelve** un resultado.
+
+```python
+def margen(resultado, ingresos):
+    return resultado / ingresos * 100
+
+print(margen(697781, 3856299))
+```
+
+```text
+18.09457720991033
+```
+
+**Librería:** código que otros ya escribieron. Se trae con `import`.
+
+- `pdfplumber`: leer PDF.
+- `pandas`: tablas, como una planilla.
+- `re`: buscar patrones en un texto.
+:::
+:::
+
+::: {.column width="50%"}
+::: tiny
+**Cuando aparece un error en rojo:**
+
+```text
+KeyError: "['Otros ingresos, por función'] not in index"
+```
+
+1. **No es grave:** el programa se detuvo y avisa por qué.
+2. La **última línea** dice el tipo de error y el dato que falló.
+3. Copien el **mensaje completo** y péguenlo en el chat: *"Me dio este error, ¿qué significa y cómo lo corrijo?"*
+4. Un error en rojo es **mejor** que un resultado equivocado sin aviso: eso lo veremos en el paso 7.
+:::
+:::
+:::
+
+---
+
+## Pedirle código a un LLM
+
+::: smaller
+Un buen prompt para código dice **cinco cosas**:
+:::
+
+::: tiny
+| Qué decir | Ejemplo |
+|---|---|
+| **Dónde corre** | "Python en Google Colab" |
+| **Qué tengo** | "El archivo Earning-Release-Q325-SPA.pdf, ya subido" |
+| **Qué quiero que salga** | "Una tabla con las columnas cuenta, reportado, ajustado..." |
+| **Qué no debe hacer** | "No escribas cifras a mano; no adelantes pasos" |
+| **Cómo lo quiero** | "Código simple, con comentarios en español" |
+
+: {tbl-colwidths="[28,72]"}
+:::
+
+::: tiny
+**Primer mensaje del chat**, antes de cualquier paso (lo pegan una vez):
+
+```text
+Voy a trabajar en Google Colab con Python. No soy programador: escribe código simple,
+con comentarios en español, y explica en dos líneas qué hace cada bloque.
+Tengo subidos dos PDF con resultados de LATAM: Earning-Release-Q325-SPA.pdf (3T25)
+y Results_-_SPA_2Q2025.pdf (2T25). Vamos a avanzar de a un paso:
+no adelantes pasos que no te pida y no escribas cifras del PDF a mano en el código.
+```
+:::
+
+---
+
+## Revisar el código, antes y después
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**Antes de correrlo**
+
+- ¿Usa el **archivo** y la **página** correctos?
+- ¿Hay **cifras escritas a mano**?
+- ¿Entiendo qué hace cada bloque? Si no: *"explícame esta línea"*.
+- ¿Hace **solo** lo que pedí, o agregó cosas?
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Después de correrlo**
+
+- ¿La salida es la **esperada**? Cada paso lo indica.
+- Si hay error en rojo: mensaje completo al chat.
+- Sin error: **igual se verifica**. Que corra no significa que esté bien.
+:::
+:::
+:::
+
+::: smaller
+Su LLM puede entregar un código **distinto** al de las láminas. Está bien, siempre que la **salida** sea la misma. Si se traban, copien el de la lámina.
+:::
+
+---
+
+## Paso 0 · Preparar el entorno
+
+::: tiny
+Suban los dos PDF al panel **Archivos** y corran, en dos celdas:
+
+```python
+!pip install -q pdfplumber
+```
+
+```python
+import os
+for archivo in ["Earning-Release-Q325-SPA.pdf", "Results_-_SPA_2Q2025.pdf"]:
+    if os.path.exists(archivo):
+        print(archivo, "→ está")
+    else:
+        print(archivo, "→ NO ESTÁ: súbanlo al panel Archivos")
+```
+
+```text
+Earning-Release-Q325-SPA.pdf → está
+Results_-_SPA_2Q2025.pdf → está
+```
+:::
+
+::: smaller
+`!pip install` instala la librería `pdfplumber` en Colab: el `!` indica que es una instrucción para la máquina, no código Python. **Verificar:** los dos archivos "→ está". Si no, nadie avanza al paso 1.
+:::
+
+# Bloque 3: Construir el extractor, paso a paso
+
+---
+
+## El flujo
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_pdf-tabla.svg){.nostretch fig-alt="Flujo de extracción: un LLM escribe el código; el código lee el texto de la página del PDF del reporte de resultados y arma una tabla con cuenta, cifras y página; la tabla pasa por controles de cuadraturas y variaciones; si todo está bien, queda una tabla auditada en CSV; si falla un control, se le muestra el error al LLM y se corrige el código. El LLM no lee ni copia cifras; los controles comparan lo que dice el PDF con lo que se recalcula" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_pdf-tabla.pdf){fig-alt="Flujo de extracción: un LLM escribe el código; el código lee el texto de la página del PDF del reporte de resultados y arma una tabla con cuenta, cifras y página; la tabla pasa por controles de cuadraturas y variaciones; si todo está bien, queda una tabla auditada en CSV; si falla un control, se le muestra el error al LLM y se corrige el código. El LLM no lee ni copia cifras; los controles comparan lo que dice el PDF con lo que se recalcula" width=100%}
+:::
+
+::: smaller
+El LLM **nunca toca una cifra**: escribe el código, y el código lee el PDF.
+:::
+
+---
+
+## Cómo vamos a trabajar
+
+::: smaller
+Construimos el código **juntos, en 11 pasos** (el 10 en dos partes). En cada paso:
+
+1. Un **prompt corto** al LLM, en el mismo chat del primer mensaje: una sola tarea.
+2. El **código** que resulta, en una celda nueva de Colab.
+3. Una **verificación**: qué debería verse antes de seguir.
+
+Un prompt gigante entrega 80 líneas que nadie revisa. **Un paso a la vez** entrega código que se entiende y errores que se encuentran.
+:::
+
+::: tiny
+Todo el código de las láminas está también en [actividad04_paso_a_paso.py](materials/actividad04_paso_a_paso.py).
+:::
+
+---
+
+## Paso 1 · Abrir el PDF y encontrar la página
+
+::: tiny
+**Prompt:** *"Abre Earning-Release-Q325-SPA.pdf con pdfplumber, dime cuántas páginas tiene y en cuáles aparece 'TOTAL INGRESOS OPERACIONALES'."*
+
+```python
+import pdfplumber
+
+PDF = "Earning-Release-Q325-SPA.pdf"
+pdf = pdfplumber.open(PDF)
+print("Páginas:", len(pdf.pages))
+
+for i, pagina in enumerate(pdf.pages, start=1):
+    if "TOTAL INGRESOS OPERACIONALES" in (pagina.extract_text() or ""):
+        print("Aparece en la página", i)
+```
+
+```text
+Páginas: 18
+Aparece en la página 10
+Aparece en la página 11
+```
+:::
+
+::: smaller
+**Verificar:** dos páginas. La 10 es el **trimestre**; la 11, el **acumulado** del año. Hoy trabajamos con la 10.
+:::
+
+---
+
+## Paso 2 · Mirar el texto antes de escribir código
+
+::: tiny
+**Prompt:** *"Muestra las primeras 12 líneas del texto de la página 10."*
+
+```python
+PAGINA = 10
+texto = pdf.pages[PAGINA - 1].extract_text()
+lineas = texto.splitlines()
+for linea in lineas[:12]:
+    print(linea)
+```
+
+```text
+Resultados Financieros Consolidados para el tercer trimestre de 2025 (en miles de dólares estadounidenses)
+...
+2025 Ajustes Var. %
+Pasajeros 3.394.451 — 3.394.451 2.864.715 18,5%
+Carga 404.496 — 404.496 380.507 6,3%
+Otros ingresos, por función 57.352 — 57.352 42.060 36,4%
+TOTAL INGRESOS OPERACIONALES 3.856.299 — 3.856.299 3.287.282 17,3%
+```
+:::
+
+::: smaller
+**Verificar:** la **unidad** (miles de US\$), las **cinco columnas** (reportado, ajustes, ajustado, año anterior ajustado y variación) y el formato: punto de miles, coma decimal, negativos entre paréntesis, "—" para cero.
+:::
+
+---
+
+## Paso 3 · Probar lo obvio: `extract_tables()`
+
+::: tiny
+**Prompt:** *"Prueba extract_tables() en la página 10 y muestra la tabla que encuentre."*
+
+```python
+for fila in pdf.pages[PAGINA - 1].extract_tables()[1]:
+    print(fila)
+```
+
+```text
+['', '', 'Para el trimestre terminado el 30 de septiembre']
+['2025 2024\n2025 Ajustes Var. %\nAjustado Ajustado', None, None]
+```
+:::
+
+::: smaller
+**Verificar:** corre **sin error** y no sirve: solo encuentra los encabezados. La tabla no tiene líneas que marquen las celdas.
+
+**Decisión:** leer el **texto línea a línea**, que en el paso 2 se veía limpio.
+:::
+
+---
+
+## Paso 4 · Convertir una cifra en formato chileno
+
+::: tiny
+**Prompt:** *"Escribe una función a_numero(s) que convierta '3.394.451' en 3394451, '(484.673)' en -484673, '—' en 0 y '18,5' en 18.5. Agrega un assert por cada caso."*
+
+```python
+def a_numero(s):
+    s = s.strip()
+    if s == "—":
+        return 0.0
+    negativo = s.startswith("(") and s.endswith(")")
+    s = s.strip("()").replace(".", "").replace(",", ".")
+    return -float(s) if negativo else float(s)
+
+assert a_numero("3.394.451") == 3394451
+assert a_numero("(484.673)") == -484673
+assert a_numero("—") == 0
+assert a_numero("18,5") == 18.5
+print("4 pruebas OK")
+```
+
+```text
+4 pruebas OK
+```
+:::
+
+::: smaller
+`assert` comprueba que algo sea cierto: si no lo es, el programa se detiene con un error. **Verificar:** las pruebas **las define el analista**, con casos reales del PDF.
+:::
+
+---
+
+## Paso 5 · Separar una línea en cuenta y cifras
+
+::: tiny
+**Prompt:** *"Escribe una expresión regular que separe una línea en la cuenta y sus cinco valores. Pruébala con la línea de Pasajeros."*
+
+```python
+import re
+NUM = r"\(?[\d.]+(?:,\d+)?\)?|—"           # 3.394.451 · (484.673) · —
+VAR = r"\(?[\d.,]+%\)?|n\.m"               # 18,5% · (4,7%) · n.m
+FILA = re.compile(
+    rf"^(?P<cuenta>[A-Za-zÁÉÍÓÚÑáéíóúñ/() ]+?) "
+    rf"(?P<reportado>{NUM}) (?P<ajustes>{NUM}) (?P<ajustado>{NUM}) "
+    rf"(?P<anterior>{NUM}) (?P<var>{VAR})$"
+)
+m = FILA.match("Pasajeros 3.394.451 — 3.394.451 2.864.715 18,5%")
+print(m.groupdict())
+```
+
+```text
+{'cuenta': 'Pasajeros', 'reportado': '3.394.451', 'ajustes': '—', 'ajustado': '3.394.451',
+ 'anterior': '2.864.715', 'var': '18,5%'}
+```
+:::
+
+::: smaller
+Cómo leer el patrón: `\d` es un dígito; `+`, uno o más; `?`, opcional; `|`, "o"; `[...]`, **cualquiera** de los caracteres de adentro; `^` y `$`, inicio y fin de la línea. **Verificar:** la línea se separa bien. Pero una línea **no es todo el estado de resultados**.
+:::
+
+---
+
+## Paso 6 · Todas las líneas: la primera tabla
+
+::: tiny
+**Prompt:** *"Aplica la expresión a todas las líneas y arma una tabla de pandas con las columnas cuenta, reportado, ajustes, ajustado, anio_anterior, var_reportada y pagina."*
+
+```python
+import pandas as pd
+def extraer(lineas, pagina=PAGINA):
+    filas = []
+    for linea in lineas:
+        m = FILA.match(linea.strip())
+        if m:
+            filas.append({"cuenta": m["cuenta"].strip(),
+                          "reportado": a_numero(m["reportado"]), "ajustes": a_numero(m["ajustes"]),
+                          "ajustado": a_numero(m["ajustado"]), "anio_anterior": a_numero(m["anterior"]),
+                          "var_reportada": m["var"], "pagina": pagina})
+    return pd.DataFrame(filas).set_index("cuenta")
+
+df = extraer(lineas)
+print(len(df), "filas")
+```
+
+```text
+24 filas
+```
+:::
+
+::: smaller
+`df` es una tabla de **pandas** (*DataFrame*): una fila por cuenta y una columna por cifra, como una hoja de Excel. Sin errores, sin advertencias, cifras con buena pinta. **¿Está bien?**
+:::
+
+# Pausa (20 min)
+
+# Bloque 4: Auditar y corregir
+
+---
+
+## Paso 7 · Primer control: la cuadratura
+
+::: tiny
+**Prompt:** *"Verifica que Pasajeros + Carga + Otros ingresos, por función sumen el TOTAL INGRESOS OPERACIONALES."*
+
+```python
+INGRESOS = ["Pasajeros", "Carga", "Otros ingresos, por función"]
+presentes = [c for c in INGRESOS if c in df.index]
+suma = df.loc[presentes, "reportado"].sum()
+total = df.loc["TOTAL INGRESOS OPERACIONALES", "reportado"]
+print("Partidas encontradas:", presentes)
+print(f"Suma: {suma:,.0f}  Total PDF: {total:,.0f}  Diferencia: {total - suma:,.0f}")
+```
+
+```text
+Partidas encontradas: ['Pasajeros', 'Carga']
+Suma: 3,798,947  Total PDF: 3,856,299  Diferencia: 57,352
+```
+:::
+
+::: smaller
+`df.loc[fila, columna]` toma una celda de la tabla. Python muestra los miles con **coma** (3,856,299). **Falta una fila**, y la diferencia es exactamente su monto. El PDF trae sus propios totales: **sirven para revisarlo**.
+:::
+
+---
+
+## Paso 8 · Diagnosticar: ¿qué quedó afuera?
+
+::: tiny
+**Prompt:** *"Muestra las líneas que tienen cifras pero no calzan con la expresión regular."*
+
+```python
+for linea in lineas:
+    if re.search(r"\d{1,3}\.\d{3}", linea) and not FILA.match(linea.strip()):
+        print(linea)
+```
+
+```text
+Otros ingresos, por función 57.352 — 57.352 42.060 36,4%
+EBITDAR ajustado 1.149.657 827.852 38,9%
+```
+:::
+
+::: smaller
+Dos líneas, dos casos distintos:
+
+- **Otros ingresos, por función:** debía entrar. La **coma** del nombre no está en el patrón de la cuenta (paso 5).
+- **EBITDAR ajustado:** es de otra tabla, con tres columnas. Está bien que no entre.
+
+No todo lo que queda fuera es un error: **hay que mirar cada caso**.
+:::
+
+---
+
+## Paso 9 · Corregir solo lo que falló
+
+::: tiny
+**Prompt:** *"La línea 'Otros ingresos, por función ...' no calza porque la cuenta tiene una coma. Corrige solo el patrón de la cuenta."*
+
+```python
+FILA = re.compile(
+    rf"^(?P<cuenta>[A-Za-zÁÉÍÓÚÑáéíóúñ/(), ]+?) "      # antes: [A-Za-zÁÉÍÓÚÑáéíóúñ/() ]
+    rf"(?P<reportado>{NUM}) (?P<ajustes>{NUM}) (?P<ajustado>{NUM}) "
+    rf"(?P<anterior>{NUM}) (?P<var>{VAR})$"
+)
+df = extraer(lineas)
+suma = df.loc[INGRESOS, "reportado"].sum()
+print(len(df), "filas.", f"Suma: {suma:,.0f}  Total PDF: {total:,.0f}")
+```
+
+```text
+25 filas. Suma: 3,856,299  Total PDF: 3,856,299
+```
+:::
+
+::: smaller
+**Un carácter** de diferencia: la coma. Por eso se le pide al LLM que cambie **solo** lo que falló: si reescribe todo, hay que volver a revisar todo.
+:::
+
+---
+
+## Paso 10a · Controles de estructura
+
+::: tiny
+**Prompt:** *"Escribe controles_estructura(df) que devuelva una lista de errores si la tabla no tiene 25 filas o si falta alguna de las cuentas de ingresos, costos y totales."*
+
+```python
+COSTOS = ["Remuneraciones", "Combustibles", "Comisiones", "Depreciación y Amortización",
+          "Otros Arriendos y Tasas de Aterrizaje", "Servicio de Pasajeros",
+          "Mantenimiento", "Otros costos de operaciones", "Otras ganancias/(pérdidas)"]
+TOTALES = ["TOTAL INGRESOS OPERACIONALES", "TOTAL COSTOS OPERACIONALES", "RESULTADO OPERACIONAL"]
+
+def controles_estructura(df):
+    errores = []
+    if len(df) != 25:
+        errores.append(f"Se esperaban 25 filas y hay {len(df)}")
+    faltan = [c for c in INGRESOS + COSTOS + TOTALES if c not in df.index]
+    if faltan:
+        errores.append(f"Faltan filas: {faltan}")
+    return errores
+
+print(controles_estructura(df) or "Estructura OK")
+```
+
+```text
+Estructura OK
+```
+:::
+
+::: smaller
+Primero la **estructura**: si falta una cuenta, no tiene sentido sumar. El mensaje dice **qué** falta. En el 10b, la **tolerancia** de 1,5 (miles de US\$) existe porque el PDF redondea: las partes pueden no sumar exacto el total.
+:::
+
+---
+
+## Paso 10b · Controles de cifras
+
+::: micro
+**Prompt:** *"Escribe controles_cifras(df): ingresos y costos suman su total, resultado operacional = ingresos + costos, reportado + ajustes = ajustado y variación recalculada a 0,1 pp de la informada. Tolerancia 1,5. Luego auditar(df) que junte ambos."*
+
+```python
+def controles_cifras(df, tol=1.5):
+    errores = []
+    for col in ["reportado", "ajustado", "anio_anterior"]:
+        ing, cos = df[col][INGRESOS].sum(), df[col][COSTOS].sum()
+        if abs(ing - df[col]["TOTAL INGRESOS OPERACIONALES"]) > tol:
+            errores.append(f"Ingresos no cuadran ({col})")
+        if abs(cos - df[col]["TOTAL COSTOS OPERACIONALES"]) > tol:
+            errores.append(f"Costos no cuadran ({col})")
+        if abs(ing + cos - df[col]["RESULTADO OPERACIONAL"]) > tol:
+            errores.append(f"Resultado operacional no cuadra ({col})")
+    for cuenta, f in df.iterrows():
+        if abs(f.reportado + f.ajustes - f.ajustado) > tol:
+            errores.append(f"Reportado + ajustes ≠ ajustado: {cuenta}")
+        if f.var_reportada != "n.m" and f.anio_anterior != 0:
+            calc = (f.ajustado / f.anio_anterior - 1) * 100
+            if abs(calc - a_numero(f.var_reportada.replace("%", ""))) > 0.1:
+                errores.append(f"Variación no calza: {cuenta}")
+    return errores
+
+def auditar(df):
+    return controles_estructura(df) or controles_cifras(df)
+
+print(auditar(df) or "Todos los controles OK")
+```
+
+```text
+Todos los controles OK
+```
+:::
+
+---
+
+## Paso 11 · El mismo código, otro reporte
+
+::: tiny
+**Prompt:** *"Junta todo en estado_de_resultados(archivo, pagina) que se detenga con un mensaje claro si falla un control. Pruébala con el reporte 2T25 y guarda las dos tablas en CSV."*
+
+```python
+def estado_de_resultados(archivo, pagina=10):
+    with pdfplumber.open(archivo) as pdf:
+        lineas = pdf.pages[pagina - 1].extract_text().splitlines()
+    df = extraer(lineas, pagina)
+    errores = auditar(df)
+    if errores:
+        raise ValueError(f"{archivo}: " + "; ".join(errores))
+    return df
+
+df_2t = estado_de_resultados("Results_-_SPA_2Q2025.pdf")
+print("2T25:", len(df_2t), "filas, controles OK")
+df.to_csv("LATAM_3T25_estado_resultados.csv")
+df_2t.to_csv("LATAM_2T25_estado_resultados.csv")
+```
+
+```text
+2T25: 25 filas, controles OK
+```
+:::
+
+::: smaller
+`raise` detiene el programa con un mensaje: es el "fallar fuerte". Un código que solo funciona con el documento con que se escribió **no está probado**. `df` (3T25) y `df_2t` (2T25) son la **tabla auditada** del bloque 5.
+:::
+
+---
+
+## Los controles, en resumen
+
+::: micro
+| Control | Qué compara | Qué detecta | Paso |
+|---|---|---|---|
+| **Conteo de filas y cuentas** | Filas extraídas vs. las 25 líneas del estado | Filas perdidas o duplicadas | 10a |
+| **Cuadratura** | Suma de las partidas vs. el total que informa el PDF | Filas perdidas, signos, columnas cruzadas | 7 y 10b |
+| **Identidad contable** | Resultado operacional = ingresos + costos | Signos y totales mal leídos | 10b |
+| **Reportado + ajustes = ajustado** | Fila por fila | Columnas corridas | 10b |
+| **Variación recalculada** | (actual / anterior − 1) vs. el % del PDF | Columnas mezcladas, años cruzados | 10b |
+| **Segundo documento** | El mismo código sobre el 2T25 | Código hecho a la medida de un solo PDF | 11 |
+| **Cruce con otra página** | HITOS de la página 1 (US\$ millones) vs. página 10 | Unidades: miles vs. millones | — |
+| **Muestreo manual** | Tres cifras contra el PDF, a ojo | Lo que ningún control automático mira | — |
+
+: {tbl-colwidths="[24,36,28,12]"}
+:::
+
+---
+
+## Buenas prácticas con código generado
+
+::: smaller
+- **Un paso, un prompt, una verificación**: no avanzar con un paso sin revisar.
+- **Mirar los datos antes de programar** (paso 2) y **probar lo obvio** aunque falle (paso 3).
+- **Ninguna cifra escrita a mano** en el código: un número del PDF en el código es señal de alerta.
+- **Fallar fuerte:** si falta una fila, el programa se detiene; nunca rellena con cero.
+- **Corregir solo lo que falló** y volver a correr todos los controles.
+- **Guardar** prompt, versión del código y PDF: el riesgo "no reproducible" de la clase 4.
+:::
+
+---
+
+## Dos cifras para lo mismo
+
+::: smaller
+Utilidad neta atribuible a la controladora de LATAM, **3T25**, en el mismo documento:
+:::
+
+::: tiny
+| Dónde | 3T25 | 3T24 | Variación | Qué es |
+|---|---:|---:|---:|---|
+| **HITOS, página 1** (US\$ millones) | 379 | 301 | +25,8% | Cifra **reportada** |
+| **Estado de resultados, página 10** (miles de US\$) | 409.075 | 338.509 | +20,8% | Cifra **ajustada** |
+
+: {tbl-colwidths="[38,13,13,14,22]"}
+:::
+
+::: smaller
+Las dos están bien. Un código o un chat que las **mezcle** entrega un reporte que **compara una cifra reportada con una ajustada**.
+
+Por eso la plantilla de reporte tiene que decir **qué cifra va en cada casilla**.
+:::
+
+
+# Bloque 5: El reporte con plantilla, paso a paso
+
+---
+
+## Por qué una plantilla
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**"Hazme un reporte de LATAM"**
+
+- Formato distinto cada vez.
+- No se puede comparar entre trimestres ni entre empresas.
+- Hechos y opiniones de la gerencia mezclados.
+- La IA decide qué incluir.
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Plantilla HTML con *placeholders***
+
+- Estructura fija: la IA solo llena los huecos `{{{ }}}`.
+- Cada cifra con su página.
+- Una sección separada para las opiniones de la gerencia.
+- Campos del **analista** que la IA no toca.
+:::
+:::
+:::
+
+::: smaller
+Es la **automatización con IA** de la clase 02: pasos fijos y el modelo no decide el camino.
+:::
+
+---
+
+## HTML en dos minutos
+
+::: columns
+::: {.column width="55%"}
+::: tiny
+**Lo que hay en el archivo** (Bloc de notas):
+
+```html
+<h2>1. Métricas del trimestre</h2>
+<!-- Usar el estado de resultados del TRIMESTRE. -->
+<table>
+  <tr><td>Ingresos operacionales totales</td>
+      <td>{{ING_ACTUAL}}</td></tr>
+</table>
+```
+
+**Lo que muestra el navegador** (doble clic):
+
+> **1. Métricas del trimestre**
+>
+> Ingresos operacionales totales  `{{{ING_ACTUAL}}}`
+:::
+:::
+
+::: {.column width="45%"}
+::: tiny
+- Un archivo **HTML** es **texto** con etiquetas entre `< >`. El navegador las usa para dar formato y no las muestra.
+- `<h2>` es un título; `<table>`, `<tr>` y `<td>`, una tabla.
+- `<!-- ... -->` es un **comentario**: el navegador no lo muestra, pero la IA **sí lo lee**. Ahí van las instrucciones de cada sección.
+- `{{{ING_ACTUAL}}}` es un ***placeholder***: texto común que la IA reemplaza.
+
+**No hay que escribir HTML**, solo abrirlo de las dos maneras.
+:::
+:::
+:::
+
+---
+
+## La plantilla por dentro
+
+::: tiny
+```html
+<h2>1. Métricas del trimestre</h2>
+<!-- Usar el estado de resultados del TRIMESTRE. Cifras AJUSTADAS donde se indica. -->
+<tr><td>EBITDAR ajustado</td>
+    <td>{{EBITDAR_ACTUAL}}</td><td>{{EBITDAR_ANTERIOR}}</td>
+    <td>{{EBITDAR_VAR}}</td><td>{{EBITDAR_PAG}}</td></tr>
+
+<h2>3. Lo que dice la gerencia</h2>
+<!-- Frases textuales que NO sean hechos verificables: OPINIÓN o PROYECCIÓN. -->
+<span class="tipo">{{GERENCIA_1_TIPO}}</span> "{{GERENCIA_1_FRASE}}" (pág. {{GERENCIA_1_PAG}})
+
+<h2>6. Verificación del analista</h2>
+<p>Errores encontrados: {{ANALISTA_ERRORES}}</p>
+```
+:::
+
+::: smaller
+Seis secciones y tres tipos de hueco: **cifras** (con página), **texto** (resumen, frases de la gerencia) y **del analista**, que deben quedar vacíos.
+:::
+
+---
+
+## Cómo vamos a trabajar el reporte
+
+::: smaller
+El mismo ritmo del código: **un prompt por sección, una verificación por sección**. Seis pasos, R1 a R6, con el reporte **2T25**.
+
+- **Dos ventanas:** el chat (ChatGPT o Claude) y Colab, donde está la **tabla auditada** del paso 11.
+- **Un chat nuevo**, distinto del que escribió el código, con el PDF 2T25 y la plantilla adjuntos.
+- La IA llena **una sección a la vez** y la muestra **en el chat**. El HTML completo se pide solo al final, cuando todo está revisado.
+:::
+
+::: tiny
+Si la IA llena todo de una vez, entrega una página que se ve bien y que nadie revisa: es el "prompt gigante" del bloque 3. En la actividad lo probaremos de esa forma con el 3T25, y compararemos.
+:::
+
+---
+
+## Paso R1 · Abrir la plantilla, sin IA
+
+::: smaller
+1. Descarguen **plantilla_reporte_trimestral.html** y ábranla con **doble clic**: se abre en el navegador, con los `{{{ }}}` a la vista.
+2. Ábranla también con el **Bloc de notas** (clic derecho → *Abrir con*; en Mac, TextEdit): aparecen las etiquetas y los comentarios.
+3. Recorran las seis secciones: **qué pide** cada una y **de dónde** debería salir.
+:::
+
+::: smaller
+**Verificar:** encuentran las **seis secciones** y saben cuál es del analista (la 6). En el navegador **no** se ven los comentarios; en el Bloc de notas, sí.
+:::
+
+---
+
+## Paso R2 · Primer mensaje: el mapa, antes de llenar
+
+::: tiny
+Chat **nuevo**. Adjunten el **PDF 2T25** (Results_-_SPA_2Q2025.pdf) y la **plantilla**, y peguen:
+
+```text
+Adjunto el reporte de resultados 2T25 de LATAM (PDF) y una plantilla HTML.
+Vamos a llenar la plantilla de a una sección. Todavía no llenes nada.
+Lee los comentarios <!-- --> de la plantilla y dime, para cada sección,
+qué datos pide y en qué página del PDF están.
+```
+:::
+
+::: smaller
+**Verificar:**
+
+- Métricas del trimestre → **página 10**, el estado de resultados del trimestre. Si propone la página 1 (HITOS, en US\$ millones y con la utilidad reportada) o la 11 (acumulado), corríjanlo **ahora**.
+- Guidance → **página 7**.
+
+Es el paso 2 del código: **mirar antes de llenar**.
+:::
+
+---
+
+## Paso R3 · Sección 1: las cifras
+
+::: tiny
+```text
+Llena solo la sección 1. Muéstrala como una tabla en el chat, no en HTML.
+- Estado de resultados del trimestre (página 10), en la unidad del PDF, sin convertir ni redondear.
+- Margen operacional en %, con un decimal; su variación en puntos porcentuales.
+- Indica la página de cada cifra.
+```
+:::
+
+::: micro
+**Qué debería verse** (miles de US\$):
+
+| Métrica | 2T25 | 2T24 | Variación | Pág. |
+|---|---:|---:|---:|---:|
+| Ingresos operacionales totales | 3.279.042 | 3.029.918 | 8,2% | 10 |
+| Resultado operacional ajustado | 422.806 | 273.796 | 54,4% | 10 |
+| Margen operacional ajustado | 12,9% | 9,0% | 3,9 pp | 10 |
+| EBITDAR ajustado | 850.058 | 618.585 | 37,4% | 10 |
+| Utilidad neta atribuible a la controladora (ajustada) | 282.745 | 104.803 | 169,8% | 10 |
+
+: {tbl-colwidths="[44,15,15,16,10]"}
+:::
+
+::: tiny
+Antes de verificar: ¿dice **miles** de US\$ y página **10**? Si dice millones o página 1, la IA usó los HITOS.
+:::
+
+---
+
+## Paso R3 · Verificar con la tabla auditada
+
+::: tiny
+En **Colab**, una celda nueva:
+
+```python
+cuentas = ["TOTAL INGRESOS OPERACIONALES", "RESULTADO OPERACIONAL",
+           "Propietarios de la controladora"]
+print(df_2t.loc[cuentas, ["ajustado", "anio_anterior", "var_reportada"]])
+ing = df_2t.loc["TOTAL INGRESOS OPERACIONALES"]
+ro = df_2t.loc["RESULTADO OPERACIONAL"]
+print(f"Margen: {ro.ajustado / ing.ajustado * 100:.1f}%",
+      f"vs {ro.anio_anterior / ing.anio_anterior * 100:.1f}%")
+```
+
+```text
+                                  ajustado  anio_anterior var_reportada
+cuenta
+TOTAL INGRESOS OPERACIONALES     3279042.0      3029918.0          8,2%
+RESULTADO OPERACIONAL             422806.0       273796.0         54,4%
+Propietarios de la controladora   282745.0       104803.0        169,8%
+Margen: 12.9% vs 9.0%
+```
+:::
+
+::: smaller
+**Verificar:** ingresos, resultado operacional y utilidad, **iguales** a Colab. Margen, igual al **recalculado**. EBITDAR, que no está en la tabla auditada: buscar "EBITDAR ajustado" en la **página 10** del PDF.
+:::
+
+---
+
+## Paso R4 · Secciones 2 y 3: el texto
+
+::: tiny
+```text
+Ahora llena las secciones 2 y 3, siguiendo los comentarios de la plantilla.
+Muéstralas en el chat, no en HTML. En el resumen usa solo cifras de la
+sección 1. En la sección 3 copia las frases tal como están en el PDF,
+sin corregirlas, e indica la página.
+```
+:::
+
+::: columns
+::: {.column width="50%"}
+::: smaller
+**Verificar el resumen**
+
+- Cada cifra está en la tabla del paso R3.
+- No hay adjetivos de la gerencia: "sólido", "disciplina", "récord".
+:::
+:::
+
+::: {.column width="50%"}
+::: smaller
+**Verificar las frases**
+
+- Buscar en el PDF (Ctrl+F) **cuatro o cinco palabras** de cada frase: tiene que aparecer, en la página citada.
+- ¿Es de verdad una **opinión** o una **proyección**, y no un hecho?
+:::
+:::
+:::
+
+::: tiny
+Ejemplo de opinión, en la página 2: *"El segundo trimestre de 2025 reafirmó la capacidad del grupo LATAM para generar un crecimiento rentable con consistencia y disciplina"*.
+:::
+
+---
+
+## Paso R5 · Secciones 4 y 5: guidance y puntos a vigilar
+
+::: tiny
+```text
+Ahora llena las secciones 4 y 5. Muéstralas en el chat, no en HTML.
+En la 4 indica el rango vigente de EBITDAR ajustado para 2025, su fecha
+y el rango anterior, si el PDF lo trae.
+```
+:::
+
+::: smaller
+**Verificar en la página 7 del PDF:**
+
+- Guidance vigente de EBITDAR ajustado: **US\$3,65 a 3,85 mil millones**, del **28 de julio de 2025**.
+- Anterior, del 28 de abril: **US\$3,40 a 3,75 mil millones**. Cambio: el rango subió.
+- Cada punto a vigilar trae **una cifra con su página**: revisar esa cifra.
+:::
+
+::: tiny
+Anoten el guidance vigente: en la actividad, el reporte 3T25 debería mostrarlo como "anterior".
+:::
+
+---
+
+## Paso R6 · Armar el HTML y firmarlo
+
+::: tiny
+```text
+Devuelve ahora la plantilla completa, en un solo bloque de código HTML, con lo
+que ya revisamos. No cambies cifras, frases, etiquetas ni estilos.
+No llenes los campos {{ANALISTA_...}}: déjalos tal cual.
+```
+:::
+
+::: smaller
+1. Copien el código, péguenlo en el Bloc de notas y guárdenlo como `reporte_2T25.html` (tipo: *Todos los archivos*). Ábranlo con doble clic.
+2. **Verificar:** Ctrl+F `{{` en el Bloc de notas: solo quedan los tres `{{{ANALISTA_...}}}`. Revisen **tres cifras** al azar: lo que la IA reescribe, se vuelve a revisar.
+3. **Firmar:** llenen ustedes los tres campos del analista en el Bloc de notas, guarden y vuelvan a abrir.
+:::
+
+::: tiny
+En Claude, el HTML se puede ver también como vista previa en el chat; igual hay que guardarlo para firmarlo.
+:::
+
+---
+
+## Los controles del reporte, en resumen
+
+::: micro
+| Control | Qué compara | Qué detecta | Paso |
+|---|---|---|---|
+| **Mapa antes de llenar** | Páginas que propone la IA vs. las del PDF | HITOS (millones, reportada) o acumulado en vez del trimestre | R2 |
+| **Cifras vs. tabla auditada** | Sección 1 vs. el `df_2t` de Colab | Cifras inventadas, columna equivocada, unidad cambiada | R3 |
+| **Recálculo** | Margen de la IA vs. RO / ingresos | Márgenes copiados de otra línea | R3 |
+| **Búsqueda textual** | Frases de la gerencia vs. el PDF (Ctrl+F) | Paráfrasis presentadas como cita, páginas erradas | R4 |
+| **Hecho u opinión** | Resumen vs. tabla de la sección 1 | Adjetivos de la gerencia en el resumen | R4 |
+| **Coherencia entre reportes** | Guidance anterior del 3T25 vs. vigente del 2T25; trimestre y fecha vs. el encabezado | Rangos mal leídos; texto copiado de otro reporte | R5 y actividad |
+| **Huecos y campos prohibidos** | Ctrl+F `{{` | Placeholders sin llenar, campos del analista llenados | R6 |
+| **Muestreo después de reescribir** | Tres cifras del HTML final vs. las ya revisadas | Cambios al armar el HTML | R6 |
+
+: {tbl-colwidths="[24,34,30,12]"}
+:::
+
+---
+
+## Un error de la propia empresa
+
+::: smaller
+El primer párrafo del reporte **3T25** de LATAM, publicado el 14 de noviembre de 2025, dice:
+
+> "(...) anunció hoy sus resultados financieros consolidados para el **segundo trimestre** que finalizó el **30 de junio de 2025**."
+
+Y repite el tipo de cambio del reporte 2T25: **5,66 BRL por USD frente a 5,21 "en el segundo trimestre de 2024"**.
+
+Es el párrafo del **reporte anterior**, copiado.
+:::
+
+::: tiny
+¿La IA lo detecta al llenar `{{{TRIMESTRE}}}` y `{{{FECHA_PUBLICACION}}}`? ¿Lo habrían visto ustedes? Lo veremos en la actividad.
+:::
+
+# Cierre
+
+---
+
+## Actividad 04: de la tabla al reporte
+
+::: smaller
+**25 minutos, en parejas.** Guía paso a paso: **Actividad 04** en la sección Clases del sitio.
+
+**Parte A (10 min), en Colab:** usen `estado_de_resultados()` con la **página 11** (acumulado del año) en los dos reportes. Uno de los dos falla: diagnostiquen con el **paso 8** y pídanle al LLM que corrija **solo** lo que falló.
+
+**Parte B (15 min), en ChatGPT o Claude:** llenen la plantilla con el reporte **3T25** en un chat nuevo, pero ahora **de una vez**, con un solo prompt. Revísenlo con los controles R2 a R6 y compárenlo con su reporte 2T25.
+:::
+
+---
+
+## Una plantilla, dos reportes
+
+::: {.content-visible when-format="revealjs"}
+![](figuras/fig_plantilla.svg){.nostretch fig-alt="La misma plantilla HTML con placeholders, como INGRESOS y RESUMEN, se entrega a dos chats distintos: el chat 1 llena el reporte 2T25 por secciones y el chat 2 llena el reporte 3T25 de una vez. Cada chat devuelve un reporte HTML lleno. El analista compara los dos: si mantienen la misma estructura, si quedaron placeholders sin llenar, si las cifras coinciden con la tabla auditada y si la IA llenó campos que no debía" width="1000px"}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](figuras/fig_plantilla.pdf){fig-alt="La misma plantilla HTML con placeholders, como INGRESOS y RESUMEN, se entrega a dos chats distintos: el chat 1 llena el reporte 2T25 por secciones y el chat 2 llena el reporte 3T25 de una vez. Cada chat devuelve un reporte HTML lleno. El analista compara los dos: si mantienen la misma estructura, si quedaron placeholders sin llenar, si las cifras coinciden con la tabla auditada y si la IA llenó campos que no debía" width=100%}
+:::
+
+::: smaller
+Un chat **nuevo** por reporte: así el segundo no se contamina con el primero. La comparación dice qué aporta llenar **por secciones**.
+:::
+
+---
+
+## Parte B: el prompt de una vez
+
+::: tiny
+```text
+Adjunto un reporte de resultados (PDF) y una plantilla HTML.
+Devuelve la plantilla completa, con los {{ }} reemplazados, en un solo
+bloque de código HTML.
+
+Reglas:
+- No cambies etiquetas, estilos ni el orden de las secciones.
+- Cada cifra sale del PDF, con su página. Usa el estado de resultados del
+  trimestre, no el acumulado del año, en la unidad del PDF, sin convertir.
+- Si un dato no está en el PDF, escribe NO ENCONTRADO.
+- En "Lo que dice la gerencia" usa frases textuales, no paráfrasis.
+- No llenes los campos {{ANALISTA_...}}: déjalos tal cual.
+```
+:::
+
+::: smaller
+Las **mismas reglas** que en R2 a R6, pero sin pausas para revisar. ¿Qué se pierde? Para el 3T25 la tabla auditada está en `df`: el mismo código del paso R3, cambiando `df_2t` por `df`.
+:::
+
+---
+
+## Para conversar
+
+::: smaller
+1. ¿Qué falló en la página 11 y cómo lo encontraron? ¿Lo habrían visto a simple vista?
+2. Si las dos versiones salieron bien, ¿qué ganaron llenando por secciones? ¿Qué pueden decir que revisaron en cada una?
+3. ¿Preferirían que la IA tome las cifras del PDF o de la tabla auditada? ¿Por qué?
+4. ¿Qué secciones del reporte **no** firmarían sin revisarlas ustedes?
+:::
+
+---
+
+## Ideas clave
+
+::: smaller
+1. Las cifras de un estado financiero se extraen **con código**: repetible, auditable y reutilizable el próximo trimestre.
+2. **Un paso, un prompt, una verificación**: que el código corra no significa que esté bien; el error más peligroso es el **silencioso**.
+3. Cuadraturas, identidades contables y recálculos hacen que **el PDF se revise a sí mismo**.
+4. Una **plantilla fija**, llenada **por secciones**, hace comparables los reportes y separa lo que llena la IA de lo que firma el analista.
+5. **Comparar dos reportes** revela lo que uno solo no muestra, incluidos los errores de la empresa.
+:::
+
+---
+
+## Referencias
+
+::: tiny
+- Clase 5 del programa (22-12-2026): análisis fundamental, valor y precio, análisis técnico y eficiencia de mercado.
+- LATAM Airlines Group (2025). *Resultados 2T 2025*. [Descargar PDF](materials/Results_-_SPA_2Q2025.pdf)
+- LATAM Airlines Group (2025). *Resultados 3T 2025*. [Descargar PDF](materials/Earning-Release-Q325-SPA.pdf)
+- Islam, P. et al. (2023). *FinanceBench: A New Benchmark for Financial Question Answering*. <https://arxiv.org/abs/2311.11944>
+- Kim, A., Muhn, M. y Nikolaev, V. (2024). *Financial Statement Analysis with Large Language Models*. Trabajo retirado en 2025. <https://arxiv.org/abs/2407.17866>
+- pdfplumber: <https://github.com/jsvine/pdfplumber>
+- Google Colab: <https://colab.research.google.com>
+:::
+
+---
+
+## Siglas y términos (1)
+
+::: micro
+| Término | Significado |
+|---|---|
+| **2T25 / 3T25** | Segundo / tercer trimestre de 2025 |
+| **Ajustado / reportado** | Cifra que excluye partidas especiales definidas por la empresa / cifra según NIIF |
+| **Consenso** | Promedio de las estimaciones de los analistas para una cifra |
+| **Cuadratura** | Control de que las partes sumen el total informado |
+| **EBITDAR** | Resultado antes de intereses, impuestos, depreciación, amortización y arriendos |
+| ***Guidance*** | Rango que la empresa publica para sus resultados del año |
+| **HITOS** | Resumen de la página 1 del reporte de LATAM, en US\$ millones |
+| **n.m** | No significativo: la variación no se calcula (por ejemplo, desde cero) |
+| **NIIF** | Normas Internacionales de Información Financiera (IFRS) |
+| **pp** | Puntos porcentuales |
+| **RO** | Resultado operacional |
+| ***Sell side*** | Analistas de corredoras que publican informes y recomendaciones |
+| **XBRL / CMF** | Formato de datos estructurados de los estados financieros / Comisión para el Mercado Financiero |
+
+: {tbl-colwidths="[26,74]"}
+:::
+
+---
+
+## Siglas y términos (2)
+
+::: micro
+| Término | Significado |
+|---|---|
+| **Celda / notebook** | Bloque de código que se corre por separado / documento de Colab hecho de celdas |
+| **CSV** | *Comma-separated values*: tabla en texto plano, se abre en Excel |
+| ***DataFrame*** | Tabla de pandas: filas con nombre y columnas |
+| **Expresión regular** | Patrón de texto que el código usa para reconocer una línea con cifras |
+| **HTML** | Lenguaje de las páginas web; el reporte se abre en cualquier navegador |
+| **Librería** | Código que otros escribieron y que se trae con `import` |
+| ***Placeholder*** | Hueco marcado en una plantilla, aquí `{{{ }}}`, que se reemplaza por contenido |
+| **pandas** | Librería de Python para trabajar con tablas |
+| **pdfplumber** | Librería de Python para leer texto y tablas de un PDF |
+| **Tolerancia** | Diferencia máxima aceptada en un control, por el redondeo del PDF |
+
+: {tbl-colwidths="[26,74]"}
+:::
