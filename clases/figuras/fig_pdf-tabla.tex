@@ -1,0 +1,27 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\usepackage{amssymb}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=2.5cm, minimum height=1.5cm, font=\small},
+           nota/.style={font=\scriptsize, text width=2.7cm, align=center}}
+  % Fila principal
+  \node[gris, p]   (pdf) at (0,0)    {\textbf{PDF}\\reporte de\\resultados};
+  \node[caja, p]   (cod) at (3.4,0)  {\textbf{Código}\\lee el texto\\de la página};
+  \node[caja, p]   (tab) at (6.8,0)  {\textbf{Tabla}\\cuenta, cifras\\y página};
+  \node[verde, p]  (ctl) at (10.2,0) {\textbf{Controles}\\cuadraturas y\\variaciones};
+  \node[gris, p, fill=verde!25] (csv) at (14.0,0) {\textbf{Tabla}\\\textbf{auditada}\\(CSV)};
+  \draw[flecha] (pdf) -- (cod); \draw[flecha] (cod) -- (tab);
+  \draw[flecha] (tab) -- (ctl);
+  \draw[flecha, color=verde] (ctl) -- node[above, font=\scriptsize, color=verde] {ok} (csv);
+  % El LLM escribe el código
+  \node[fuerte, p, minimum height=1.1cm] (llm) at (3.4,2.4) {LLM escribe\\el código};
+  \draw[flecha] (llm) -- (cod);
+  % Ciclo de corrección
+  \draw[flecharoja, rounded corners=6pt] (ctl.north) |- node[pos=0.75, above, font=\scriptsize, color=rojo] {si falla: mostrarle el error al LLM y corregir} (llm.east);
+  % Lo que nunca hace el LLM
+  \node[nota, color=gris] at (6.8,-1.35) {el LLM no lee\\ni copia cifras};
+  \node[nota, color=gris] at (10.2,-1.35) {lo que dice el PDF\\vs.\ lo que se recalcula};
+\end{tikzpicture}
+\end{document}

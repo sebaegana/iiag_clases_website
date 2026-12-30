@@ -1,0 +1,126 @@
+---
+listing_title: "Actividad 04: de la tabla auditada al reporte con plantilla"
+pdf: "202612_actividad04_tabla-y-reporte.pdf"
+title: "De la tabla auditada al reporte con plantilla"
+subtitle: "Actividad 04 — Programa de Formación Profesional en Inversiones con IA Generativa"
+author: "Sebastián Egaña Santibáñez"
+lang: es
+date: "2026-12-29"
+format:
+  html:
+    toc: false
+  pdf:
+    toc: false
+    papersize: a4
+    geometry: margin=2.5cm
+    fontsize: 11pt
+    linestretch: 1.2
+---
+
+**Tiempo total:** 25 minutos, en parejas, más 10 minutos de conversación final. La actividad parte donde terminó el **ejercicio guiado** de la clase: el código (pasos 0 a 11 de las láminas), en el mismo notebook de **Google Colab**, y el reporte 2T25 llenado por secciones (pasos R1 a R6). Para la parte B usen el chat que prefieran: **ChatGPT** o **Claude**.
+
+**Prerrequisitos:** computador con Chrome o Edge, cuenta de Google (para Colab) y acceso a ChatGPT o Claude que permita adjuntar archivos. Para guardar el reporte, el Bloc de notas (en Mac, TextEdit). No hace falta saber programar ni instalar nada.
+
+Sigan las tareas en orden. Cada tarea termina con un **Control**: si no ven lo que describe, resuelvan eso antes de seguir.
+
+## Material
+
+**Tarea 1. Tener a mano el material.** Idealmente, descargado antes de la clase.
+
+| Archivo | Qué es |
+|:---|:---|
+| [Reporte 2T25 de LATAM](materials/Results_-_SPA_2Q2025.pdf) | Resultados del segundo trimestre de 2025 (publicado el 28-07-2025) |
+| [Reporte 3T25 de LATAM](materials/Earning-Release-Q325-SPA.pdf) | Resultados del tercer trimestre de 2025 (publicado el 14-11-2025) |
+| [Código paso a paso](materials/actividad04_paso_a_paso.py) | El código de los pasos 0 a 11 de las láminas, por si se perdieron alguno |
+| [Plantilla del reporte](materials/plantilla_reporte_trimestral.html) | Plantilla HTML con huecos `{{{ }}}` (clic derecho, *Guardar enlace como*) |
+
+: {tbl-colwidths="[30,70]"}
+
+> **Control:** en Colab, el paso 11 de las láminas corre y muestra `2T25: 25 filas, controles OK`, y tienen guardado su `reporte_2T25.html` del paso R6. Si el código no corre, peguen en una celda el código paso a paso y córranlo completo.
+
+## Parte A: el acumulado del año (10 minutos)
+
+**Tarea 2. Probar con la página 11.** La página 11 de cada reporte tiene el estado de resultados **acumulado** del año, con el mismo formato. En una celda nueva:
+
+```python
+for archivo in ["Earning-Release-Q325-SPA.pdf", "Results_-_SPA_2Q2025.pdf"]:
+    try:
+        d = estado_de_resultados(archivo, pagina=11)
+        print(archivo, "OK,", len(d), "filas")
+    except ValueError as e:
+        print("FALLA:", e)
+```
+
+`try` intenta correr el código y, si aparece un error, `except` lo muestra sin detener el resto: así se prueban los dos reportes en una sola celda.
+
+> **Control:** uno de los dos reportes pasa y el otro **falla**. Anoten el mensaje de error: ¿qué fila falta?
+
+**Tarea 3. Diagnosticar.** Adapten el código del **paso 8** de las láminas para mirar las líneas de la página 11 del reporte que falló que tienen cifras pero no calzan con `FILA`.
+
+> **Control:** encontraron la línea que debía entrar y no entró. ¿Qué tiene distinto de las demás? Comparen su última columna con la de otras líneas.
+
+**Tarea 4. Corregir solo lo que falló.** Pídanle al LLM que corrija **solo** el patrón que corresponde, mostrándole la línea y el mensaje de error. Vuelvan a correr la tarea 2.
+
+> **Control:** los dos reportes pasan en la página 11. Corran también `estado_de_resultados()` con la página 10 de ambos: la corrección **no debe romper** lo que ya funcionaba.
+
+## Parte B: el 3T25, de una vez (15 minutos)
+
+En clase llenaron el reporte **2T25 por secciones** (pasos R1 a R6 de las láminas). Ahora harán el **3T25 con un solo prompt** y compararán.
+
+**Tarea 5. Llenar el reporte 3T25.** Abran un **chat nuevo** (ChatGPT o Claude), distinto del de la clase. Adjunten el **PDF 3T25** y el archivo **plantilla_reporte_trimestral.html**, y peguen:
+
+```text
+Adjunto un reporte de resultados (PDF) y una plantilla HTML.
+Devuelve la plantilla completa, con los {{ }} reemplazados, en un solo
+bloque de código HTML.
+
+Reglas:
+- No cambies etiquetas, estilos ni el orden de las secciones.
+- Cada cifra sale del PDF, con su página. Usa el estado de resultados del
+  trimestre, no el acumulado del año, en la unidad del PDF, sin convertir.
+- Si un dato no está en el PDF, escribe NO ENCONTRADO.
+- En "Lo que dice la gerencia" usa frases textuales, no paráfrasis.
+- No llenes los campos {{ANALISTA_...}}: déjalos tal cual.
+```
+
+Guárdenlo como `reporte_3T25.html`, igual que en el paso R6 (Bloc de notas, tipo *Todos los archivos*), y ábranlo con doble clic.
+
+> **Control:** el reporte se ve en el navegador, con tabla, secciones y sin código a la vista.
+
+**Tarea 6. Revisarlo con los controles de la clase.** Para las cifras, en Colab, la tabla auditada del 3T25 es `df`:
+
+```python
+cuentas = ["TOTAL INGRESOS OPERACIONALES", "RESULTADO OPERACIONAL",
+           "Propietarios de la controladora"]
+print(df.loc[cuentas, ["ajustado", "anio_anterior", "var_reportada"]])
+ing = df.loc["TOTAL INGRESOS OPERACIONALES"]
+ro = df.loc["RESULTADO OPERACIONAL"]
+print(f"Margen: {ro.ajustado / ing.ajustado * 100:.1f}%",
+      f"vs {ro.anio_anterior / ing.anio_anterior * 100:.1f}%")
+```
+
+Completen la tabla. La columna 2T25 es la de su reporte de la clase; la 3T25, la de hoy.
+
+| Control (paso de las láminas) | Cómo revisarlo | 2T25 (por secciones) | 3T25 (de una vez) |
+|:---|:---|:---:|:---:|
+| ¿Usó la página 10 y no la 1 o la 11? (R2) | Columna "Pág." de la sección 1 | | |
+| ¿Ingresos, resultado operacional y utilidad coinciden con Colab? (R3) | Celda de arriba | | |
+| ¿Margen y EBITDAR están bien? (R3) | Margen: celda de arriba. EBITDAR: PDF, página 10 | | |
+| ¿Las frases de la gerencia están en el PDF? (R4) | Ctrl+F en el PDF, cuatro o cinco palabras | | |
+| ¿El resumen trae solo hechos? (R4) | Buscar adjetivos como "sólido" o "récord" | | |
+| ¿El guidance anterior del 3T25 es el vigente del 2T25? (R5) | Sección 4 de los dos reportes | | |
+| ¿Quedaron `{{{ }}}` sin llenar, o llenó los `{{{ANALISTA_...}}}`? (R6) | Ctrl+F `{{` en el Bloc de notas | | |
+| ¿El trimestre y la fecha están bien? | Encabezado "Resultados 3T 2025" y fecha del primer párrafo | | |
+
+: {tbl-colwidths="[38,30,16,16]"}
+
+> **Control:** tienen al menos **una diferencia** entre el reporte 3T25 y su tabla auditada o el PDF, o pueden decir con qué controles revisaron que no la hay. Anoten también si la IA advirtió que el primer párrafo del PDF corresponde al 2T25.
+
+**Extensión (si les sobra tiempo).** En otro chat, adjunten los **dos PDF** y pregunten: *"Compara la primera página de ambos reportes. ¿Hay texto del reporte 2T25 que se repita en el 3T25 y que no corresponda al tercer trimestre?"*
+
+## Conversación final (10 minutos)
+
+1. ¿Qué falló en la página 11 y cómo lo encontraron? ¿Lo habrían visto a simple vista?
+2. Si las dos versiones salieron bien, ¿qué ganaron llenando por secciones? ¿Qué pueden decir que revisaron en cada una?
+3. ¿Preferirían que la IA tome las cifras del PDF o de la tabla auditada? ¿Por qué?
+4. ¿Qué secciones del reporte **no** firmarían sin revisarlas ustedes?

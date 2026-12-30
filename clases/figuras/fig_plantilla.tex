@@ -1,0 +1,32 @@
+\documentclass[tikz,border=4pt,11pt]{standalone}
+\input{estilo}
+\renewcommand{\ttdefault}{lmtt}
+\begin{document}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+  \tikzset{p/.style={text width=2.6cm, minimum height=1.3cm, font=\small}}
+  % Entradas
+  \node[caja, p, fill=azul!20] (pl) at (4.2,0) {\textbf{Plantilla HTML}\\\texttt{\{\{INGRESOS\}\}}\\\texttt{\{\{RESUMEN\}\}}};
+  \node[gris, p] (r2) at (0,-2.2) {Reporte 2T25};
+  \node[gris, p] (r3) at (0,-4.0) {Reporte 3T25};
+  % Chats
+  \node[fuerte, p] (c2) at (4.2,-2.2) {Chat 1: 2T25\\por secciones};
+  \node[fuerte, p] (c3) at (4.2,-4.0) {Chat 2: 3T25\\de una vez};
+  \draw[flecha] (r2) -- (c2); \draw[flecha] (r3) -- (c3);
+    \draw[flecha] (pl) -- (c2);
+  \draw[flecha, rounded corners=6pt] (pl.west) -| ($(r2.east)!0.5!(c2.west)+(0,-1.2)$) |- ($(c3.west)+(0,0.35)$);
+  % Salidas
+  \node[caja, p] (h2) at (8.2,-2.2) {Reporte HTML\\2T25};
+  \node[caja, p] (h3) at (8.2,-4.0) {Reporte HTML\\3T25};
+  \draw[flecha] (c2) -- (h2); \draw[flecha] (c3) -- (h3);
+  % Revisión
+  \node[verde, text width=3.6cm, minimum height=3.1cm, font=\small, align=left] (rev) at (12.6,-3.1)
+    {\textbf{Analista compara}\\[2pt]
+     $\bullet$ ¿misma estructura?\\
+     $\bullet$ ¿quedaron \texttt{\{\{\ \}\}}?\\
+     $\bullet$ cifras vs.\ tabla\\\hspace*{0.8em}auditada\\
+     $\bullet$ ¿llenó lo que no debía?};
+  \draw[flecha] (h2.east) -- (rev.west |- h2.east);
+  \draw[flecha] (h3.east) -- (rev.west |- h3.east);
+\end{tikzpicture}
+\end{document}
